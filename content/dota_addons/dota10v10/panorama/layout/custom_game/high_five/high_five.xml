@@ -1,0 +1,17 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/layout/custom_game/high_five/high_five.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/layout/custom_game/high_five/high_five.js" />
+    </scripts>
+
+    <Panel class="HighFiveRoot" hittest="false">
+        <Button id="HighFiveButton" onactivate="OnHighFiveClicked()" onmouseover="OnHighFiveMouseOver()" onmouseout="OnHighFiveMouseOut()">
+            <Panel id="HighFiveGlow" />
+            <Label id="HighFiveIcon" text="&#9995;" />
+            <Label id="HighFiveHotkey" text="ALT&#10;+CAPSLOCK" />
+        </Button>
+    </Panel>
+</root>

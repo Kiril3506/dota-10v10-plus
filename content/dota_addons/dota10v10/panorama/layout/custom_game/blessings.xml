@@ -1,0 +1,119 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/styles/custom_game/blessings.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/blessings.js" />
+    </scripts>
+
+    <Panel class="BlessingsRoot" hittest="false">
+        <!-- Невидимый прелоадер: гарантирует компиляцию всех текстур движком Source 2 -->
+        <Panel id="InnatesPreloader" class="Hidden">
+            <Image src="file://{images}/custom_game/star.png" />
+            <Image src="file://{images}/custom_game/innates/innate_magician.png" />
+            <Image src="file://{images}/custom_game/innates/innate_healer.png" />
+            <Image src="file://{images}/custom_game/innates/innate_rend.png" />
+            <Image src="file://{images}/custom_game/innates/innate_trickster.png" />
+            <Image src="file://{images}/custom_game/innates/innate_berserker.png" />
+            <Image src="file://{images}/custom_game/innates/innate_blank_soul.png" />
+            <Image src="file://{images}/custom_game/innates/innate_giant_strikes.png" />
+            <Image src="file://{images}/custom_game/innates/innate_duelist.png" />
+            <Image src="file://{images}/custom_game/innates/innate_overdrive.png" />
+            <Image src="file://{images}/custom_game/innates/innate_soul_link.png" />
+            <Image src="file://{images}/custom_game/innates/innate_nimble.png" />
+            <Image src="file://{images}/custom_game/innates/innate_capitalist.png" />
+            <Image src="file://{images}/custom_game/innates/innate_sub_zero.png" />
+            <Image src="file://{images}/custom_game/innates/innate_immunity.png" />
+            <Image src="file://{images}/custom_game/innates/innate_bulky_band.png" />
+            <Image src="file://{images}/custom_game/innates/innate_dexterous_team.png" />
+            <Image src="file://{images}/custom_game/innates/innate_sovereign.png" />
+            <Image src="file://{images}/custom_game/innates/innate_elemental_trinity.png" />
+            <Image src="file://{images}/custom_game/innates/innate_spellfury.png" />
+            <Image src="file://{images}/custom_game/innates/innate_one_summon_army.png" />
+        </Panel>
+
+        <!-- HUD-слот благословения (рядом с инвентарем) -->
+        <Button id="BlessingHudSlot" onactivate="OnBlessingHudSlotClicked()" onmouseover="OnBlessingHudSlotMouseOver()" onmouseout="OnBlessingHudSlotMouseOut()">
+            <Panel id="BlessingHudSlotGlow" />
+            <Image id="BlessingHudSlotIcon" src="file://{images}/custom_game/star.png" />
+            <Panel id="BlessingHudSlotBorder" />
+            <Label id="BlessingHudSlotBadge" text="" />
+        </Button>
+
+        <!-- Модальное окно выбора благословения (20 и 40 минута) -->
+        <Panel id="BlessingSelectionModal" class="Hidden" hittest="true" style="visibility: collapse; opacity: 0.0;">
+            <Panel id="SelectionContent">
+                <Button id="SelectionCloseBtn" onactivate="HideSelectionModal()">
+                    <Label id="CloseBtnLabel" text="✕" />
+                </Button>
+                <Panel id="SelectionHeader">
+                    <Label id="SelectionStageBadge" text="Этап: 10-я минута" />
+                    <Label id="SelectionTitle" text="ВЫБЕРИТЕ НАВЫК БИТВЫ" />
+                    <Label id="SelectionSubtitle" text="Выберите 1 из 4 предложенных навыков битвы для усиления героя на всю игру" />
+                    <Panel id="HeaderOrnament" />
+                </Panel>
+
+                <!-- Контейнер карточек благословений (20-я минута) -->
+                <Panel id="SelectionCardsContainer" class="SelectionCardsRow" />
+
+                <!-- Контейнер карточек улучшений (40-я минута) -->
+                <Panel id="UpgradeContainer" class="SelectionCardsRow" />
+            </Panel>
+        </Panel>
+
+        <!-- Каталог / Справочник доступных навыков битвы (открывается кликом по иконке) -->
+        <Panel id="BlessingsCompendiumWindow" class="Hidden" hittest="true" style="visibility: collapse; opacity: 0.0;">
+            <Panel id="CompendiumHeader">
+                <Panel id="CompendiumHeaderLeft">
+                    <Image id="CompendiumLogo" src="file://{images}/custom_game/star.png" />
+                    <Panel id="CompendiumHeaderTitles">
+                        <Label id="CompendiumTitle" text="НАВЫКИ БИТВЫ (CUSTOM HERO CLASH)" />
+                        <Label id="CompendiumSubtitle" text="20 уникальных благословений: базовые эффекты (10 мин) и улучшения (20 мин)" />
+                    </Panel>
+                </Panel>
+                <Panel id="CompendiumHeaderRight">
+                    <Button id="CompendiumCloseBtn" onactivate="ToggleBlessingsCompendium()">
+                        <Panel id="CloseIcon" />
+                    </Button>
+                </Panel>
+            </Panel>
+
+            <!-- Фильтры категорий -->
+            <Panel id="CompendiumFilterBar">
+                <Button id="Filter_all" class="FilterBtn Active" onactivate="SetCompendiumFilter('all')">
+                    <Label text="Все навыки (20)" />
+                </Button>
+                <Button id="Filter_МАГИЯ" class="FilterBtn" onactivate="SetCompendiumFilter('МАГИЯ')">
+                    <Label text="Магия" />
+                </Button>
+                <Button id="Filter_АТАКА" class="FilterBtn" onactivate="SetCompendiumFilter('АТАКА')">
+                    <Label text="Атака" />
+                </Button>
+                <Button id="Filter_ЗАЩИТА" class="FilterBtn" onactivate="SetCompendiumFilter('ЗАЩИТА')">
+                    <Label text="Защита" />
+                </Button>
+                <Button id="Filter_СКОРОСТЬ" class="FilterBtn" onactivate="SetCompendiumFilter('СКОРОСТЬ')">
+                    <Label text="Скорость" />
+                </Button>
+                <Button id="Filter_ЭКОНОМИКА" class="FilterBtn" onactivate="SetCompendiumFilter('ЭКОНОМИКА')">
+                    <Label text="Экономика" />
+                </Button>
+                <Button id="Filter_АТРИБУТЫ" class="FilterBtn" onactivate="SetCompendiumFilter('АТРИБУТЫ')">
+                    <Label text="Атрибуты" />
+                </Button>
+                <Button id="Filter_СТИХИИ" class="FilterBtn SpecialFilter1" onactivate="SetCompendiumFilter('СТИХИИ')">
+                    <Label text="Стихии" />
+                </Button>
+                <Button id="Filter_ПРИЗЫВ" class="FilterBtn SpecialFilter2" onactivate="SetCompendiumFilter('ПРИЗЫВ')">
+                    <Label text="Призыв" />
+                </Button>
+            </Panel>
+
+            <!-- Сетка карточек -->
+            <Panel id="CompendiumGridContainer">
+                <Panel id="CompendiumGrid" />
+            </Panel>
+        </Panel>
+    </Panel>
+</root>

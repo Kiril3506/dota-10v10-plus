@@ -1,0 +1,28 @@
+/* Prettified by Source 2 Viewer 17.0.0.0 - https://valveresourceformat.github.io */
+
+#ProducedResourcesContainer
+{
+	flow-children: down;
+	width: 100%;
+}
+
+#ProducedResourcesContainer .ResourceItem
+{
+	margin-right: 0px;
+}
+
+#ProducedResourcesContainer .ResourceIcon
+{
+	margin-right: 0px;
+	margin-left: 6px;
+}
+
+#ProducedResourcesContainer Label
+{
+	color: white;
+	font-size: 16px;
+	font-weight: bold;
+	text-shadow: 1px 1px 0px #000;
+	vertical-align: center;
+}
+

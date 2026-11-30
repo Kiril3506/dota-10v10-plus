@@ -1,0 +1,186 @@
+.PucciQuestsRoot {
+    width: 100%;
+    height: 100%;
+}
+
+.PucciQuestContainer {
+    horizontal-align: left;
+    vertical-align: top;
+    margin-top: 140px;
+    margin-left: 20px;
+    width: 310px;
+    flow-children: down;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1b1226fa ), color-stop( 0.4, #120a1cfa ), to( #0a0512fa ) );
+    border: 1px solid #7c4bb9;
+    box-shadow: 0px 0px 12px 1px #4a237d66;
+    border-radius: 6px;
+    padding: 0px;
+    visibility: collapse;
+    opacity: 0.0;
+    transition-property: opacity, transform;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-in-out;
+}
+
+.PucciQuestContainer.Visible {
+    visibility: visible;
+    opacity: 1.0;
+}
+
+.PucciQuestContainer.Minimized .QuestBody {
+    visibility: collapse;
+}
+
+.QuestHeader {
+    width: 100%;
+    padding: 8px 10px;
+    background-color: gradient( linear, 0% 0%, 100% 0%, from( #341a54 ), color-stop( 0.5, #220e3a ), to( #180829 ) );
+    border-bottom: 1px solid #582b8f;
+    flow-children: right;
+    vertical-align: center;
+}
+
+.QuestAbilityIcon {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #c9a0dc;
+    border-radius: 3px;
+    box-shadow: 0px 0px 6px #8a48d7;
+    margin-right: 8px;
+    vertical-align: center;
+}
+
+.HeaderTitles {
+    flow-children: down;
+    vertical-align: center;
+    width: fill-parent-flow( 1.0 );
+}
+
+.QuestCategory {
+    font-size: 13px;
+    font-weight: bold;
+    color: #e5caff;
+    letter-spacing: 1px;
+    text-shadow: 0px 0px 6px #a651ff;
+}
+
+.QuestStep {
+    font-size: 11px;
+    color: #a894bd;
+    margin-top: 1px;
+}
+
+.MinimizeButton {
+    width: 22px;
+    height: 22px;
+    vertical-align: center;
+    horizontal-align: right;
+    background-color: #3b205d;
+    border: 1px solid #7343a9;
+    border-radius: 3px;
+    transition-property: background-color, border;
+    transition-duration: 0.15s;
+}
+
+.MinimizeButton:hover {
+    background-color: #552a8a;
+    border: 1px solid #9f65e2;
+}
+
+#MinimizeIcon {
+    align: center center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #e5caff;
+    margin-top: -3px;
+}
+
+.QuestBody {
+    width: 100%;
+    padding: 10px;
+    flow-children: down;
+}
+
+.QuestTitle {
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffd875;
+    text-shadow: 1px 1px 3px black;
+    margin-bottom: 3px;
+}
+
+.QuestDescription {
+    font-size: 12px;
+    color: #dedede;
+    margin-bottom: 8px;
+    line-height: 16px;
+}
+
+.ProgressBarContainer {
+    width: 100%;
+    height: 20px;
+    margin-bottom: 8px;
+}
+
+.ProgressBarBackground {
+    width: 100%;
+    height: 100%;
+    background-color: #160d21;
+    border: 1px solid #573b7a;
+    border-radius: 3px;
+    overflow: clip;
+}
+
+.ProgressBarFilled {
+    height: 100%;
+    width: 0%;
+    background-color: gradient( linear, 0% 0%, 100% 0%, from( #6a25ba ), color-stop( 0.5, #9b47f5 ), to( #bc7bfa ) );
+    box-shadow: 0px 0px 8px #9b47f5;
+    transition-property: width;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+}
+
+.ProgressText {
+    align: center center;
+    font-size: 11px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 1px 1px 2px black;
+}
+
+.WordsTracker {
+    width: 100%;
+    flow-children: right;
+    horizontal-align: center;
+    margin-bottom: 6px;
+}
+
+.WordDot {
+    width: 16px;
+    height: 6px;
+    margin-right: 3px;
+    background-color: #2b1a3f;
+    border: 1px solid #482f63;
+    border-radius: 2px;
+}
+
+.WordDot.Completed {
+    background-color: #00ffaa;
+    border: 1px solid #55ffcc;
+    box-shadow: 0px 0px 4px #00ffaa;
+}
+
+.WordDot.Current {
+    background-color: #ffd875;
+    border: 1px solid #fff0a8;
+    box-shadow: 0px 0px 4px #ffd875;
+}
+
+.QuestWarning {
+    font-size: 10px;
+    color: #9f8eb3;
+    font-style: italic;
+    horizontal-align: center;
+    text-align: center;
+}

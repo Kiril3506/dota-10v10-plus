@@ -1,0 +1,1318 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/styles/custom_game/profile_button.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/profile_button.js" />
+    </scripts>
+
+    <Panel class="ProfileRoot" hittest="false">
+        <!-- Кнопка в меню -->
+        <Button id="CustomProfileButton" onactivate="ToggleProfileWindow()">
+            <Panel id="ProfileIcon" />
+        </Button>
+
+        <!-- Окно профиля -->
+        <Panel id="ProfileWindow" class="Hidden">
+            <!-- Шапка -->
+            <Panel id="ProfileHeader">
+                <Label id="ProfileTitle" text="ПРОФИЛЬ ИГРОКА" />
+                <Button id="ProfileCloseButton" onactivate="ToggleProfileWindow()">
+                    <Panel id="CloseIcon" />
+                </Button>
+            </Panel>
+
+            <!-- Тело окна -->
+            <Panel id="ProfileBody">
+                <!-- Сайдбар слева -->
+                <Panel id="ProfileSidebar">
+                    <Panel id="PlayerIdentityBlock">
+                        <DOTAAvatarImage id="ProfileAvatar" />
+                        <DOTAUserName id="ProfilePlayerName" />
+                    </Panel>
+
+                    <Panel id="ProfileNavList">
+                        <Button id="TabBtn_Profile" class="ProfileNavButton Active" onactivate="SwitchProfileTab('Profile')">
+                            <Label text="Профиль" />
+                        </Button>
+                        <Button id="TabBtn_History" class="ProfileNavButton" onactivate="SwitchProfileTab('History')">
+                            <Label text="История матчей" />
+                        </Button>
+                        <Button id="TabBtn_Achievements" class="ProfileNavButton" onactivate="SwitchProfileTab('Achievements')">
+                            <Label text="Достижения" />
+                        </Button>
+                        <Button id="TabBtn_Tips" class="ProfileNavButton" onactivate="SwitchProfileTab('Tips')">
+                            <Label text="Типсы" />
+                        </Button>
+                    </Panel>
+                </Panel>
+
+                <!-- Контентная область справа -->
+                <Panel id="ProfileContentArea">
+                    <!-- 1. ВКЛАДКА: ПРОФИЛЬ -->
+                    <Panel id="TabContent_Profile" class="ProfileTabContent">
+                        
+                        <!-- Переключатель режима: 5х5 / 1х1 -->
+                        <Panel id="ModeToggleBar">
+                            <Label class="ModeToggleLabel" text="РЕЖИМ:" />
+                            <Panel class="ModeButtonsGroup">
+                                <Button id="ModeBtn_5v5" class="ModeBtn Active" onactivate="SwitchGameModeStats('5v5')">
+                                    <Label text="5 НА 5" />
+                                </Button>
+                                <Button id="ModeBtn_1v1" class="ModeBtn" onactivate="SwitchGameModeStats('1v1')">
+                                    <Label text="1 НА 1" />
+                                </Button>
+                            </Panel>
+                        </Panel>
+
+                        <!-- Верхний ряд: 3 карточки -->
+                        <Panel class="ProfileCardsRow">
+                            <Panel class="ProfileCard">
+                                <Label id="RankCardHeader" class="CardTitle" text="РЕЙТИНГ (5 НА 5)" />
+                                <Image id="ProfileRankMedal" class="RankMedal" src="s2r://panorama/images/rank_tier_icons/rank1_psd.vtex" />
+                                <Label id="ProfileRankName" class="RankName" text="Рекрут I" />
+                                <Panel class="RankMMRRow">
+                                    <Label class="RankMMRLabel" text="Рейтинг: " />
+                                    <Label id="ProfileMMRValue" class="RankMMRValue" text="0" />
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="ProfileCard">
+                                <Label class="CardTitle" text="ВИНРЕЙТ И СЕРИИ" />
+                                <Label id="ProfileWinratePercent" class="WinrateBig" text="0.0%" />
+                                
+                                <Panel class="WinrateProgressBar">
+                                    <Panel id="WinrateProgressFill" />
+                                </Panel>
+
+                                <Panel class="WinrateDetails">
+                                    <Panel class="MiniStatCol">
+                                        <Label id="ProfileTotalMatches" class="MiniStatVal" text="0" />
+                                        <Label class="MiniStatLabel" text="Матчей" />
+                                    </Panel>
+                                    <Panel class="MiniStatCol">
+                                        <Label id="ProfileWins" class="MiniStatVal GreenText" text="0" />
+                                        <Label class="MiniStatLabel" text="Побед" />
+                                    </Panel>
+                                    <Panel class="MiniStatCol">
+                                        <Label id="ProfileLosses" class="MiniStatVal RedText" text="0" />
+                                        <Label class="MiniStatLabel" text="Поражений" />
+                                    </Panel>
+                                </Panel>
+
+                                <Panel class="StreaksRow">
+                                    <Panel class="StreakItem">
+                                        <Label class="StreakTitle" text="Текущая серия:" />
+                                        <Label id="CurrentStreakVal" class="StreakVal" text="0" />
+                                    </Panel>
+                                    <Panel class="StreakItem">
+                                        <Label class="StreakTitle" text="Лучшая серия:" />
+                                        <Label id="BestStreakVal" class="StreakVal GoldColor" text="0" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="ProfileCard">
+                                <Label class="CardTitle" text="ЛЮБИМЫЕ ГЕРОИ (ТОП-3)" />
+                                
+                                <!-- Индикатор статуса данных -->
+                                <Label id="ServerStatusNotice" class="ServerStatusNotice Hidden" text="НЕТ ДАННЫХ НА СЕРВЕРЕ" />
+                                
+                                <Panel class="TopHeroMain">
+                                    <DOTAHeroImage id="HeroTop1_Image" class="TopHero1Img" heroimagestyle="landscape" heroname="" />
+                                    <Panel class="TopHeroMainInfo">
+                                        <Label class="TopHeroBadge" text="#1 ЛЮБИМЫЙ" />
+                                        <Label id="HeroTop1_Name" class="TopHeroMainName" text="Нет данных" />
+                                        <Label id="HeroTop1_Games" class="TopHeroSubText" text="0 матчей (0%)" />
+                                    </Panel>
+                                </Panel>
+
+                                <Panel class="TopHeroesSubList">
+                                    <Panel class="TopHeroSubRow">
+                                        <Label class="SubHeroRank" text="#2" />
+                                        <DOTAHeroImage id="HeroTop2_Image" class="TopHeroSubImg" heroimagestyle="icon" heroname="" />
+                                        <Label id="HeroTop2_Name" class="SubHeroName" text="Нет данных" />
+                                        <Label id="HeroTop2_Games" class="SubHeroGames" text="0 матчей" />
+                                    </Panel>
+                                    <Panel class="TopHeroSubRow">
+                                        <Label class="SubHeroRank" text="#3" />
+                                        <DOTAHeroImage id="HeroTop3_Image" class="TopHeroSubImg" heroimagestyle="icon" heroname="" />
+                                        <Label id="HeroTop3_Name" class="SubHeroName" text="Нет данных" />
+                                        <Label id="HeroTop3_Games" class="SubHeroGames" text="0 матчей" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+                        </Panel>
+
+                        <!-- Нижний ряд: Средние показатели + Рекорды -->
+                        <Panel class="ProfileBottomRow">
+                            <Panel class="BottomSectionCard AveragesSection">
+                                <Label class="SectionHeader" text="СРЕДНИЕ ПОКАЗАТЕЛИ ЗА МАТЧ" />
+                                <Panel class="AveragesGrid">
+                                    <Panel class="AvgStatCard">
+                                        <Label id="AvgKDA" class="AvgStatValue" text="0.00" />
+                                        <Label class="AvgStatName" text="KDA" />
+                                    </Panel>
+                                    <Panel class="AvgStatCard">
+                                        <Label id="AvgKills" class="AvgStatValue" text="0.0" />
+                                        <Label class="AvgStatName" text="Убийства" />
+                                    </Panel>
+                                    <Panel class="AvgStatCard">
+                                        <Label id="AvgDeaths" class="AvgStatValue" text="0.0" />
+                                        <Label class="AvgStatName" text="Смерти" />
+                                    </Panel>
+                                    <Panel class="AvgStatCard">
+                                        <Label id="AvgAssists" class="AvgStatValue" text="0.0" />
+                                        <Label class="AvgStatName" text="Помощь" />
+                                    </Panel>
+                                    <Panel class="AvgStatCard">
+                                        <Label id="AvgGPM" class="AvgStatValue GoldColor" text="0" />
+                                        <Label class="AvgStatName" text="GPM" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="BottomSectionCard RecordsSection">
+                                <Label class="SectionHeader" text="ЛИЧНЫЕ РЕКОРДЫ ЗА МАТЧ" />
+                                <Panel class="RecordsGrid">
+                                    <Panel class="RecordStatCard">
+                                        <Label id="RecordKills" class="RecordStatValue" text="0" />
+                                        <Label class="RecordStatName" text="Макс. убийств" />
+                                    </Panel>
+                                    <Panel class="RecordStatCard">
+                                        <Label id="RecordDamage" class="RecordStatValue RedHighlight" text="0" />
+                                        <Label class="RecordStatName" text="Макс. урона" />
+                                    </Panel>
+                                    <Panel class="RecordStatCard">
+                                        <Label id="RecordGold" class="RecordStatValue GoldColor" text="0" />
+                                        <Label class="RecordStatName" text="Макс. золота" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+                        </Panel>
+                    </Panel>
+
+                    <!-- 2. ВКЛАДКА: ИСТОРИЯ МАТЧЕЙ -->
+                    <Panel id="TabContent_History" class="ProfileTabContent Hidden">
+                        <Panel class="PlaceholderCenter">
+                            <Label class="PlaceholderTitle" text="ИСТОРИЯ МАТЧЕЙ" />
+                            <Label class="PlaceholderText" text="Список ваших последних сыгранных матчей появится здесь" />
+                        </Panel>
+                    </Panel>
+
+                    <!-- 3. ВКЛАДКА: ДОСТИЖЕНИЯ -->
+                    <Panel id="TabContent_Achievements" class="ProfileTabContent Hidden">
+                        
+                        <!-- Основной поток вкладки (список и фильтры) -->
+                        <Panel id="AchievementsMainFlow">
+                            <!-- Фильтры -->
+                            <Panel id="AchieveFilterBar">
+                                <Panel class="AchieveFilterGroup">
+                                    <Button id="AchieveFilter_all" class="AchieveFilterBtn Active" onactivate="FilterAchievements('all')">
+                                        <Label text="Все (52)" />
+                                    </Button>
+                                    <Button id="AchieveFilter_easy" class="AchieveFilterBtn" onactivate="FilterAchievements('easy')">
+                                        <Label text="Лёгкие (10)" />
+                                    </Button>
+                                    <Button id="AchieveFilter_medium" class="AchieveFilterBtn" onactivate="FilterAchievements('medium')">
+                                        <Label text="Средние (12)" />
+                                    </Button>
+                                    <Button id="AchieveFilter_hard" class="AchieveFilterBtn" onactivate="FilterAchievements('hard')">
+                                        <Label text="Сложные (12)" />
+                                    </Button>
+                                    <Button id="AchieveFilter_impossible" class="AchieveFilterBtn" onactivate="FilterAchievements('impossible')">
+                                        <Label text="Невозможные (8)" />
+                                    </Button>
+                                    <Button id="AchieveFilter_meme" class="AchieveFilterBtn" onactivate="FilterAchievements('meme')">
+                                        <Label text="Мемные (10)" />
+                                    </Button>
+                                </Panel>
+
+                                <Panel class="AchieveProgressOverall">
+                                    <Label class="OverallProgressLabel" text="Прогресс:" />
+                                    <Label id="AchieveOverallCount" class="OverallProgressVal" text="0 / 52" />
+                                </Panel>
+                            </Panel>
+
+                            <!-- Скролл-список достижений -->
+                            <Panel id="AchievementsList">
+                            
+                            <!-- =========================================================
+                                 1. ЛЁГКИЕ (10 достижений)
+                                 ========================================================= -->
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Shield" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Бессмертный призрак" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Выиграйте матч с 10+ убийствами и 0 смертями" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Rampage" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Скоростной палач" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Оформите хотя бы один Rampage за матч" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Duelist" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Мастер дуэлей" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите серию из 5 побед подряд в режиме 1 на 1" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 5" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Gold" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Экономический бум" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Закончите победный матч с показателем 1100+ GPM" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1100" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Skull" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Палач Рошана" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Убейте Рошана 3 раза за одну игру" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 3" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Damage" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="В яблочко" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Добийте 15 вражеских героев способностями с дальней дистанции (>1200)" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 15" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Eye" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Железный саппорт" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Поставьте 30+ вардов и закончите игру с 25+ ассистами" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Sword" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Камнепад" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Нанесите суммарно более 120,000 урона за один матч" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 120k" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Tower" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Уничтожитель баз" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Нанесите более 20,000 урона по вражеским строениям за игру" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 20k" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_easy">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Streak" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Разминка перед боем" />
+                                        <Label class="AchieveBadge Badge_easy" text="ЛЕГКОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Выиграйте 10 матчей в режиме 5 на 5" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 10" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <!-- =========================================================
+                                 2. СРЕДНИЕ (12 достижений)
+                                 ========================================================= -->
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Trophy" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Ветеран арены" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите 50 суммарных побед в любых режимах кастомки" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 50" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Shield" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Неуловимый снайпер" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Закончите победный матч с 20+ убийствами и не более чем 1 смертью" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Streak" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Серийный убийца" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите серию из 7 побед подряд в режиме 5 на 5" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 7" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Gold" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Золотой дракон" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Соберите 6 предметов стоимостью от 5000+ золота каждый до 25 минуты" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Aegis" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Вор вечности" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Украдите Аегис из рошпита прямо из-под носа у 3+ вражеских героев" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Skull" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Соло-охотник" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Убейте Рошана в одиночку менее чем за 20 секунд" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Rampage" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Коллекционер душ" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Сделайте серию Beyond Godlike (10+ киллов подряд) в 3 разных играх" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 3" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Tower" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Мастер блицкрига" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Снесите все 6 внешних вышек врага до 16-й минуты матча" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Shield" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Железный занавес" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Отразите мегакрипов и выиграйте матч после падения всех трех сторон базы" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Play" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Разносторонний воин" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите победу на 25 различных героях кастомки" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 25" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Duelist" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Сокрушитель дуэлей" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите суммарно 50 побед в режиме 1 на 1" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 50" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_medium">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Sword" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Тотальный контроль" />
+                                        <Label class="AchieveBadge Badge_medium" text="СРЕДНЕЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Удерживайте врагов в оглушении и безмолвии суммарно 180+ сек за игру" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 180" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <!-- =========================================================
+                                 3. СЛОЖНЫЕ (12 достижений)
+                                 ========================================================= -->
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Duelist" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Повелитель 1 на 1" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите серию из 10 побед подряд в дуэлях 1 на 1" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 10" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Rampage" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Бог войны" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Сделайте 35+ убийств в одном матче 5 на 5 и выиграйте" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 35" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Streak" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Несокрушимый стрик" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите серию из 12 побед подряд в режиме 5 на 5" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 12" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Crown" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Гроссмейстер" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Достигните ранга «Властелин» или выше в любом рейтинговом режиме" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Trophy" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Абсолютный чемпион" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите 100 суммарных побед в кастомной игре" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 100" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Tower" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Быстрее пули" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Выиграйте матч 5 на 5 менее чем за 12 минут" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Rampage" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Двойная резня" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Оформите два разных Rampage за один матч" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 2" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Shield" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Стена из стали" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Впитайте более 200,000 урона за матч своим героем и победите" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 200k" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Play" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Легендарный пул" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите победу на 50 различных героях кастомки" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 50" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Duelist" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Безупречный дуэлянт" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Выиграйте 1 на 1 со счетом 2:0, не умерев и не потеряв ни одной башни" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Sword" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Возмездие у Трона" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Сделайте Ultra Kill или Rampage при обороне базы, когда у Трона меньше 10% HP" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_hard">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Gold" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Казначей королевства" />
+                                        <Label class="AchieveBadge Badge_hard" text="СЛОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Закончите победный матч с показателем более 1400 GPM" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1400" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <!-- =========================================================
+                                 4. НЕВОЗМОЖНЫЕ (8 достижений)
+                                 ========================================================= -->
+
+                            <Panel class="AchievementCard Diff_impossible">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Rampage" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Один против всех" />
+                                        <Label class="AchieveBadge Badge_impossible" text="НЕВОЗМОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Оформите Rampage в режиме 5 на 5 в соло без единого ассиста союзников" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_impossible">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Crown" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Абсолютный Титан" />
+                                        <Label class="AchieveBadge Badge_impossible" text="НЕВОЗМОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Достигните высшего ранга «Титан» одновременно в обоих режимах: 5v5 и 1v1" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 2" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_impossible">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Streak" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Легенда без поражений" />
+                                        <Label class="AchieveBadge Badge_impossible" text="НЕВОЗМОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите серию из 25 побед подряд в рейтинговом режиме 5 на 5" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 25" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_impossible">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Duelist" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Король арены 1v1" />
+                                        <Label class="AchieveBadge Badge_impossible" text="НЕВОЗМОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите серию из 20 побед подряд в рейтинговых дуэлях 1 на 1" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 20" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_impossible">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Trophy" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Живая легенда" />
+                                        <Label class="AchieveBadge Badge_impossible" text="НЕВОЗМОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Одержите 300 побед в кастомной игре" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 300" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_impossible">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Skull" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Тотальный геноцид" />
+                                        <Label class="AchieveBadge Badge_impossible" text="НЕВОЗМОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Совершите 50+ убийств героев за один матч" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 50" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_impossible">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Play" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Пантеон героев" />
+                                        <Label class="AchieveBadge Badge_impossible" text="НЕВОЗМОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Выиграйте хотя бы по одному матчу на всех 148 доступных героях" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 148" />
+                                        
+                                        <!-- Кнопка со списком героев правее -->
+                                        <Button class="RemainingHeroesBtn" onmouseover="ShowRemainingHeroes('pantheon')" onmouseout="HideRemainingHeroes()" onactivate="ToggleRemainingHeroes('pantheon')">
+                                            <Panel class="BtnHeroIcon" />
+                                            <Label text="Осталось героев" />
+                                        </Button>
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_impossible">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Shield" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Чудо в меньшинстве" />
+                                        <Label class="AchieveBadge Badge_impossible" text="НЕВОЗМОЖНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Выиграйте игру 5v5 в соло или дуэтом (1v5 / 2v5) после того, как союзники покинули матч" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <!-- =========================================================
+                                 5. МЕМНЫЕ (10 достижений)
+                                 ========================================================= -->
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Dagon" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Дагон 5-го уровня — это база" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Выиграйте матч с собранным Dagon 5 на каждом из 148 доступных героев" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 148" />
+                                        
+                                        <!-- Кнопка со списком героев правее -->
+                                        <Button class="RemainingHeroesBtn" onmouseover="ShowRemainingHeroes('dagon')" onmouseout="HideRemainingHeroes()" onactivate="ToggleRemainingHeroes('dagon')">
+                                            <Panel class="BtnHeroIcon" />
+                                            <Label text="Осталось героев" />
+                                        </Button>
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Chrono" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Стена плача" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Поставьте Chronosphere (Void), не задев ни одного врага, но поймав 3+ союзников" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Agent" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Агент 0-7-0" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Завершите первые 15 минут со счетом 0/7/0, регулярно отправляя в чат вопрос «?»" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Finger" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Ультимейт в крипа" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Использовать Finger of Death, Laguna Blade или Primal Roar на дальнего крипа" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_TP" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Гений позиционки" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Телепортируйтесь через свиток TP прямо в центр вражеского Freezing Field или Macropyre" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_BlackHole" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Соло-актер" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Нажмите Black Hole или Chronosphere в одного саппорта 5-й позиции с 50 HP без байбека" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Pause" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Тактическая пауза" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Нажмите паузу в ту секунду, когда враг промахивается ультом или умирает от яда" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Rapier" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="С доставкой на дом" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Купите Divine Rapier и умрите вражескому керри менее чем через 60 секунд" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Basher" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Баш по расписанию" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Соберите Skull Basher или Abyssal Blade на Slardar, Spirit Breaker или Faceless Void" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                            <Panel class="AchievementCard Diff_meme">
+                                <Panel class="AchieveIconWrap"><Panel class="AchieveIcon Icon_Midas" /></Panel>
+                                <Panel class="AchieveDetails">
+                                    <Panel class="AchieveHeader">
+                                        <Label class="AchieveTitle" text="Мидас надежды" />
+                                        <Label class="AchieveBadge Badge_meme" text="МЕМНОЕ" />
+                                    </Panel>
+                                    <Label class="AchieveDesc" text="Купите Hand of Midas после 35-й минуты игры, когда у вас упали уже две стороны базы" />
+                                    <Panel class="AchieveBarRow">
+                                        <Panel class="AchieveBar"><Panel class="AchieveBarFill" style="width: 0%;" /></Panel>
+                                        <Label class="AchieveProgressNum" text="0 / 1" />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+
+                        </Panel> 
+                    </Panel>
+                </Panel>
+
+                <!-- 4. ВКЛАДКА: ТИПСЫ -->
+                    <Panel id="TabContent_Tips" class="ProfileTabContent Hidden">
+                        <!-- Верхний переключатель подвкладок -->
+                        <Panel class="TipsToggleBar">
+                            <Label class="ModeToggleLabel" text="РАЗДЕЛ:" />
+                            <Panel class="ModeButtonsGroup">
+                                <Button id="TipsSubTabBtn_Themes" class="ModeBtn Active" onactivate="SwitchTipsSubTab('Themes')">
+                                    <Label text="ВИДЫ ТИПСОВ" />
+                                </Button>
+                                <Button id="TipsSubTabBtn_Phrases" class="ModeBtn" onactivate="SwitchTipsSubTab('Phrases')">
+                                    <Label text="ФРАЗЫ ТИПА" />
+                                </Button>
+                            </Panel>
+                        </Panel>
+
+                        <!-- Карточка предпросмотра типса -->
+                        <Panel class="TipPreviewCard">
+                            <Panel class="TipPreviewHeader">
+                                <Panel class="TipPreviewTitleWrap">
+                                    <Panel class="TipPreviewEyeIcon" />
+                                    <Label class="TipPreviewTitle" text="ПРЕДПРОСМОТР ВАШЕГО ТИПСА" />
+                                </Panel>
+                                <Button class="TipTestButton" onactivate="TestCurrentTip()">
+                                    <Label text="ПРОТЕСТИРОВАТЬ" />
+                                </Button>
+                            </Panel>
+
+                            <!-- Внешний вид тоста, который увидят игроки -->
+                            <Panel id="TipPreviewToast">
+                                <Panel id="TipPreviewSource">
+                                    <DOTAAvatarImage id="TipPreviewSourceAvatar" class="TipAvatarPreview" />
+                                    <Label id="TipPreviewSourceName" class="TipHeroLabelPreview" text="ВЫ" />
+                                </Panel>
+                                <Panel id="TipPreviewArrow">
+                                    <Label id="TipPreviewPhraseLabel" text="ХВАЛИТ" />
+                                    <Panel id="TipPreviewCustomIconWrap">
+                                        <Image id="TipPreviewCustomIcon" src="file://{images}/custom_game/tips/tip_1.png" />
+                                    </Panel>
+                                </Panel>
+                                <Panel id="TipPreviewTarget">
+                                    <Image id="TipPreviewTargetImg" class="TipHeroImagePreview" src="s2r://panorama/images/heroes/npc_dota_hero_axe_png.vtex" />
+                                    <Label id="TipPreviewTargetName" class="TipHeroLabelPreview" text="Тиммейт" />
+                                </Panel>
+                            </Panel>
+                        </Panel>
+
+                        <!-- ПОДВКЛАДКА 1: ВИДЫ ТИПСОВ -->
+                        <Panel id="TipsSubContent_Themes" class="TipsSubContent">
+                            <Label class="TipsSectionHeader" text="ДОСТУПНЫЕ ТЕМЫ ТИПСОВ" />
+                            <Panel class="TipsCardsGrid">
+                                <!-- Тема 1 -->
+                                <Panel id="TipThemeCard_1" class="TipCard Active" onactivate="SelectTipTheme('1')">
+                                    <Panel class="TipCardIconWrap">
+                                        <Image class="TipCardIcon" src="file://{images}/custom_game/tips/tip_1.png" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="Золотой триумф" />
+                                            <Label id="TipThemeBadge_1" class="TipBadge BadgeActive" text="ВЫБРАНО" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Золотистый фон, благородная золотая обводка и яркое солнечное свечение." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Тема 2 -->
+                                <Panel id="TipThemeCard_2" class="TipCard" onactivate="SelectTipTheme('2')">
+                                    <Panel class="TipCardIconWrap">
+                                        <Image class="TipCardIcon" src="file://{images}/custom_game/tips/tip_2.png" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="Дай пять!" />
+                                            <Label id="TipThemeBadge_2" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Неоновый бирюзовый фон, электрическая рамка и лазурное свечение." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Тема 3 -->
+                                <Panel id="TipThemeCard_3" class="TipCard" onactivate="SelectTipTheme('3')">
+                                    <Panel class="TipCardIconWrap">
+                                        <Image class="TipCardIcon" src="file://{images}/custom_game/tips/tip_3.png" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="Огненный череп" />
+                                            <Label id="TipThemeBadge_3" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Пылающий багрово-угольный фон, алая рамка и огненное свечение." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Тема 4 -->
+                                <Panel id="TipThemeCard_4" class="TipCard" onactivate="SelectTipTheme('4')">
+                                    <Panel class="TipCardIconWrap">
+                                        <Image class="TipCardIcon" src="file://{images}/custom_game/tips/tip_4.png" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="Пламенное сердце" />
+                                            <Label id="TipThemeBadge_4" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Мистический пурпурный фон, рубиново-розовая обводка и фиолетовое свечение." />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+                        </Panel>
+
+                        <!-- ПОДВКЛАДКА 2: ФРАЗЫ ТИПА -->
+                        <Panel id="TipsSubContent_Phrases" class="TipsSubContent Hidden" style="visibility: collapse;">
+                            <Label class="TipsSectionHeader" text="ФРАЗЫ НАД СТРЕЛКОЙ ТИПСА" />
+                            <Panel class="TipsCardsGrid">
+                                <!-- Фраза 1 -->
+                                <Panel id="TipPhraseCard_1" class="TipCard Active" onactivate="SelectTipPhrase('ХВАЛИТ', '1')">
+                                    <Panel class="TipPhraseQuoteIcon">
+                                        <Label text="“" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="ХВАЛИТ" />
+                                            <Label id="TipPhraseBadge_1" class="TipBadge BadgeActive" text="ВЫБРАНО" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Стандартное уведомление: хвалит за отличную игру." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Фраза 2 -->
+                                <Panel id="TipPhraseCard_2" class="TipCard" onactivate="SelectTipPhrase('КРАСАВЧИК!', '2')">
+                                    <Panel class="TipPhraseQuoteIcon">
+                                        <Label text="“" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="КРАСАВЧИК!" />
+                                            <Label id="TipPhraseBadge_2" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Выразите бурный восторг тиммейту за невероятный мув." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Фраза 3 -->
+                                <Panel id="TipPhraseCard_3" class="TipCard" onactivate="SelectTipPhrase('ПОПУСКАН', '3')">
+                                    <Panel class="TipPhraseQuoteIcon">
+                                        <Label text="“" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="ПОПУСКАН" />
+                                            <Label id="TipPhraseBadge_3" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="С легкой иронией над фатальной ошибкой противника." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Фраза 4 -->
+                                <Panel id="TipPhraseCard_4" class="TipCard" onactivate="SelectTipPhrase('ЛУЧШИЙ В МИРЕ!', '4')">
+                                    <Panel class="TipPhraseQuoteIcon">
+                                        <Label text="“" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="ЛУЧШИЙ В МИРЕ!" />
+                                            <Label id="TipPhraseBadge_4" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Признание абсолютного мастерства и соло-тащерства." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Фраза 5 -->
+                                <Panel id="TipPhraseCard_5" class="TipCard" onactivate="SelectTipPhrase('СПАСИБО ЗА КАТКУ', '5')">
+                                    <Panel class="TipPhraseQuoteIcon">
+                                        <Label text="“" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="СПАСИБО ЗА КАТКУ" />
+                                            <Label id="TipPhraseBadge_5" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Искреннее уважение и благодарность за игру." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Фраза 6: Найс играешь (EZ 25) -->
+                                <Panel id="TipPhraseCard_6" class="TipCard" onactivate="SelectTipPhrase('НАЙС ИГРАЕШЬ', '6')">
+                                    <Panel class="TipPhraseQuoteIcon">
+                                        <Label text="“" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="НАЙС ИГРАЕШЬ (EZ 25)" />
+                                            <Label id="TipPhraseBadge_6" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Озвучка от EZ 25: «Найс играешь!». Воспроизводится всем игрокам при типании!" />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Фраза 7: Завались -->
+                                <Panel id="TipPhraseCard_7" class="TipCard" onactivate="SelectTipPhrase('ЗАВАЛИСЬ', '7')">
+                                    <Panel class="TipPhraseQuoteIcon">
+                                        <Label text="“" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="ЗАВАЛИСЬ" />
+                                            <Label id="TipPhraseBadge_7" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Персональная голосовая озвучка «Завались!». Для особо разговорчивых." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Фраза 8: Сдавайся -->
+                                <Panel id="TipPhraseCard_8" class="TipCard" onactivate="SelectTipPhrase('СДАВАЙСЯ', '8')">
+                                    <Panel class="TipPhraseQuoteIcon">
+                                        <Label text="“" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="СДАВАЙСЯ" />
+                                            <Label id="TipPhraseBadge_8" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Голосовая озвучка «Сдавайся!». Окончательный приговор сопернику." />
+                                    </Panel>
+                                </Panel>
+
+                                <!-- Фраза 9: С тобой нам не выиграть -->
+                                <Panel id="TipPhraseCard_9" class="TipCard" onactivate="SelectTipPhrase('С ТОБОЙ НАМ НЕ ВЫИГРАТЬ', '9')">
+                                    <Panel class="TipPhraseQuoteIcon">
+                                        <Label text="“" />
+                                    </Panel>
+                                    <Panel class="TipCardDetails">
+                                        <Panel class="TipCardTitleRow">
+                                            <Label class="TipCardTitle" text="С ТОБОЙ НАМ НЕ ВЫИГРАТЬ" />
+                                            <Label id="TipPhraseBadge_9" class="TipBadge" text="ВЫБРАТЬ" />
+                                        </Panel>
+                                        <Label class="TipCardDesc" text="Голосовая озвучка «С тобой нам не выиграть». Тяжелый вздох в микрофон." />
+                                    </Panel>
+                                </Panel>
+                            </Panel>
+                        </Panel>
+                    </Panel>
+
+                </Panel> 
+            </Panel> 
+        </Panel>
+
+        <!-- Всплывающее окно со 148 героями -->
+        <Panel id="RemainingHeroesTooltip" class="Hidden" onmouseover="KeepRemainingHeroes()" onmouseout="HideRemainingHeroes()">
+                <Panel class="TooltipHeader">
+                    <Panel class="TooltipHeaderTitleRow">
+                        <Panel class="TooltipHeaderIcon" />
+                        <Label id="TooltipTitle" text="ОСТАЛОСЬ ГЕРОЕВ" />
+                        <Label id="TooltipCount" text="148 героев" />
+                    </Panel>
+                    <Button id="TooltipCloseBtn" onactivate="ForceHideRemainingHeroes()">
+                        <Panel id="TooltipCloseIcon" />
+                    </Button>
+                </Panel>
+                <Panel id="TooltipHeroesGrid" />
+            </Panel>
+
+    </Panel>
+</root>

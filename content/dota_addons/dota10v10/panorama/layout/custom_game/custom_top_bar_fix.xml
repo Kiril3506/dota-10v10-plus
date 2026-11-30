@@ -1,0 +1,5 @@
+<root>
+    <Panel class="Hidden">
+        <script src="file://{resources}/scripts/custom_top_bar_fix.js" />
+    </Panel>
+</root>

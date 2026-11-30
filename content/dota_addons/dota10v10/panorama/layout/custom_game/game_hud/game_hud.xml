@@ -1,0 +1,110 @@
+<!-- xml reconstructed by Source 2 Viewer 17.0.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/game_hud/game_hud.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/scripts/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/game_hud/building_config.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/game_hud/abilities_config.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/game_hud/building_placement.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/game_hud/updater_functions.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/game_hud/game_hud.vjs_c" />
+	</scripts>
+	<Panel style="width:100%;height:100%;overflow:noclip;" hittest="false">
+		<Panel id="SelectedUnitPanel" class="SelectedUnitPanel" hittest="true">
+			<Panel id="SelectedUnitInfo" class="SelectedUnitInfo">
+				<Label id="SelectedUnitName" class="SelectedUnitName" text="" />
+				<Panel id="UpgradeContainer" class="UpgradeContainer" />
+			</Panel>
+			<Button id="DeselectBuildingBtn" class="DeselectBuildingBtn" onactivate="DeselectBuilding()">
+				<Panel class="CloseIcon" />
+			</Button>
+		</Panel>
+		<Panel id="TopLeftPanel" class="TopLeftPanel" hittest="true">
+			<Button id="SpectatorLeaderToggle" class="SpectatorToggleButton" hittest="true">
+				<Label id="SpectatorToggleLabel" class="SpectatorToggleLabel" text="HUD OFF" />
+			</Button>
+			<Button id="RulesToggle" class="SpectatorToggleButton" hittest="true" onactivate="ToggleStrategyHud()">
+				<Label class="SpectatorToggleLabel" text="RULES" />
+			</Button>
+		</Panel>
+		<Panel id="ResourceContainer" class="ResourceContainer" hittest="false" />
+		<Panel id="ProgressPanel" class="ProgressPanel Hidden" hittest="false">
+			<Panel id="ProgressBarContainer" class="ProgressBarContainer">
+				<Panel id="ProgressBar" class="ProgressBar" />
+			</Panel>
+		</Panel>
+		<Panel id="GoldSliderPanel" class="SliderPanel Hidden" hittest="true">
+			<Slider id="GoldSlider" direction="horizontal" class="HorizontalSlider" min="5" max="80" value="5" />
+			<Panel id="SliderControls" class="SliderControls">
+				<Label id="SliderValue" class="SliderValue" text="5%" />
+				<Button id="ApplySliderBtn" class="ApplyButton" onactivate="OnApplyGoldSlider()">
+					<Label text="Apply" />
+				</Button>
+			</Panel>
+		</Panel>
+		<Panel id="RightPanelWrapper" class="RightPanelWrapper" hittest="true">
+			<Panel id="RightBuildingPanel" class="RightBuildingPanel" hittest="true">
+				<Panel id="ShopSearchSection" class="ShopSearchSection" hittest="false">
+					<Panel id="SearchBarWrapper" class="SearchBarWrapper">
+						<Panel class="SearchIcon" />
+						<Label class="SearchPlaceholder" text="Поиск" />
+					</Panel>
+					<Panel id="SearchBarButtons" class="SearchBarButtons">
+						<Panel class="SearchBarButton Inactive">
+							<Panel class="SearchBarButtonIcon Suggest" />
+						</Panel>
+						<Panel class="SearchBarButton Inactive">
+							<Panel class="SearchBarButtonIcon Star" />
+						</Panel>
+					</Panel>
+				</Panel>
+				<Panel id="TabContainer" class="TabContainer">
+					<Button id="BuildingTab0" class="BuildingTab Active" onactivate="SwitchBuildingTab(0)">
+						<Label text="РЕСУРСЫ" />
+					</Button>
+					<Button id="BuildingTab1" class="BuildingTab" onactivate="SwitchBuildingTab(1)">
+						<Label text="ЗАЩИТА" />
+					</Button>
+					<Button id="BuildingTab2" class="BuildingTab" onactivate="SwitchBuildingTab(2)">
+						<Label text="БАФЫ" />
+					</Button>
+				</Panel>
+				<Panel id="ShopContentRow" class="ShopContentRow">
+					<Panel id="BuildingGrid" class="BuildingGrid" />
+					<Panel id="TeamItemsSidebar" class="TeamItemsSidebar">
+						<Label class="TeamItemsHeader" text="КОМАНДНЫЕ\nПРЕДМЕТЫ" />
+						<Panel id="TeamItemsList" class="TeamItemsList" />
+					</Panel>
+				</Panel>
+				<Panel id="PinnedItemsFooter" class="PinnedItemsFooter">
+					<Label class="PinnedItemsHeader" text="ЗАКРЕПЛЁННЫЕ ПРЕДМЕТЫ" />
+					<Panel id="PinnedItemsList" class="PinnedItemsList">
+						<DOTAItemImage id="item_ward_observer" class="PinnedItemPlaceholder" itemname="item_ward_observer">
+							<Label class="PinnedItemQuantity" text="3" />
+						</DOTAItemImage>
+						<DOTAItemImage id="item_ward_sentry" class="PinnedItemPlaceholder" itemname="item_ward_sentry">
+							<Label class="PinnedItemQuantity" text="" />
+						</DOTAItemImage>
+						<DOTAItemImage id="item_smoke_of_deceit" class="PinnedItemPlaceholder" itemname="item_smoke_of_deceit">
+							<Label class="PinnedItemQuantity" text="" />
+						</DOTAItemImage>
+					</Panel>
+				</Panel>
+			</Panel>
+		</Panel>
+		<Panel id="NotificationContainer" class="NotificationContainer" hittest="false" />
+		<Panel id="BottomCenterPanel" class="BottomCenterPanel" hittest="true">
+			<Panel id="PlayerAbilitiesSection" class="AbilitiesSection">
+				<Label class="AbilitiesSectionLabel" text="Ваши способности" />
+				<Panel id="PlayerAbilitiesContainer" class="AbilitiesContainer" />
+			</Panel>
+			<Panel id="ThroneAbilitiesSection" class="AbilitiesSection Expandable">
+				<Label class="AbilitiesSectionLabel" text="Способности трона" />
+				<Panel id="ThroneAbilitiesContainer" class="AbilitiesContainer" />
+			</Panel>
+		</Panel>
+	</Panel>
+</root>

@@ -1,0 +1,5 @@
+<root>
+  <Panel>
+    <Image class="LoadingScreenImage" src="file://{images}/loading_screen/your_loading_image.png" />
+  </Panel>
+</root>

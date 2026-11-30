@@ -1,0 +1,8 @@
+"SubTextureDefinition_t"
+{
+    "m_name" "string" ""
+    "m_nWidth" "int" "0"
+    "m_nHeight" "int" "0"
+    "m_nTexelX" "int" "0"
+    "m_nTexelY" "int" "0"
+}

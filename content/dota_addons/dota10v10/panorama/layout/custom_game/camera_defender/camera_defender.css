@@ -1,0 +1,555 @@
+/* Prettified by Source 2 Viewer 17.0.0.0 - https://valveresourceformat.github.io */
+
+.CheatsPanelMain
+{
+	flow-children: right;
+	horizontal-align: right;
+	transition-property: transform;
+	transition-duration: 0.3s;
+	transition-timing-function: ease-in-out;
+	margin-top: 70px;
+	visibility: collapse;
+	width: 270px;
+}
+
+.CheatsPanel
+{
+	padding-bottom: 20px;
+	box-shadow: 0px 0px 6px 2px #000000a5;
+	width: 240px;
+	border: 1px solid #ff01af3f;
+	background-color: gradient(linear, 0% 0%, 0% 100%, from(rgba(221, 40, 127, 0.5)), to(rgba(59, 26, 26, 0.5)));
+	flow-children: down;
+	margin-top: 70px;
+}
+
+.BonusCheatsPanel
+{
+	padding-bottom: 20px;
+	box-shadow: 0px 0px 6px 0px #000000ee;
+	width: 240px;
+	border: 1px solid #f541413f;
+	border-right: 0px solid white;
+	background-color: gradient(linear, 0% 0%, 0% 100%, from(rgba(31, 24, 24, 1)), to(rgba(59, 26, 26, 0.5)));
+	flow-children: down;
+	opacity: 0;
+	overflow: noclip;
+	ignore-parent-flow: true;
+	z-index: 10;
+	horizontal-align: right;
+	margin-top: 140px;
+	margin-right: 240px;
+	min-height: 440px;
+	transition-property: transform, opacity;
+	transition-duration: 0.1s;
+}
+
+.MeepoFront
+{
+	width: 125px;
+	height: 40px;
+	horizontal-align: right;
+	margin-right: 40px;
+	background-image: url("s2r://");
+	background-size: 100%;
+	ignore-parent-flow: true;
+	ui-scale: 120%;
+	margin-top: 27px;
+	z-index: 5;
+}
+
+.CheatsButton
+{
+	vertical-align: center;
+	width: 30px;
+	height: 100px;
+	border: 1px solid #f541413f;
+	background-color: gradient(linear, 0% 0%, 0% 100%, from(rgba(31, 24, 24, 0.7)), to(rgba(59, 26, 26, 0.9)));
+	border-left: 0px solid #f541413f;
+	transform: rotateY(180deg);
+	background-image: url("s2r://panorama/images/control_icons/arrow_solid_left_png.vtex");
+	background-size: 70% 20%;
+	background-repeat: no-repeat;
+	background-position: center;
+	wash-color: rgba(255, 0, 0, 0.815);
+}
+
+.ToggleVisible .CheatsButton
+{
+	transform: rotateY(0deg);
+	border-right: 0px solid #f541413f;
+	border-left: 1px solid #f541413f;
+}
+
+.ToggleVisible
+{
+	transform: translateX(240px);
+}
+
+.CheatsButtonActivate
+{
+	width: 200px;
+	height: 60px;
+	horizontal-align: center;
+	margin: 10px;
+	margin-bottom: 0px;
+	transition-property: brightness;
+	transition-duration: 0.3s;
+	background-size: 100%;
+	background-image: url("s2r://panorama/images/custom_game/button_png.vtex");
+}
+
+.CheatsButtonActivate:hover
+{
+	brightness: 1.6;
+}
+
+.CheatsButtonActivate:active
+{
+	brightness: 0.8;
+}
+
+.CheatsButtonActivateLabel
+{
+	horizontal-align: center;
+	vertical-align: center;
+	font-size: 17px;
+	font-weight: bold;
+	color: rgba(224, 30, 30, 0.952);
+	text-shadow: 0px 0px 4px 2 rgba(105, 8, 8, 0.856);
+	text-transform: uppercase;
+	opacity: 0.9;
+	font-family: Reaver;
+	text-align: center;
+	width: 160px;
+	text-overflow: shrink;
+}
+
+.SelectionModelPanel
+{
+	width: 700px;
+	height: 650px;
+	align: center center;
+	border-top: 2px solid #190217;
+	border-left: 2px solid #190217;
+	border-bottom: 2px solid #190217;
+	border-right: 2px solid #190217;
+	box-shadow: 0px 0px 12px 0px #000000a5;
+	transition-property: opacity;
+	transition-duration: 0.25s;
+	border: 1px solid #7092ee;
+	background-color: gradient(linear, 0% 0%, 0% 100%, from(rgba(18, 30, 44, 0.7)), to(rgba(26, 36, 59, 0.4)));
+	box-shadow: 0px 0px 4px 1 rgba(0, 0, 0, 0.25);
+	flow-children: down;
+}
+
+.SelectionModelPanelHeader
+{
+	width: 100%;
+	height: 40px;
+	background-color: #00000081;
+}
+
+.SelectionModelPanelHeaderLabel
+{
+	horizontal-align: center;
+	vertical-align: center;
+	font-size: 18px;
+	font-weight: bold;
+	color: white;
+	text-shadow: 0px 0px 4px 2 rgba(0, 0, 0, 1);
+	text-transform: uppercase;
+}
+
+.ClosePanel
+{
+	width: 20px;
+	height: 20px;
+	horizontal-align: right;
+	background-image: url("s2r://panorama/images/control_icons/x_close_grey_psd.vtex");
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	transition-property: pre-transform-scale2d, brightness;
+	transition-duration: 0.2s;
+	brightness: 2;
+	margin-top: 10px;
+	margin-right: 10px;
+}
+
+.ClosePanel:hover
+{
+	brightness: 6;
+	pre-transform-scale2d: 1.05;
+}
+
+.ClosePanel:Active
+{
+	pre-transform-scale2d: 0.9;
+}
+
+.ModelsList
+{
+	horizontal-align: center;
+	height: 100%;
+	flow-children: right-wrap;
+	overflow: squish scroll;
+}
+
+.ModelPanel
+{
+	width: 150px;
+	height: 150px;
+	border: 1px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgb(153, 151, 254)), to(rgba(153, 151, 254, 0.2)));
+	margin: 10px;
+	saturation: 0.8;
+	transition-property: border-brush, brightness, saturation;
+	transition-duration: 0.2s;
+}
+
+.ModelPanel:hover
+{
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgb(55, 51, 255)), to(rgba(153, 151, 254, 0.2)));
+	brightness: 1.5;
+	saturation: 1;
+}
+
+.model_scene_panel
+{
+	width: 100%;
+	height: 100%;
+}
+
+.SelectionIslandPanel
+{
+	width: 400px;
+	height: 650px;
+	align: center center;
+	border-top: 2px solid #190217;
+	border-left: 2px solid #190217;
+	border-bottom: 2px solid #190217;
+	border-right: 2px solid #190217;
+	box-shadow: 0px 0px 12px 0px #000000a5;
+	transition-property: opacity;
+	transition-duration: 0.25s;
+	border: 1px solid #7092ee;
+	background-color: gradient(linear, 0% 0%, 0% 100%, from(rgba(18, 30, 44, 0.7)), to(rgba(26, 36, 59, 0.4)));
+	box-shadow: 0px 0px 4px 1 rgba(0, 0, 0, 0.25);
+	flow-children: down;
+}
+
+.IslandList
+{
+	horizontal-align: center;
+	height: 100%;
+	flow-children: down;
+	overflow: squish scroll;
+}
+
+.IslandButton
+{
+	width: 400px;
+	height: 50px;
+	horizontal-align: center;
+	margin: 10px;
+	margin-bottom: 0px;
+	background-color: rgba(93, 103, 199, 0.25);
+	border: 1px solid rgb(13, 23, 70);
+	transition-property: brightness;
+	transition-duration: 0.3s;
+}
+
+.IslandButton:hover
+{
+	brightness: 2.0;
+}
+
+.IslandButtonLabel
+{
+	horizontal-align: center;
+	vertical-align: center;
+	font-size: 24px;
+	font-weight: bold;
+	color: white;
+	text-shadow: 0px 0px 4px 2 rgba(0, 0, 0, 1);
+	text-transform: uppercase;
+}
+
+.SelectionTeamPanel
+{
+	width: 1300px;
+	height: 650px;
+	align: center center;
+	border-top: 2px solid #190217;
+	border-left: 2px solid #190217;
+	border-bottom: 2px solid #190217;
+	border-right: 2px solid #190217;
+	box-shadow: 0px 0px 12px 0px #000000a5;
+	transition-property: opacity;
+	transition-duration: 0.25s;
+	border: 1px solid #7092ee;
+	background-color: gradient(linear, 0% 0%, 0% 100%, from(rgba(18, 30, 44, 0.7)), to(rgba(26, 36, 59, 0.4)));
+	box-shadow: 0px 0px 4px 1 rgba(0, 0, 0, 0.25);
+	flow-children: down;
+}
+
+.TeamsList
+{
+	flow-children: right;
+	horizontal-align: center;
+	height: 100%;
+}
+
+.TeamLine
+{
+	width: 300px;
+	height: 100%;
+	background-color: rgba(93, 103, 199, 0.04);
+	border: 1px solid #7092ee;
+	margin-left: 10px;
+	margin-right: 10px;
+	flow-children: down;
+}
+
+.TeamHeader
+{
+	width: 100%;
+	height: 40px;
+	background-color: rgba(93, 103, 199, 0.25);
+	border: 1px solid rgb(13, 23, 70);
+}
+
+.TeamName
+{
+	horizontal-align: center;
+	vertical-align: center;
+	font-size: 18px;
+	font-weight: bold;
+	color: white;
+	text-shadow: 0px 0px 4px 2 rgba(0, 0, 0, 1);
+	text-transform: uppercase;
+}
+
+.PlayersTeam
+{
+	flow-children: down;
+	width: 100%;
+	height: 100%;
+}
+
+.PlayerPanel
+{
+	width: 100%;
+	height: 50px;
+	background-color: rgba(93, 103, 199, 0.05);
+	border: 1px solid rgb(13, 23, 70);
+	flow-children: right;
+}
+
+.PlayerPanelDrag
+{
+	width: 200px;
+	height: 50px;
+	background-color: rgba(93, 103, 199, 0.05);
+	border: 1px solid rgb(13, 23, 70);
+	flow-children: right;
+}
+
+.PlayerPanel:hover
+{
+	brightness: 1.2;
+}
+
+.PlayerHeroImage
+{
+	width: 50px;
+	height: 30px;
+	vertical-align: center;
+	margin-left: 10px;
+}
+
+.PlayerNameLabel
+{
+	vertical-align: center;
+	font-size: 14px;
+	font-weight: bold;
+	color: white;
+	text-shadow: 0px 0px 4px 2 rgba(0, 0, 0, 1);
+	text-transform: uppercase;
+	margin-left: 20px;
+}
+
+.FullOpacityPanel
+{
+	opacity: 0;
+}
+
+.CameraDistancePanel
+{
+	background-color: gradient( linear, 0% 50%, 100% 100%, from( #1B1F27 ), to( #0A0B0D ) );
+	box-shadow: 0px 6px 24px -8px rgba(0, 0, 0, 0.8);
+	transition-property: brightness;
+	transition-duration: 0.2s;
+	width: 280px;
+	height: 100px;
+	horizontal-align: left;
+	vertical-align: bottom;
+	margin-bottom: 290px;
+	flow-children: down;
+	transition-property: opacity;
+	transition-duration: 0.1s;
+}
+
+.ChooseRune
+{
+	horizontal-align: center;
+	color: white;
+	font-weight: semi-bold;
+	font-size: 14px;
+	text-transform: uppercase;
+	margin: 5px;
+}
+
+#Slider
+{
+	width: 80%;
+	horizontal-align: center;
+}
+
+.CameraDistance
+{
+	color: white;
+	font-weight: semi-bold;
+	text-transform: uppercase;
+	font-size: 20px;
+	horizontal-align: center;
+	margin-top: -16px;
+}
+
+.blood_fx
+{
+	width: 200px;
+	height: 200px;
+	horizontal-align: right;
+	ignore-parent-flow: true;
+	transform: translateX(70px) translateY(30px);
+	opacity: 0.9;
+}
+
+.blood_fx_2
+{
+	width: 200px;
+	height: 200px;
+	horizontal-align: right;
+	ignore-parent-flow: true;
+	transform: translateX(-110px) translateY(240px);
+	opacity: 0.9;
+}
+
+.MeepoEyeOne
+{
+	ignore-parent-flow: true;
+	width: 50px;
+	height: 50px;
+	z-index: 10;
+	horizontal-align: right;
+	transform: translateX(-101px) translateY(2px);
+	opacity: 0.7;
+}
+
+.MeepoEyeTwo
+{
+	ignore-parent-flow: true;
+	width: 50px;
+	height: 50px;
+	z-index: 10;
+	horizontal-align: right;
+	transform: translateX(-81px) translateY(2px);
+	opacity: 0.7;
+}
+
+.CheatsButtonActivateBonus
+{
+	width: 200px;
+	height: 60px;
+	horizontal-align: center;
+	margin: 10px;
+	margin-bottom: 0px;
+	transition-property: brightness, saturation;
+	transition-duration: 0.2s;
+	background-size: 100%;
+	background-image: url("s2r://panorama/images/custom_game/button_png.vtex");
+	saturation: 0.1;
+}
+
+.CheatsButtonActivateBonus:hover
+{
+	brightness: 1.6;
+	saturation: 1;
+}
+
+.CheatsButtonActivateBonus:active
+{
+	brightness: 0.8;
+}
+
+.panel_border
+{
+	width: 100%;
+	height: 2px;
+	background-color: rgb(97, 0, 0);
+}
+
+.PlayerPanel
+{
+	width: 200px;
+	height: 60px;
+	horizontal-align: center;
+	margin: 10px;
+	margin-bottom: 0px;
+	transition-property: brightness, saturation;
+	transition-duration: 0.2s;
+	background-size: 100%;
+	background-image: url("s2r://panorama/images/custom_game/button_png.vtex");
+	saturation: 0.1;
+}
+
+.PlayerPanel:hover
+{
+	brightness: 1.6;
+	saturation: 1;
+}
+
+.PlayerPanel:active
+{
+	brightness: 0.8;
+}
+
+.HeroImage
+{
+	width: 50px;
+	height: 50px;
+	vertical-align: center;
+	margin-left: 5px;
+}
+
+.PlayerName
+{
+	width: 120px;
+	color: white;
+	font-weight: bold;
+	color: rgba(224, 30, 30, 0.952);
+	text-shadow: 0px 0px 4px 2 rgba(105, 8, 8, 0.856);
+	text-transform: uppercase;
+	text-transform: uppercase;
+	font-size: 20px;
+	vertical-align: center;
+	margin-left: 10px;
+	text-overflow: shrink;
+}
+
+.NumberEntryPlayersCounter
+{
+	align: center center;
+}
+

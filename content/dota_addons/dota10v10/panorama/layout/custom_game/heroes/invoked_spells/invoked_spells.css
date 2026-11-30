@@ -1,0 +1,235 @@
+.InvokedSpellsRoot {
+    width: 100%;
+    height: 100%;
+    visibility: collapse;
+}
+
+.InvokedSpellsRoot.Visible {
+    visibility: visible;
+}
+
+.SpellListToggleBtn {
+    horizontal-align: center;
+    vertical-align: bottom;
+    margin-bottom: 138px;
+    margin-left: 84px;
+    width: 58px;
+    height: 19px;
+    padding: 0px 3px;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #2a3447f5 ), to( #131822fa ) );
+    border: 1px solid #6b7d99;
+    border-radius: 3px;
+    box-shadow: 0px 1px 6px #000000cc;
+    transition-property: border-color, background-color, transform;
+    transition-duration: 0.1s;
+}
+
+.SpellListToggleBtn:hover {
+    border-color: #ffd166;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #384660fa ), to( #1c2433fa ) );
+}
+
+.SpellListToggleBtn:active {
+    transform: translateY(1px);
+}
+
+#SpellListToggleLabel {
+    align: center center;
+    color: #e6dcc8;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    text-shadow: 0px 1px 2px #000000;
+    text-align: center;
+}
+
+.SpellListWindow {
+    horizontal-align: center;
+    vertical-align: bottom;
+    margin-bottom: 205px;
+    padding: 12px 14px 14px 14px;
+    flow-children: down;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #141923f2 ), to( #0a0d13f8 ) );
+    border: 1px solid #526482;
+    border-radius: 6px;
+    box-shadow: 0px 8px 32px #000000dd;
+    visibility: collapse;
+}
+
+.SpellListWindow.Open {
+    visibility: visible;
+}
+
+.SpellListHeader {
+    width: 100%;
+    flow-children: right;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #2c374b;
+}
+
+.SpellListTitle {
+    color: #ffd166;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    vertical-align: center;
+    text-shadow: 0px 1px 4px #000000;
+}
+
+.SpellListSubtitle {
+    color: #9eb0cc;
+    font-size: 13px;
+    vertical-align: center;
+    margin-left: 10px;
+}
+
+.SpellListCloseBtn {
+    horizontal-align: right;
+    vertical-align: center;
+    width: 24px;
+    height: 24px;
+    background-color: #262f40;
+    border: 1px solid #495a78;
+    border-radius: 3px;
+}
+
+.SpellListCloseBtn:hover {
+    background-color: #8a2c38;
+    border-color: #ff6b7a;
+}
+
+.SpellListCloseBtn Label {
+    align: center center;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.SpellListColumns {
+    flow-children: right;
+}
+
+.SpellColumn {
+    flow-children: down;
+    width: 280px;
+    margin-right: 10px;
+    background-color: #0e121acc;
+    border: 1px solid #242e40;
+    border-radius: 4px;
+    padding: 6px 8px;
+}
+
+.SpellColumn.LastColumn {
+    margin-right: 0px;
+}
+
+.ColumnHeader {
+    width: 100%;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.6px;
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid #253042;
+    text-align: center;
+}
+
+.ColumnHeader.Q { color: #54a8ff; }
+.ColumnHeader.W { color: #c76bff; }
+.ColumnHeader.E { color: #ff7a45; }
+.ColumnHeader.Default { color: #d6e1f2; }
+
+.SpellRow {
+    width: 100%;
+    height: 36px;
+    flow-children: right;
+    padding: 3px 5px;
+    margin-bottom: 3px;
+    border-radius: 3px;
+    background-color: #161c2899;
+    border: 1px solid transparent;
+}
+
+.SpellRow:hover {
+    background-color: #232d40dd;
+    border-color: #4f6488;
+}
+
+.SpellRow.OnCooldown {
+    opacity: 0.55;
+}
+
+.SpellIconWrap {
+    width: 30px;
+    height: 30px;
+    vertical-align: center;
+    border-radius: 3px;
+    border: 1px solid #3c4b66;
+}
+
+.SpellIcon {
+    width: 100%;
+    height: 100%;
+}
+
+.SpellCDLabel {
+    align: center center;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    text-shadow: 0px 0px 4px #000000, 0px 0px 4px #000000;
+    visibility: collapse;
+}
+
+.SpellRow.OnCooldown .SpellCDLabel {
+    visibility: visible;
+}
+
+.SpellName {
+    width: fill-parent-flow(1.0);
+    vertical-align: center;
+    margin-left: 8px;
+    margin-right: 6px;
+    color: #e4ebf5;
+    font-size: 13px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.OrbBadges {
+    flow-children: right;
+    vertical-align: center;
+}
+
+.OrbBadge {
+    width: 20px;
+    height: 20px;
+    margin-left: 3px;
+    border-radius: 10px;
+    border: 1px solid #ffffff44;
+    box-shadow: 0px 1px 3px #000000aa;
+}
+
+.OrbBadge Label {
+    align: center center;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: bold;
+    text-shadow: 0px 1px 2px #000000;
+}
+
+.OrbBadge.Q {
+    background-color: gradient( radial, 50% 50%, 0% 0%, 60% 60%, from( #4db2ff ), to( #1559b8 ) );
+    border-color: #87ceff;
+}
+
+.OrbBadge.W {
+    background-color: gradient( radial, 50% 50%, 0% 0%, 60% 60%, from( #d47aff ), to( #701cb8 ) );
+    border-color: #eab5ff;
+}
+
+.OrbBadge.E {
+    background-color: gradient( radial, 50% 50%, 0% 0%, 60% 60%, from( #ff8447 ), to( #b8300e ) );
+    border-color: #ffb894;
+}

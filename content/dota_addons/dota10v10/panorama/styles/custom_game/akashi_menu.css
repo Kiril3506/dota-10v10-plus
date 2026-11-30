@@ -1,0 +1,51 @@
+.AkashiHUD {
+    width: 100%;
+    height: 100%;
+    /* Гарантируем, что слой находится поверх стандартного HUD */
+    z-index: 1000; 
+}
+
+#AkashiTalentButton {
+    width: 40px;
+    height: 40px;
+    
+    /* Временно ставим красный фон, чтобы найти кнопку на экране */
+    background-color: red; 
+    background-image: url("s2r://panorama/images/hud/reborn/icon_info_psd.vtex");
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    vertical-align: bottom;
+    horizontal-align: center;
+
+    /* Координаты для расположения слева от центральной панели */
+    /* Начни с этих значений и меняй их в Panorama Debugger (F6) */
+    margin-left: -700px; 
+    margin-bottom: 120px;
+
+    visibility: visible;
+    opacity: 1.0;
+}
+
+#AkashiTalentButton:hover {
+    wash-color: white;
+    pre-transform-scale2d: 1.1;
+}
+
+/* Главное меню */
+#MainContainer {
+    vertical-align: center;
+    horizontal-align: center;
+    flow-children: down;
+    background-color: rgba(0, 0, 0, 0.95);
+    border: 2px solid #8B0000;
+    border-radius: 8px;
+    padding: 20px;
+    min-width: 400px;
+}
+
+#MainContainer.Hidden {
+    opacity: 0.0;
+    pre-transform-scale2d: 0.8;
+}

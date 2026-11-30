@@ -1,0 +1,37 @@
+.LeaderToggleContainer {
+    flow-children: right;
+    margin: 8px;
+    padding: 6px;
+    background-color: #1a1e24;
+    border: 1px solid #3c414a;
+    border-radius: 4px;
+    vertical-align: middle;
+}
+
+.ToggleLabel {
+    font-size: 18px;
+    color: #b0bac5;
+    margin-right: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.LeaderCheckBox {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+    wash-color: #4b6c8e;
+    transition: wash-color 0.1s ease-in-out;
+}
+
+.LeaderCheckBox:checked {
+    wash-color: #70c070;   /* зелёный, когда включено */
+}
+
+.ToggleStatusLabel {
+    font-size: 16px;
+    color: #ffd966;
+    font-weight: bold;
+    text-transform: uppercase;
+    min-width: 60px;
+}

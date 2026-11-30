@@ -1,0 +1,5 @@
+<root> 
+  <Panel class="AddonLoadingRoot">
+      <Image id="HeroCard" class="SeqImg" src="s2r://panorama/images/heroes/npc_dota_hero_venom_png.vtex" /> 
+  </Panel>
+</root>

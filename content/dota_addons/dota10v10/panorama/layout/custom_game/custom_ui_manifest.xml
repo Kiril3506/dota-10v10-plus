@@ -1,0 +1,39 @@
+<root>
+	<scripts>
+		<include src="s2r://panorama/scripts/custom_game/main.vjs_c" />
+		<include src="s2r://panorama/scripts/custom_game/replaceheroimage.vjs_c" />
+		<include src="s2r://panorama/scripts/custom_game/replacegold.vjs_c" />
+		<include src="file://{resources}/scripts/custom_game/vector_targeting.js" />
+	</scripts>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+	</styles>
+	<Panel>
+		<CustomUIElement type="GameSetup" layoutfile="s2r://panorama/layout/custom_game/team_select/team_select.vxml_c" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/vector_target.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/akashi_menu.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/blessings.xml" />
+		<CustomUIElement type="FlyoutScoreboard" layoutfile="s2r://panorama/layout/custom_game/flyout_scoreboard/multiteam_flyout_scoreboard.vxml_c" />
+		<CustomUIElement type="Hud" layoutfile="s2r://panorama/layout/custom_game/board/boards.vxml_c" />
+		<CustomUIElement type="Hud" layoutfile="s2r://panorama/layout/custom_game/battlepass.vxml_c" />
+		<CustomUIElement type="Hud" layoutfile="s2r://panorama/layout/custom_game/point_info/point_info.vxml_c" />
+		<CustomUIElement type="Hud" layoutfile="s2r://panorama/layout/custom_game/end_screen_2.vxml_c" />
+		<CustomUIElement type="EndScreen" layoutfile="s2r://panorama/layout/custom_game/end_screen_2.vxml_c" />
+		<CustomUIElement type="Hud" layoutfile="s2r://panorama/layout/custom_game/react/hud_lottery/layout.vxml_c" />
+		<CustomUIElement type="Hud" layoutfile="s2r://panorama/layout/custom_game/react/hud_main/layout.vxml_c" />
+		<CustomUIElement type="EndScreen" layoutfile="s2r://panorama/layout/custom_game/react/hud_main/layout.vxml_c" />
+		<CustomUIElement type="EndScreen" layoutfile="s2r://panorama/layout/custom_game/images.vxml_c" />
+		<CustomUIElement type="HeroSelection" layoutfile="file://{resources}/layout/custom_game/pick_button.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/ring_hud/ring_hud.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/invoked_spells/invoked_spells.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/pucci_quests/pucci_quests.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/scpscreamer/scpscreamer.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/saitama_punch/saitama_punch.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/freddy_screamer/freddy_screamer.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/nolik_energy/nolik_energy.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/shelby_panel/shelby_panel.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/meeponegeroi/meeponegeroi.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/high_five/high_five.xml" />
+		<CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/player_tips.xml" />
+	</Panel>
+</root>

@@ -1,0 +1,858 @@
+.MainContainer { 
+
+    width: 100%; 
+
+    height: 100%; 
+
+}
+
+
+
+#CustomPickButton {
+
+    align: center top; 
+
+    margin-top: 120px; 
+
+    min-width: 240px; 
+
+    padding: 10px 24px;
+
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #2c3e50 ), to( #1a252f ) );
+
+    border: 1px solid #4a6785;
+
+    border-radius: 6px;
+
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.6);
+
+    transition-property: brightness, box-shadow, transform;
+
+    transition-duration: 0.15s;
+
+}
+
+
+
+#CustomPickButton:hover {
+
+    brightness: 1.25;
+
+    box-shadow: 0px 6px 20px rgba(74, 103, 133, 0.5);
+
+    transform: scale3d(1.02, 1.02, 1.0);
+
+}
+
+
+
+#CustomPickButton Label { 
+
+    color: #ffffff; 
+
+    font-size: 19px; 
+
+    align: center center; 
+
+    text-transform: uppercase; 
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.8);
+
+}
+
+
+
+#CustomMenuRoot {
+
+    align: center center; 
+
+    width: 88%; 
+
+    height: 82%; 
+
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( rgba(14, 18, 26, 0.97) ), to( rgba(9, 11, 16, 0.98) ) );
+
+    border: 1px solid rgba(80, 110, 150, 0.4);
+
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 50px rgba(0, 0, 0, 0.9), inset 0px 0px 1px 1px rgba(255, 255, 255, 0.06);
+
+    visibility: collapse; 
+
+    flow-children: right;
+
+}
+
+
+
+.MenuVisible #CustomMenuRoot { 
+
+    visibility: visible; 
+
+}
+
+
+
+#LeftZone { 
+
+    width: 72%; 
+
+    height: 100%; 
+
+    padding: 22px 20px 20px 24px; 
+
+    flow-children: down; 
+
+}
+
+
+
+#AttributeButtons { 
+
+    flow-children: right; 
+
+    margin-bottom: 16px; 
+
+    vertical-align: center;
+
+}
+
+
+
+.AttrBtn {
+
+    width: 58px; 
+
+    height: 58px; 
+
+    margin-right: 14px; 
+
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1e2430 ), to( #131720 ) ); 
+
+    border: 1px solid #364154;
+
+    border-radius: 8px;
+
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.5);
+
+    transition-property: brightness, box-shadow, transform, border;
+
+    transition-duration: 0.15s;
+
+}
+
+
+
+.AttrBtn:hover {
+
+    brightness: 1.3;
+
+    transform: scale3d(1.05, 1.05, 1.0);
+
+    border: 1px solid #5d7499;
+
+    box-shadow: 0px 4px 12px rgba(93, 116, 153, 0.4);
+
+}
+
+
+
+.AttrBtn.Active { 
+
+    brightness: 1.5; 
+
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( rgba(255, 215, 0, 0.2) ), to( rgba(180, 140, 0, 0.1) ) ); 
+
+    border: 1px solid #ffd700;
+
+    box-shadow: 0px 0px 14px rgba(255, 215, 0, 0.5);
+
+}
+
+
+
+/* Контейнер, который отвечает за общий скролл */
+
+#HeroesScrollContainer {
+
+    width: 100%;
+
+    height: fill-parent-flow(1.0);
+
+    flow-children: down;
+
+    overflow: squish scroll;
+
+    padding-right: 8px;
+
+}
+
+
+
+/* Стилизация скроллбара */
+
+#HeroesScrollContainer VerticalScrollBar,
+
+#HeroesGrid VerticalScrollBar {
+
+    width: 8px;
+
+    margin: 4px 0px;
+
+    background-color: rgba(0, 0, 0, 0.4);
+
+    border-radius: 4px;
+
+}
+
+
+
+#HeroesScrollContainer VerticalScrollBar .ScrollThumb,
+
+#HeroesGrid VerticalScrollBar .ScrollThumb {
+
+    background-color: #3b495d;
+
+    border-radius: 4px;
+
+    transition-property: background-color;
+
+    transition-duration: 0.15s;
+
+}
+
+
+
+#HeroesScrollContainer VerticalScrollBar .ScrollThumb:hover,
+
+#HeroesGrid VerticalScrollBar .ScrollThumb:hover {
+
+    background-color: #5d7499;
+
+}
+
+
+
+/* Сетки работающих и неработающих героев */
+
+#HeroesGrid, #DisabledHeroesGrid { 
+
+    width: 100%; 
+
+    height: fit-children; 
+
+    flow-children: right-wrap; 
+
+}
+
+
+
+/* Карточки героев */
+
+.HeroCard { 
+
+    width: 120px; 
+
+    height: 168px; 
+
+    margin: 6px; 
+
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1b202a ), to( #11141c ) ); 
+
+    border: 1px solid rgba(255, 255, 255, 0.08); 
+
+    border-radius: 6px;
+
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.6);
+
+    transition-property: transform, box-shadow, border, brightness;
+
+    transition-duration: 0.15s;
+
+}
+
+
+
+.HeroCard:hover {
+
+    transform: scale3d(1.05, 1.05, 1.0);
+
+    brightness: 1.2;
+
+    z-index: 10;
+
+}
+
+
+
+.HeroCard.strength:hover {
+
+    border: 1px solid #e74c3c;
+
+    box-shadow: 0px 0px 14px rgba(231, 76, 60, 0.6);
+
+}
+
+
+
+.HeroCard.agility:hover {
+
+    border: 1px solid #2ecc71;
+
+    box-shadow: 0px 0px 14px rgba(46, 204, 113, 0.6);
+
+}
+
+
+
+.HeroCard.intelligence:hover {
+
+    border: 1px solid #00c3ff;
+
+    box-shadow: 0px 0px 14px rgba(0, 195, 255, 0.6);
+
+}
+
+
+
+.HeroCard.universal:hover {
+
+    border: 1px solid #bf55ec;
+
+    box-shadow: 0px 0px 14px rgba(191, 85, 236, 0.6);
+
+}
+
+
+
+.HeroCard.FilteredOut { 
+
+    visibility: collapse; 
+
+}
+
+
+
+#HeroIcon { 
+
+    width: 100%; 
+
+    height: 80%; 
+
+    border-top-left-radius: 5px;
+
+    border-top-right-radius: 5px;
+
+}
+
+
+
+.HeroNameLabel { 
+
+    color: #e5e9f0; 
+
+    font-size: 13px; 
+
+    align: center center; 
+
+    text-transform: uppercase; 
+
+    font-weight: bold;
+
+    letter-spacing: 0.5px;
+
+    text-shadow: 0px 1px 3px rgba(0, 0, 0, 0.9);
+
+}
+
+
+
+/* Заголовок "НЕ РАБОТАЮЩИЕ ПЕРСОНАЖИ" */
+
+.DisabledSectionLabel {
+
+    color: #ff5252;
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+    text-transform: uppercase;
+
+    margin-top: 30px;
+
+    margin-bottom: 12px;
+
+    margin-left: 6px;
+
+    letter-spacing: 1.5px;
+
+    border-bottom: 1px solid rgba(255, 82, 82, 0.3);
+
+    width: 100%;
+
+    padding-bottom: 6px;
+
+    text-shadow: 0px 0px 8px rgba(255, 82, 82, 0.4);
+
+}
+
+
+
+#DisabledHeroesGrid .HeroCard {
+
+    saturation: 0.15;
+
+    brightness: 0.45;
+
+    border: 1px solid #4a2222;
+
+}
+
+
+
+#DisabledHeroesGrid .HeroCard:hover {
+
+    brightness: 0.7;
+
+    border: 1px solid #772222;
+
+    box-shadow: 0px 0px 10px rgba(150, 30, 30, 0.4);
+
+}
+
+
+
+/* Правая панель */
+
+#RightZone {
+
+    width: 28%; 
+
+    height: 100%; 
+
+    padding: 22px 20px 20px 20px; 
+
+    flow-children: down;
+
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( rgba(18, 22, 31, 0.95) ), to( rgba(11, 14, 20, 0.98) ) ); 
+
+    border-left: 1px solid rgba(80, 110, 150, 0.25);
+
+}
+
+
+
+.AbilityGroup {
+
+    horizontal-align: center;
+
+    flow-children: right-wrap; 
+
+    max-width: 320px; 
+
+    visibility: collapse;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+.AbilityGroup.Visible { 
+
+    visibility: visible; 
+
+}
+
+
+
+.AbilityGroup DOTAAbilityImage { 
+
+    width: 48px; 
+
+    height: 48px; 
+
+    margin: 4px; 
+
+    border: 1px solid #3c4b60; 
+
+    border-radius: 4px;
+
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.5);
+
+    transition-property: transform, brightness, border, box-shadow;
+
+    transition-duration: 0.15s;
+
+}
+
+
+
+.AbilityGroup DOTAAbilityImage:hover {
+
+    transform: scale3d(1.1, 1.1, 1.0);
+
+    brightness: 1.3;
+
+    border: 1px solid #ffd700;
+
+    box-shadow: 0px 0px 10px rgba(255, 215, 0, 0.6);
+
+}
+
+
+
+.AspectGroup { 
+
+    horizontal-align: center; 
+
+    flow-children: right; 
+
+    visibility: collapse; 
+
+    margin-bottom: 15px; 
+
+}
+
+
+
+.AspectGroup.Visible { 
+
+    visibility: visible; 
+
+}
+
+
+
+.AspectHexContainer { 
+
+    flow-children: down; 
+
+    margin: 0px 10px; 
+
+}
+
+
+
+.AspectHexContainer DOTAAbilityImage { 
+
+    width: 42px; 
+
+    height: 42px; 
+
+    border: 1px solid #ce961a; 
+
+    border-radius: 4px;
+
+}
+
+
+
+.AspectHexContainer Label { 
+
+    color: #ffd700; 
+
+    font-size: 11px; 
+
+    font-weight: bold; 
+
+    horizontal-align: center; 
+
+    margin-top: 3px; 
+
+    text-shadow: 0px 1px 3px rgba(0, 0, 0, 0.9);
+
+}
+
+
+
+.AghanimsIcon { 
+
+    border: 1px solid #00c3ff !important; 
+
+    box-shadow: 0px 0px 8px rgba(0, 195, 255, 0.5);
+
+}
+
+
+
+#HeroPreview { 
+
+    width: 100%; 
+
+    height: 440px; 
+
+    horizontal-align: center; 
+
+}
+
+
+
+#PickHeroButton {
+
+    width: fill-parent-flow(1.2); 
+
+    padding: 16px 14px;
+
+    margin-right: 12px; 
+
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #27ae60 ), to( #145a32 ) );
+
+    border: 1px solid #2ecc71; 
+
+    border-radius: 6px;
+
+    box-shadow: 0px 4px 18px rgba(39, 174, 96, 0.4);
+
+    vertical-align: bottom;
+
+    transition-property: brightness, box-shadow, transform;
+
+    transition-duration: 0.15s;
+
+}
+
+
+
+#PickHeroButton:hover {
+
+    brightness: 1.25;
+
+    box-shadow: 0px 6px 24px rgba(46, 204, 113, 0.7);
+
+    transform: scale3d(1.02, 1.02, 1.0);
+
+}
+
+
+
+#PickHeroButton Label { 
+
+    color: #ffffff; 
+
+    font-size: 21px; 
+
+    align: center center; 
+
+    font-weight: bold; 
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.85);
+
+}
+
+
+
+.AbilityGroup.FriskSpecialLayout {
+
+    flow-children: down; 
+
+    max-width: 450px;
+
+    horizontal-align: center;
+
+}
+
+
+
+.FriskRow {
+
+    flow-children: right;
+
+    margin-bottom: 6px;
+
+    padding: 5px;
+
+    background-color: rgba(0, 0, 0, 0.45);
+
+    border-radius: 6px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+}
+
+
+
+.FriskRowLabel {
+
+    width: 90px;
+
+    vertical-align: center;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    text-transform: uppercase;
+
+    margin-right: 10px;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+.PacifistLabel { color: #ffd700; text-shadow: 0px 0px 8px rgba(255, 215, 0, 0.4); }
+
+.NeutralLabel  { color: #ffffff; text-shadow: 0px 0px 8px rgba(255, 255, 255, 0.4); }
+
+.GenocideLabel { color: #ff3333; text-shadow: 0px 0px 8px rgba(255, 51, 51, 0.6); }
+
+
+
+.FriskRow DOTAAbilityImage {
+
+    width: 40px;
+
+    height: 40px;
+
+    margin: 2px;
+
+    border: 1px solid #3c4b60;
+
+    border-radius: 4px;
+
+    transition-property: border, brightness, transform;
+
+    transition-duration: 0.15s;
+
+}
+
+
+
+.FriskRow DOTAAbilityImage:hover {
+
+    brightness: 1.4;
+
+    border: 1px solid #ffd700;
+
+    transform: scale3d(1.1, 1.1, 1.0);
+
+}
+
+
+
+
+
+/* Контейнер кнопок выбора и рандома */
+
+#PickActionsContainer {
+
+    width: 100%;
+
+    flow-children: right;
+
+    vertical-align: bottom;
+
+    margin-top: 10px;
+
+}
+
+
+
+#RandomHeroButton {
+
+    width: fill-parent-flow(0.8);
+
+    padding: 16px 10px;
+
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #8e44ad ), to( #4a235a ) );
+
+    border: 1px solid #af7ac5;
+
+    border-radius: 6px;
+
+    box-shadow: 0px 4px 18px rgba(142, 68, 173, 0.45);
+
+    transition-property: brightness, box-shadow, transform;
+
+    transition-duration: 0.15s;
+
+}
+
+
+
+#RandomHeroButton:hover {
+
+    brightness: 1.25;
+
+    box-shadow: 0px 6px 24px rgba(175, 122, 197, 0.7);
+
+    transform: scale3d(1.02, 1.02, 1.0);
+
+}
+
+
+
+#RandomHeroButton:active {
+
+    transform: scale3d(0.98, 0.98, 1.0);
+
+}
+
+
+
+#RandomHeroButton Label {
+
+    color: #ffffff;
+
+    font-size: 20px;
+
+    align: center center;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.85);
+
+}
+
+
+
+/* Custom Pick Highlight Backgrounds */
+.HeroCard.CustomGreen {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #145a32 ), to( #0b2e19 ) );
+    border: 2px solid #2ecc71;
+    box-shadow: 0px 0px 12px rgba(46, 204, 113, 0.6);
+}
+
+.HeroCard.CustomGreen:hover {
+    border: 2px solid #58d68d;
+    box-shadow: 0px 0px 18px rgba(46, 204, 113, 0.9);
+}
+
+.HeroCard.CustomGreen .HeroNameLabel {
+    background-color: rgba(20, 90, 50, 0.85);
+    color: #abebc6;
+    text-shadow: 0px 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+.HeroCard.CustomYellow {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #7d6608 ), to( #3e3304 ) );
+    border: 2px solid #f1c40f;
+    box-shadow: 0px 0px 12px rgba(241, 196, 15, 0.6);
+}
+
+.HeroCard.CustomYellow:hover {
+    border: 2px solid #f9e79f;
+    box-shadow: 0px 0px 18px rgba(241, 196, 15, 0.9);
+}
+
+.HeroCard.CustomYellow .HeroNameLabel {
+    background-color: rgba(125, 102, 8, 0.85);
+    color: #fef9e7;
+    text-shadow: 0px 1px 4px rgba(0, 0, 0, 0.9);
+}

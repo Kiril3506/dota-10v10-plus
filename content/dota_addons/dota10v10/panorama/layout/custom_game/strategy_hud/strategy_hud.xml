@@ -1,0 +1,22 @@
+<!-- xml reconstructed by Source 2 Viewer 17.0.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/strategy_hud/strategy_hud.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/scripts/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/strategy_hud/strategy_hud.vjs_c" />
+	</scripts>
+	<Panel style="width:100%;height:100%;" hittest="false">
+		<Panel id="MeepoBuilderRulesPanel" class="StrategyGameRulesPanel" hittest="true">
+			<Panel id="StrategyLeaderPanel" class="StrategyLeaderPanel">
+				<Label text="★ ВЫ ЛИДЕР ★" class="StrategyLeaderText" />
+			</Panel>
+			<Panel class="HeaderRow">
+				<Label id="RulesTitle" class="StrategyRuleHeader" text="ИНФОРМАЦИЯ О ИГРЕ" />
+			</Panel>
+			<Panel id="RulesContent" class="StrategyRuleContent" />
+		</Panel>
+	</Panel>
+</root>

@@ -1,0 +1,26 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/layout/custom_game/heroes/nolik_energy/nolik_energy.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/util.js" />
+        <include src="file://{resources}/layout/custom_game/heroes/nolik_energy/nolik_energy.js" />
+    </scripts>
+    <Panel class="Main" hittest="false">
+        <Panel id="NolikEnergyPanel" hittest="false" style="visibility: collapse;">
+            <Panel id="EnergyPanelBackground" hittest="false">
+                <Panel id="EnergyPanelBackgroundGreen" hittest="false" />
+            </Panel>
+            <DOTAAbilityImage id="NolikEnergyImage" abilityname="nolik_empty1" hittest="false" />
+            <Label id="Energy" text="0 / 0" hittest="false" />
+        </Panel>
+        <Panel id="MonikaStatsPanel" hittest="false" style="visibility: collapse;">
+            <Panel id="MonikaStatsPanelBackground" hittest="false">
+                <Panel id="MonikaStatsPanelBackgroundGreen" hittest="false" />
+            </Panel>
+            <DOTAAbilityImage id="MonikaStatsImage" abilityname="monika_fourthwall" hittest="false" />
+            <Label id="MonikaStats" text="0 / 0" hittest="false" />
+        </Panel>
+    </Panel>
+</root>

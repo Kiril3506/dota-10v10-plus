@@ -1,0 +1,41 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/layout/custom_game/player_tips.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/utils.js" />
+        <include src="file://{resources}/scripts/custom_game/player_tips.js" />
+    </scripts>
+    <snippets>
+        <snippet name="PlayerTipToast">
+            <Panel class="ToastPanel">
+                <Panel id="SourceHero">
+                    <Image id="SourceHeroImage" class="TipHeroImage" />
+                    <Label id="SourceHeroLabel" class="TipHeroLabel" />
+                </Panel>
+                <Panel id="ArrowContainer">
+                    <Label id="TipLabel" text="#DOTA_TipNotification" />
+                    <Panel id="Tip">
+                        <Image id="TipCustomImage" />
+                    </Panel>
+                </Panel>
+                <Panel id="TargetHero">
+                    <Image id="TargetHeroImage" class="TipHeroImage" />
+                    <Label id="TargetHeroLabel" class="TipHeroLabel" />
+                </Panel>
+            </Panel>
+        </snippet>
+        <snippet name="TopBarTipButton">
+            <Panel class="TopBarTipContainer" hittest="false">
+                <Button id="PlayerTipButton">
+                    <Panel id="PlayerTipImage" />
+                    <Label id="PlayerTipLabel" text="TIP" />
+                </Button>
+            </Panel>
+        </snippet>
+    </snippets>
+    <Panel style="width: 100%; height: 100%;" hittest="false">
+        <Panel id="PlayerTipsContainer" hittest="false" />
+    </Panel>
+</root>

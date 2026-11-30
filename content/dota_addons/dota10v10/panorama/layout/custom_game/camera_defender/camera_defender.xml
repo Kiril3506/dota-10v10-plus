@@ -1,0 +1,17 @@
+<!-- xml reconstructed by Source 2 Viewer 17.0.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/camera_defender/camera_defender.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/camera_defender/camera_defender.vjs_c" />
+	</scripts>
+	<Panel style="width:0%;height:0%;" hittest="false">
+		<Panel class="CameraDistancePanel" id="CameraDistancePanel">
+			<Label class="ChooseRune" text="Выберите дальность камеры" />
+			<Slider class="HorizontalSlider" onvaluechanged="SliderValueCheck();" direction="horizontal" id="Slider" />
+			<Label id="CameraDistance" class="CameraDistance" text="1200" />
+		</Panel>
+	</Panel>
+</root>

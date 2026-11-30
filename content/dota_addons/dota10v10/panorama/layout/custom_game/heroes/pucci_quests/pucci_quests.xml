@@ -1,0 +1,46 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/layout/custom_game/heroes/pucci_quests/pucci_quests.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/layout/custom_game/heroes/pucci_quests/pucci_quests.js" />
+    </scripts>
+
+    <Panel class="PucciQuestsRoot" hittest="false">
+        <Panel id="PucciQuestContainer" class="PucciQuestContainer" hittest="true">
+            <!-- Header bar -->
+            <Panel id="QuestHeader" class="QuestHeader" onactivate="ToggleMinimize()">
+                <DOTAAbilityImage id="QuestAbilityIcon" class="QuestAbilityIcon" abilityname="pucci_restart_world" />
+                <Panel class="HeaderTitles">
+                    <Label id="QuestCategory" class="QuestCategory" text="ПУТЬ К НЕБЕСАМ" />
+                    <Label id="QuestStep" class="QuestStep" text="Слово 1 из 14" />
+                </Panel>
+                <Button id="MinimizeButton" class="MinimizeButton" onactivate="ToggleMinimize()">
+                    <Label id="MinimizeIcon" text="−" />
+                </Button>
+            </Panel>
+
+            <!-- Quest Content -->
+            <Panel id="QuestBody" class="QuestBody">
+                <Label id="QuestTitle" class="QuestTitle" text="Загрузка квеста..." />
+                <Label id="QuestDescription" class="QuestDescription" text="..." />
+
+                <!-- Progress Bar -->
+                <Panel id="ProgressBarContainer" class="ProgressBarContainer">
+                    <Panel id="ProgressBarBackground" class="ProgressBarBackground">
+                        <Panel id="ProgressBarFilled" class="ProgressBarFilled" />
+                    </Panel>
+                    <Label id="ProgressText" class="ProgressText" text="0 / 0" />
+                </Panel>
+
+                <!-- 14 Words dots tracker -->
+                <Panel id="WordsTracker" class="WordsTracker">
+                </Panel>
+
+                <!-- Warning note -->
+                <Label id="QuestWarning" class="QuestWarning" text="Завершите все 14 слов, чтобы перезапустить вселенную!" />
+            </Panel>
+        </Panel>
+    </Panel>
+</root>

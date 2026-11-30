@@ -1,0 +1,48 @@
+<!-- xml reconstructed by Source 2 Viewer 17.0.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/custom_tooltip/custom_tooltip.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/custom_tooltip/custom_tooltip.vjs_c" />
+	</scripts>
+	<Panel class="CustomTooltip" onshowtooltip="SetupTooltip()">
+		<Panel class="TooltipHeader">
+			<Label id="TooltipTitle" class="TooltipTitle" text="Title" />
+			<Panel id="BuildingTimeContainer" class="BuildingTimeContainer">
+				<Panel class="BuildingTimeIcon" />
+				<Label id="BuildingTimeLabel" class="BuildingTimeLabel" text="" />
+			</Panel>
+		</Panel>
+		<Panel class="TooltipSeparator" />
+		<Label id="TooltipDescription" class="TooltipDescription" text="Description" />
+		<Label id="UnlockCondition" class="UnlockCondition" text="" />
+		<Panel id="ProducedResourcesContainer" class="CostContainer" style="margin-bottom: 8px;" />
+		<Panel id="SubDescriptionsContainer" class="SubDescriptionsContainer" />
+		<Panel id="StatsContainer" class="StatsContainer" />
+		<Panel class="TooltipSeparator" />
+		<Panel class="CostContainer">
+			<Panel class="ResourceItem" id="CostWoodPanel">
+				<Panel class="ResourceIcon Wood" />
+				<Label id="CostWood" text="0" />
+			</Panel>
+			<Panel class="ResourceItem" id="CostStonePanel">
+				<Panel class="ResourceIcon Stone" />
+				<Label id="CostStone" text="0" />
+			</Panel>
+			<Panel class="ResourceItem" id="CostGoldPanel">
+				<Panel class="ResourceIcon Gold" />
+				<Label id="CostGold" text="0" />
+			</Panel>
+			<Panel class="ResourceItem" id="CostBountyPanel">
+				<Panel class="ResourceIcon Bounty" />
+				<Label id="CostBounty" text="0" />
+			</Panel>
+			<Panel class="ResourceItem" id="CostLotusPanel">
+				<Panel class="ResourceIcon Lotus" />
+				<Label id="CostLotus" text="0" />
+			</Panel>
+		</Panel>
+	</Panel>
+</root>

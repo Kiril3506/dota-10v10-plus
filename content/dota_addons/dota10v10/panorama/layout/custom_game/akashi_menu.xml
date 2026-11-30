@@ -1,0 +1,19 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/styles/custom_game/akashi_menu.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/vector_targeting.js" />
+        <include src="file://{resources}/scripts/custom_game/akashi_menu.js" />
+    </scripts>
+
+    <Panel class="AkashiHUD" hittest="false">
+        <Button id="AkashiTalentButton" onactivate="ToggleAkashiMenu()" />
+        
+        <Panel id="MainContainer" class="Hidden">
+            <Label id="DetailsHeader" text="ИЗУЧЕНИЕ СПОСОБНОСТЕЙ" />
+            <Panel id="SkillsList" />
+        </Panel>
+    </Panel>
+</root>
