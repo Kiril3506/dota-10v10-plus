@@ -1,0 +1,288 @@
+"DOTAAbilities"
+{   
+	"undyne_spears_of_justice"
+	{
+		// Основные настройки
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/undyne/undyne_spears_of_justice"
+		"AbilityTextureName"			"mars_spear"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+
+		// Стоимость и перезарядка
+		"AbilityCooldown"				"18 16 14 12"
+		"AbilityManaCost"				"90 100 110 120"
+		"AbilityCastRange"				"900"
+		"AbilityCastPoint"				"0.2"
+
+		// Предзагрузка ресурсов (Precache)
+		"precache"
+		{
+			"particle"					"particles/units/heroes/hero_mars/mars_spear.vpcf"
+			"particle"					"particles/units/heroes/hero_snapfire/hero_snapfire_ultimate_linger.vpcf"
+			"particle"					"particles/units/heroes/hero_skywrath_mage/skywrath_mage_concussive_shot_slow_debuff.vpcf"
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_mars.vsndevts"
+		}
+
+		// AbilityValues
+		"AbilityValues"
+		{
+			"spear_distance"			"900"
+			"spear_speed"				"1300"
+			"spear_radius"				"90"       // Ширина залпа (радиус 90 = толщина линии 180)
+			"spear_interval"			"0.18"     // Задержка между вылетом копий
+
+			// Обычная форма
+			"spear_count_normal"		"5"
+			"damage_normal"				"40 50 60 70"
+			"str_scale_normal"			"0.50"
+
+			// Форма «Бессмертная Андайнг»
+			"spear_count_undying"		"5"
+			"damage_undying"			"60 75 80 100"
+			"str_scale_undying"			"0.60"
+			"zone_duration_undying"		"4.0"
+			"zone_dps_undying"			"40"
+
+			// Форма «Истинный Герой»
+			"spear_count_true_hero"		"7"
+			"pure_hp_pct_true_hero"		"2.0"
+			"zone_duration_true_hero"	"6.0"
+			"zone_dps_true_hero"		"100"
+
+			// Общие параметры зоны «Решимости»
+			"zone_slow_pct"				"-25"
+			"zone_radius"				"180"
+		}
+	}
+	"undyne_shield_of_determination"
+	{
+		// Основные настройки
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/undyne/undyne_shield_of_determination"
+		"AbilityTextureName"			"omniknight_repel" // Замените на нужную иконку
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES"
+		"FightRecapLevel"				"1"
+
+		// Стоимость и перезарядка
+		"AbilityCooldown"				"36 33 30 27"
+		"AbilityManaCost"				"80"
+		"AbilityCastPoint"				"0.0"
+
+		// Предзагрузка ресурсов (Precache)
+		"precache"
+		{
+			"particle"					"particles/units/heroes/hero_tinker/tinker_laser.vpcf"
+			"particle"					"particles/units/heroes/hero_hoodwink/hero_hoodwink_scurry_active.vpcf"
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_tinker.vsndevts"
+		}
+
+		// AbilityValues
+		"AbilityValues"
+		{
+			"shield_duration"			"5.0"
+			"as_bonus"					"15"
+
+			// Обычная форма
+			"barrier_base_normal"		"100 140 200 300"
+			"barrier_str_normal"		"1.0"
+
+			// Бессмертная Андайнг
+			"barrier_base_undying"		"160 200 350 500"
+			"barrier_str_undying"		"1.4"
+			"explosion_damage_undying"	"200"
+			"explosion_str_undying"		"0.8"
+			"explosion_radius_undying"	"350"
+			"lifesteal_undying"			"10"
+
+			// Истинный Герой
+			"explosion_radius_true_hero" "450"
+			"slow_pct_true_hero"		"-50"
+			"slow_duration_true_hero"	"4.0"
+			"lifesteal_true_hero"		"15"
+		}
+	}
+	"undyne_spear_rain"
+	{
+		// Основные настройки
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/undyne/undyne_spear_rain"
+		"AbilityTextureName"			"phantom_lancer_spirit_lance" // Замените на свою иконку
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+
+		// Стоимость и перезарядка
+		"AbilityCooldown"				"16 15 14 13"
+		"AbilityManaCost"				"85 95 105 115"
+		"AbilityCastRange"				"800"
+		"AbilityCastPoint"				"0.25"
+
+		// Предзагрузка ресурсов (Precache)
+		"precache"
+		{
+			"particle"					"particles/units/heroes/hero_sniper/sniper_shrapnel.vpcf"
+			"particle"					"particles/units/heroes/hero_mars/mars_spear.vpcf"
+			"particle"					"particles/units/heroes/hero_mars/mars_arena_of_blood_spear.vpcf"
+			"particle"					"particles/units/heroes/hero_skywrath_mage/skywrath_mage_concussive_shot_slow_debuff.vpcf"
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_sniper.vsndevts"
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_mars.vsndevts"
+		}
+
+		// AbilityValues без var_type
+		"AbilityValues"
+		{
+			// Обычная форма
+			"radius_normal"				"350"
+			"duration_normal"			"6.0"
+			"dps_base_normal"			"40 60 80 100"
+			"dps_str_normal"			"0.30"
+			"slow_pct_normal"			"-25"
+			"slow_duration_normal"		"1.0"
+
+			// Форма «Бессмертная Андайнг»
+			"radius_undying"			"400"
+			"duration_undying"			"7.0"
+			"dps_base_undying"			"40 60 80 100"
+			"dps_str_undying"			"0.50"
+			"slow_pct_undying"			"-35"
+			"slow_duration_undying"		"3.0"
+			"mark_duration_undying"		"4.0"
+			"mark_damage_bonus_undying"	"10"
+
+			// Форма «Истинный Герой»
+			"radius_true_hero"			"450"
+			"duration_true_hero"		"8.0"
+			"dps_base_true_hero"		"80 120 160 200"
+			"dps_str_true_hero"			"1.00"
+			"slow_pct_true_hero"		"-45"
+			"slow_duration_true_hero"	"3.0"
+			"mark_duration_true_hero"	"2.0"
+			"mark_damage_bonus_true_hero" "18"
+			"stun_duration_true_hero"	"0.5"
+		}
+	}
+	"undyne_spear_of_justice_ultimate"
+	{
+		// Основные настройки
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/undyne/undyne_spear_of_justice_ultimate"
+		"AbilityTextureName"			"mars_spear" // Замените на иконку ультимейта
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityType"					"DOTA_ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"MaxLevel"                              "3"
+        "LevelsBetweenUpgrades"                 "6"
+        "RequiredLevel"                         "6"
+		"FightRecapLevel"				"2"
+
+		// Стоимость и перезарядка
+		"AbilityCooldown"				"130 110 90"
+		"AbilityManaCost"				"150 200 250"
+		"AbilityCastRange"				"1200"
+		"AbilityCastPoint"				"0.2"
+
+		// Предзагрузка ресурсов (Precache)
+		"precache"
+		{
+			"particle"					"particles/units/heroes/hero_mars/mars_spear.vpcf"
+			"particle"					"particles/units/heroes/hero_dawnbreaker/dawnbreaker_solar_guardian_landing.vpcf"
+			"particle"					"particles/units/heroes/hero_snapfire/hero_snapfire_ultimate_linger.vpcf"
+			"particle"					"particles/items_fx/blink_dagger_start.vpcf"
+			"particle"					"particles/items_fx/blink_dagger_end.vpcf"
+			"particle"					"particles/units/heroes/hero_skywrath_mage/skywrath_mage_ancient_seal_debuff.vpcf"
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_mars.vsndevts"
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_dawnbreaker.vsndevts"
+		}
+
+		// AbilityValues без var_type
+		"AbilityValues"
+		{
+			"spear_speed"					"2200"
+			"max_falloff_pct"				"60"   // Максимальное снижение урона на краю (до 60%)
+
+			// Обычная форма
+			"damage_base_normal"			"200 250 300"
+			"str_scale_normal"				"2.0"
+			"radius_normal"					"600"
+
+			// Форма «Бессмертная Андайнг»
+			"damage_base_undying"			"250 300 350"
+			"str_scale_undying"				"2.5"
+			"radius_undying"				"800"
+			"root_duration_undying"			"2.0"
+			"zone_duration_undying"			"4.0"
+			"zone_dps_undying"				"150"
+			"zone_slow_undying"				"-40"
+
+			// Форма «Истинный Герой»
+			"damage_base_true_hero"			"250 325 400"
+			"str_scale_true_hero"			"3.0"
+			"radius_true_hero"				"1000"
+			"verdict_duration_true_hero"	"1.5"
+			"verdict_damage_amp_true_hero"	"20"
+			"teleport_invuln_true_hero"		"2.0"
+			"teleport_as_true_hero"			"70"
+		}
+	}
+	"undyne_determination"
+	{
+		// Основные настройки
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/undyne/undyne_determination"
+		"AbilityTextureName"			"dawnbreaker_converge" // Замените на свою иконку сердца/решимости
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"Innate"                        "1"
+
+		// Базовая перезарядка пассивки (3 минуты)
+		"AbilityCooldown"				"180"
+
+		// Предзагрузка ресурсов (Precache)
+		"precache"
+		{
+			"particle"					"particles/units/heroes/hero_sven/sven_spell_warcry.vpcf"
+			"particle"					"particles/units/heroes/hero_omniknight/omniknight_heavenly_grace_buff.vpcf"
+			"particle"					"particles/items_fx/aegis_respawn_spotlight.vpcf"
+			"particle"					"particles/units/heroes/hero_oracle/oracle_false_promise_heal.vpcf"
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_sven.vsndevts"
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_dawnbreaker.vsndevts"
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_omniknight.vsndevts"
+		}
+
+		// AbilityValues
+		"AbilityValues"
+		{
+			"invuln_duration"				"4.0"
+
+			// Форма «Бессмертная Андайнг»
+			"undying_duration"				"40.0"
+			"undying_cooldown"				"180"
+			"undying_hp_restore_pct"		"60"
+			"undying_ms_pct"				"20"
+			"undying_as"					"10"
+			"undying_magic_res"				"15"
+			"undying_phys_res"				"10"
+
+			// Форма «Истинный Герой»
+			"true_hero_duration"			"60.0"
+			"true_hero_cooldown"			"360"
+			"true_hero_barrier_interval"	"10.0"
+			"true_hero_barrier_pct"			"10"
+		}
+	}
+}

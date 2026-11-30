@@ -1,0 +1,105 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+    // Ability: Dragon Knight
+    //=================================================================================================================
+    "dragon_knight_breathe_fire"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "14 13 12 11 10"
+        "AbilityManaCost"               "90 95 100 105 110"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"         "80 160 240 320 400"
+            }
+        }
+    }
+    "dragon_knight_dragon_tail"
+    {
+        "MaxLevel" "5"
+        "AbilityCastRange"              "300"
+        "AbilityCooldown"               "16 14 12 10 8"
+        "AbilityManaCost"               "70 80 90 100 110"
+        "AbilityValues"
+        {
+            "stun_duration"
+            {
+                "value"             "1.6 1.8 2.0 2.2 2.4"
+            }
+            "damage"                    "60 90 120 150 180"
+            "dragon_cast_range"         "600"
+        }
+    }
+    "dragon_knight_dragon_blood"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            // GREEN DRAGON
+            "corrosive_breath_damage"
+            {
+                "special_bonus_facet_dragon_knight_corrosive_dragon"        "5 10 15 20 25"
+            }
+            "corrosive_breath_armor_reduction"
+            {
+                "special_bonus_facet_dragon_knight_corrosive_dragon"        "0 1 2 3 4"
+            }
+
+            // RED DRAGON
+            "magic_damage"
+            {
+                "special_bonus_facet_dragon_knight_fire_dragon"     "6 12 18 24 30"
+            }
+            "bonus_aoe"
+            {
+                "special_bonus_facet_dragon_knight_fire_dragon"     "25 50 75 100 125"
+            }
+
+
+            // BLUE DRAGON
+            "frost_bonus_movement_speed"
+            {
+                "special_bonus_facet_dragon_knight_frost_dragon"        "-14 -21 -28 -35 -42"
+            }
+            "frost_bonus_attack_speed"
+            {
+                "special_bonus_facet_dragon_knight_frost_dragon"        "-14 -21 -28 -35 -42"
+            }
+            "frost_duration"
+            {
+                "special_bonus_facet_dragon_knight_frost_dragon"        "3.0"
+            }
+            "frost_healing_reduction"
+            {
+                "special_bonus_facet_dragon_knight_frost_dragon"        "14 21 28 35 42"
+            }
+        }
+    }
+    "dragon_knight_inherited_vigor"
+    {
+        "AbilityValues"
+        {
+            "base_health_regen"
+            {
+                "value"                        		 "2"
+                "special_bonus_unique_dragon_knight" "+30"  
+            }
+            "base_armor"
+            {
+                "value"                            	 "2" 
+                "special_bonus_unique_dragon_knight" "+30"
+            }
+            "level_mult"                    		 "0.5"
+        }
+    }
+    "dragon_knight_elder_dragon_form"
+    {
+        "AbilityManaCost"               	"50 100 150"
+        "AbilityValues"
+        {
+                "bonus_attack_damage"       "60 120 180 240"
+        }
+    }
+}

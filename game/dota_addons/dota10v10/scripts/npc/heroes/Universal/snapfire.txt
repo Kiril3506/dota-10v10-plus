@@ -1,0 +1,106 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Snapfire
+    //=================================================================================================================
+    "snapfire_scatterblast"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "16 14 12 10 8"
+        "AbilityManaCost"               "85 90 95 100 105"
+        "AbilityValues"
+        {
+                "damage"
+                {
+                    "value"     "100 120 160 220 270"
+                    "special_bonus_unique_snapfire_7" "+120" 
+                }
+        }
+    }
+    "snapfire_firesnap_cookie"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "85 90 95 100 105"
+        "AbilityValues"
+        {
+                "AbilityCooldown"
+                {
+                    "value"     "18 17 16 15 14"
+                    "special_bonus_unique_snapfire_3"   "-5" 
+                }
+                "projectile_speed"      "1800" 
+                "impact_damage"
+                {
+                    "value"                 "70 145 220 295 370"
+                }
+                "impact_stun_duration"
+                {
+                    "value"     "1.0 1.4 1.8 2.2 2.6"
+                }
+                "target_heal"
+                {
+                    "value"         "100"
+                    "special_bonus_shard"   "+300" 
+                }
+        }
+    }
+    "snapfire_lil_shredder"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "24 21 18 15 12"
+        "AbilityManaCost"               "70 80 90 100 110"
+        "AbilityValues"
+        {
+                "damage"                    "20 45 70 95 120"
+                "attack_range_bonus"        "160 240 320 400 480"
+        }
+    }
+    "snapfire_mortimer_kisses"
+    {
+        "MaxLevel" "4"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCooldown"               "90 80 70 60"
+        "AbilityManaCost"               "125 150 175 200"
+        "AbilityValues"
+        {
+            "projectile_count"
+            {
+                "value"     "10"
+                "special_bonus_unique_snapfire_1"   "+10"
+            }
+            "projectile_speed"      "1950"
+            "damage_per_impact"
+            {
+                "value"     "180 270 360 450"
+            }
+            "burn_damage"
+            {
+                "value"                 "60 100 140 180"
+                "special_bonus_unique_snapfire_5"   "+60"
+            }
+            "move_slow_pct"
+            {
+                "value"         "20 25 30 35"
+            }
+        }
+    }
+    "snapfire_gobble_up"
+    {
+        "AbilityCastRange"              "600"
+        "AbilityCooldown"               "20"
+    }
+    "snapfire_spit_creep"
+    {
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCastRange"              "4500"
+        "AbilityValues"
+        {
+            "projectile_speed"      "2100"
+            "impact_radius"
+            {
+                "value" "600"
+                "affected_by_aoe_increase"  "1"
+            }
+        }
+    }
+}

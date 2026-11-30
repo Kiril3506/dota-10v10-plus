@@ -1,0 +1,93 @@
+"DOTAAbilities"
+{
+    "axe_berserkers_call"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCooldown"               "19 17 15 13 11"
+        "AbilityManaCost"               "90 100 110 120 130"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"                         "350"
+            }
+            "bonus_armor"
+            {
+                "value"                                        "12 14 16 18 20"
+                "special_bonus_facet_axe_call_out"             "+5 +10 +15 +20 +25"   
+                "special_bonus_unique_axe_7"                   "+20"
+            }
+            "duration"                                         "1.8 2.1 2.4 2.7 3.0"
+            "bonus_attack_speed"
+            {
+                "value"                 "0"
+                "special_bonus_facet_axe_call_out"              "100"   
+            }
+        }
+    }
+    "axe_battle_hunger"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCastPoint"              "0.1"                  
+        "AbilityCooldown"               "20 16 12 8 4"
+        "AbilityManaCost"               "50 60 70 80 90"
+        "AbilityCastRange"              "700 775 850 925 1000"
+        "AbilityValues"
+        {
+            "slow"
+            {
+                "value"             "-18 -22 -26 -30 -34"
+            }
+            "damage_per_second"
+            {
+                "value"         "10 15 20 25 30"
+                "special_bonus_unique_axe"  "+8"
+                "CalculateSpellDamageTooltip" "1"
+            }
+        }
+    }
+    "axe_counter_helix"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"             "95 120 145 170 195"
+            }
+        }
+    }
+    "axe_culling_blade"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "90 80 70 60"
+        "AbilityManaCost"               "100 125 150 175"
+        "AbilityCastPoint"              "0.01"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                         "275 375 475 575"
+                "special_bonus_unique_axe_5"    "+425"
+            }
+            "speed_bonus"                       "20 25 30 35"
+            "armor_bonus"                       "10 15 20 25"
+        }
+    }
+    "axe_coat_of_blood"
+    {
+        "MaxLevel"          "5"
+        "AbilityValues"
+        {
+            "armor_per_kill"                        "0.4 0.6 0.8 1.0 1.2"
+        }
+    }
+    "axe_one_man_army"
+    {
+        "AbilityValues"
+        {
+            "armor_pct_as_strength"         "80"    
+            "radius"                        "500"       
+        }
+    }
+}

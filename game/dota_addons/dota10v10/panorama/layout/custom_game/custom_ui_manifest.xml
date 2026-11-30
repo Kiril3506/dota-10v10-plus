@@ -1,0 +1,23 @@
+<root>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/vector_targeting.js" />
+    </scripts>
+    <Panel>
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/vector_target.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/akashi_menu.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/profile_button.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/blessings.xml" />
+        <CustomUIElement type="HeroSelection" layoutfile="file://{resources}/layout/custom_game/pick_button.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/ring_hud/ring_hud.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/invoked_spells/invoked_spells.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/pucci_quests/pucci_quests.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/scpscreamer/scpscreamer.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/saitama_punch/saitama_punch.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/freddy_screamer/freddy_screamer.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/nolik_energy/nolik_energy.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/shelby_panel/shelby_panel.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/heroes/meeponegeroi/meeponegeroi.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/high_five/high_five.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/player_tips.xml" />
+    </Panel>
+</root>

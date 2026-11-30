@@ -1,0 +1,107 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Crystal Maiden
+    //=================================================================================================================
+    "crystal_maiden_crystal_nova"
+    {
+        "SpellImmunityType"                 "SPELL_IMMUNITY_ENEMIES_YES"
+        "MaxLevel"                          "5"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"                                     "11 10 9 8 7"
+            }
+            "AbilityManaCost"               "115 135 155 175 195"
+            "movespeed_slow"                "-20 -30 -40 -50 -60"
+            "attackspeed_slow"              "-30 -45 -60 -75 -90"
+            "nova_damage"
+            {
+                "value"                                     "120 180 240 300 360"
+            }
+            "physical_barrier_amount"
+            {
+                "value"                                         "0"
+                "special_bonus_facet_crystal_maiden_glacial_guard"  "100 200 300 400 500"
+            }
+            "physical_barrier_self_amount"
+            {
+                "value"                                         "0"
+                "special_bonus_facet_crystal_maiden_glacial_guard"  "200 400 600 800 1000"
+            }
+            "physical_barrier_duration"
+            {
+                "value"                                         "0"
+                "special_bonus_facet_crystal_maiden_glacial_guard"  "+8.0"
+            }
+        }
+    }
+    "crystal_maiden_frostbite"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "AbilityCastRange"
+            {
+                "value"                               "700"
+                "special_bonus_unique_crystal_maiden_frostbite_castrange"       "+200"
+            }
+            "AbilityCooldown"               "9 8 7 6 5"
+            "AbilityManaCost"                "125 135 145 155 165"
+            "duration"
+            {
+                "value"                                     "1.5 2 2.5 3 3.5"
+            }
+        }
+    }
+    "crystal_maiden_brilliance_aura"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "base_mana_regen"
+            {
+                "value"                  "1 1.5 2 2.5 3"
+            }
+            "proximity_mana_regen_tooltip"
+            {
+                "value"                                      "3 4.5 6 7.5 9"
+            }
+            "proximity_bonus_radius"
+            {
+                "value"     "8000"
+            }
+        }
+    }
+    "crystal_maiden_freezing_field"
+    {
+        "SpellImmunityType"                 "SPELL_IMMUNITY_ENEMIES_YES"
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "AbilityCooldown"               "75"
+            "AbilityManaCost"               "200 400 600 800"
+            "damage"
+            {
+                "value"                                      "165 270 375 500"
+                "special_bonus_unique_crystal_maiden_3"     "+100"
+            }
+            "shard_self_movement_speed_slow_pct"
+            {
+                "value"                     "0"
+                "special_bonus_scepter"     "-35"
+                "RequiresScepter"               "1"
+            }
+            "self_cast_range_bonus"
+            {
+                "special_bonus_facet_crystal_maiden_frozen_expanse"     "75 100 125 150"
+            }
+
+            "aoe_bonus"
+            {
+                "special_bonus_facet_crystal_maiden_frozen_expanse"     "6 11 14 15"
+            }
+        }
+    }
+}

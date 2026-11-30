@@ -1,0 +1,91 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Omniknight
+    //=================================================================================================================
+    "omniknight_hammer_of_purity"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"             "12 10 8 6 4"   // 13 10 7 4
+            }
+            "base_damage"
+            {
+                "value"     "20 40 60 80 100"   // 30 50 70 90 -10
+            }
+            "bonus_damage"  "20 40 60 80 100"   // 20 40 60 80
+            "attack_range_bonus"        "125"   // 75
+        }
+    }
+    "omniknight_purification"
+    {
+        "MaxLevel"                      "5"
+        "AbilityManaCost"               "90 105 120 135 150"    // 90 105 120 135
+        "AbilityCastRange"              "1200"
+        "AbilityValues"
+        {
+                "heal"
+                {
+                    "value"     "90 160 230 300 370"    // 90 160 230 300
+                }
+                "AbilityCooldown"
+                {
+                    "value"             "15 14 13 12 11"    // 15 14 13 12
+                }
+        }
+    }
+    "omniknight_martyr"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCooldown"               "40 36 32 28 24"    // 40 36 32 28
+        "AbilityManaCost"               "90 105 120 135 150"    // 90 105 120 135
+        "AbilityValues"
+        {
+                "base_hpregen"              "16 24 32 40 48"    // 8 12 16 20 x2
+        }
+    }
+    "omniknight_guardian_angel"
+    {
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "MaxLevel" "4"
+        "AbilityManaCost"               "125 175 225 275"   // 125 175 225
+
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"             "3.5 4.0 4.5 5" // 4.0 4.5 5
+            }
+            "AbilityCooldown"
+            {
+                "value"                             "90"    // 100 90 80
+            }
+        }
+    }
+    "omniknight_angelic_flight"
+    {
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value" "6" // 5
+            }
+            "movement_speed"
+            {
+                "value" "25"    // 20
+            }
+            "hp_regen"
+            {
+                "value" "30"    // 25
+            }
+        }
+    }
+    "omniknight_degen_aura"
+    {
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI"
+        "MaxLevel"                      "1"
+    }
+}

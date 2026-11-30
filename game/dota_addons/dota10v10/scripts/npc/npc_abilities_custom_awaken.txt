@@ -1,0 +1,1177 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// 觉醒技能
+	// 英雄专属强化/替换技能，通过抽奖池获得
+	//=================================================================================================================
+
+	// 半人马战行者 双刃剑觉醒
+	"special_bonus_unique_centaur_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_centaur_upgrade"
+		"AbilityTextureName"			"centaur_double_edge"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"damage_window"				"6"
+			"damage_conversion_pct"		"100"
+			"stored_damage_cap_pct"		"300"
+			"shield_pct"				"100"
+			"shield_duration"			"4"
+		}
+	}
+
+	// 敌法师 觉醒
+	"special_bonus_unique_antimage_mana_suppression_awaken"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_antimage_mana_suppression_awaken"
+		"AbilityTextureName"			"antimage_blink"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"blink_radius"				"600"
+			"mana_lock_duration"		"4"
+			"current_mana_loss_pct"		"50"
+		}
+	}
+
+	// 恐怖利刃 魂断觉醒
+	"terrorblade_sunder_awakened_status"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/terrorblade_sunder_awakened_status"
+		"AbilityTextureName"			"terrorblade_sunder"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"auto_trigger_health_pct"		"30"
+		}
+	}
+
+	// 赏金猎人 追踪术觉醒
+	// 数值仅供技能面板显示，须与 Dota2 原版数值 + npc_abilities_override.txt 差分之后的内容保持一致
+	"bounty_hunter_track_awaken"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/bounty_hunter_track_awaken"
+		"AbilityTextureName"			"bounty_hunter_track"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilitySound"					"Hero_BountyHunter.Target"
+		"AbilityCastRange"				"1000"
+		"AbilityCastPoint"				"0.1"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		"AbilityCooldown"				"6 5 4 3"
+		"AbilityManaCost"				"50"
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"target_damage_amp"			"8 12 16 20"
+			"bonus_gold_radius"
+			{
+				"value"							"1200"
+				"affected_by_aoe_increase"		"1"
+			}
+			"bonus_gold_self"
+			{
+				"value"									"80 160 240 320"
+				"special_bonus_unique_bounty_hunter_3"	"+50"
+			}
+			"bonus_gold"
+			{
+				"value"									"80 160 240 320"
+				"special_bonus_unique_bounty_hunter_3"	"+50"
+			}
+			"duration"					"25"
+			"gold_steal"				"0.3 0.4 0.5 0.6"
+		}
+	}
+
+	// 撼地者 余震觉醒
+	"special_bonus_unique_earthshaker_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_earthshaker_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityTextureName"			"earthshaker_aftershock"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"small_aftershock_damage_pct"		"50"
+			"small_aftershock_radius_pct"		"70"
+			"small_aftershock_stun_pct"		"50"
+		}
+	}
+
+	// 司夜刺客 钻地觉醒
+	"special_bonus_unique_nyx_assassin_mobile_burrow_awaken"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_nyx_assassin_mobile_burrow_awaken"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"AbilityTextureName"		"nyx_assassin_burrow"
+		"IsOnCastBar"				"0"
+		"MaxLevel"					"1"
+	}
+
+	// 斯拉克 精华侵蚀觉醒
+	"special_bonus_unique_slark_permanent_essence_awaken"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_slark_permanent_essence_awaken"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"AbilityTextureName"		"slark_essence_shift"
+		"IsOnCastBar"				"0"
+		"MaxLevel"					"1"
+
+		"AbilityValues"
+		{
+			"permanent_steal_pct"		"10"
+		}
+	}
+
+	// 孽主 觉醒
+	"special_bonus_unique_underlord_demons_reach_awaken"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_underlord_demons_reach_awaken"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"AbilityUnitDamageType"		"DAMAGE_TYPE_PHYSICAL"
+		"AbilityTextureName"		"abyssal_underlord_atrophy_aura"
+		"IsOnCastBar"				"0"
+		"MaxLevel"					"1"
+
+		"precache"
+		{
+			"particle"		"particles/units/heroes/heroes_underlord/atrophy_aura_cleave.vpcf"
+		}
+
+		"AbilityValues"
+		{
+			"cleave_damage_pct"
+			{
+				"value"			"100"
+				"display_type"	"kPhysicalDamagePercentage"
+			}
+			"cleave_starting_width"			"150"
+			"cleave_distance_base"			"100"
+			"cleave_distance_per_stack"		"5"
+			"cleave_angle"					"75"
+		}
+	}
+
+	// 亚巴顿 觉醒
+	"special_bonus_unique_abaddon_quickening_awaken"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_abaddon_quickening_awaken"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"AbilityTextureName"		"abaddon_borrowed_time"
+		"IsOnCastBar"				"0"
+		"MaxLevel"					"1"
+
+		"AbilityValues"
+		{
+			"cooldown_reduction_creeps"		"0.2"
+			"cooldown_reduction_heroes"	"3"
+			"radius"							"900"
+		}
+	}
+	// 天怒法师-觉醒
+	"special_bonus_unique_skywrath_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"						"abilities/ts_abilities/special_bonus_unique_skywrath_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityTextureName"			"skywrath_mage_staff_of_the_scion"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			// 实际生效值来自原版 skywrath_mage_staff_of_the_scion，此处仅供 tooltip 引用
+			"cooldown_reduction"		"0.1"
+		}
+	}
+	// 兽王 觉醒
+	"special_bonus_unique_beastmaster_awaken"
+	{
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"beastmaster_wild_axes"
+		"MaxLevel"						"1"
+
+		"Modifiers"
+		{
+			"modifier_special_bonus_unique_beastmaster_awaken"
+			{
+				"Passive"			"1"
+				"IsHidden"			"1"
+				"IsPurgable"		"0"
+				"RemoveOnDeath"		"0"
+				"Attributes"		"MODIFIER_ATTRIBUTE_PERMANENT"
+			}
+		}
+	}
+	// 兽王 野性之斧-觉醒
+	// 壳技能占原槽位提供自动施法开关，实际弹道与伤害由隐藏保留的原生技能负责
+	// AbilityValues 仅供技能面板显示，须与原版 + npc_abilities_override.txt 差分 + 觉醒加成后的最终值一致
+	"beastmaster_wild_axes_awaken"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/beastmaster_wild_axes_awaken"
+		"AbilityTextureName"			"beastmaster_wild_axes"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilitySound"					"Hero_Beastmaster.Wild_Axes"
+		"AbilityCastRange"				"1500"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_1"
+		"AbilityManaCost"				"50 55 60 65 70"
+		"MaxLevel"						"5"
+
+		"AbilityValues"
+		{
+			"radius"					"175"
+			"spread"					"450"
+			"axe_damage"
+			{
+				"value"							"80 160 240 320 400"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"damage_amp"
+			{
+				"value"									"5 6 7 8 9"
+				"special_bonus_unique_beastmaster_9"	"+3"
+			}
+			"duration"
+			{
+				"value"					"10 11 12 13 14"
+				"special_bonus_unique_beastmaster_awaken"	"+6"
+			}
+			"AbilityCooldown"
+			{
+				"value"													"8"
+				"special_bonus_unique_beastmaster_wild_axe_cooldown"	"-8"
+			}
+			"min_throw_duration"
+			{
+				"value"					"0.4"
+				"special_bonus_unique_beastmaster_awaken"	"=0.4"
+			}
+			"max_throw_duration"
+			{
+				"value"					"1.0"
+				"special_bonus_unique_beastmaster_awaken"	"=0.6"
+			}
+		}
+	}
+
+
+	// 上古巨神 觉醒灵体游魂
+	// 除冷却（觉醒专属强化，免瞄准自动施放，缩短冷却体现觉醒增益）外，
+	// 其余数值仅供技能面板显示，须与 Dota2 原版数值 + npc_abilities_override.txt 差分之后的内容保持一致
+	"elder_titan_ancestral_spirit_awaken"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/elder_titan_ancestral_spirit_awaken"
+		"AbilityTextureName"			"elder_titan_ancestral_spirit"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"HasScepterUpgrade"				"1"
+		"AbilityCastPoint"				"0.4 0.4 0.4 0.4 0.4"
+		"AbilityCooldown"				"16 15 14 13 12"
+		"AbilityManaCost"				"80 90 100 110 120"
+		"MaxLevel"						"5"
+
+		"AbilityValues"
+		{
+			"AbilityCastRange"
+			{
+				"value"						"1200"
+			}
+			"radius"
+			{
+				"value"			"275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"pass_damage"
+			{
+				"value"	"50"
+				"CalculateSpellDamageTooltip"		"1"
+			}
+			"spirit_duration"
+			{
+				"value"								"10.0"
+			}
+			"buff_duration"
+			{
+				"value"								"10.0"
+			}
+			"speed"							"900"
+			"move_pct_creeps"				"1.5"
+			"move_pct_heroes"
+			{
+				"value"		"4 5 6 7 8"
+				"special_bonus_unique_elder_titan_bonus_spirit_speed"	"+2.5"
+			}
+			"damage_creeps"
+			{
+				"value"	"3 7 11 15 19"
+				"CalculateSpellDamageTooltip"				"0"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_NONE"
+			}
+			"damage_heroes"
+			{
+				"value"		"17 38 59 80 101"
+				"special_bonus_unique_elder_titan"	"+30"
+				"CalculateSpellDamageTooltip"	"0"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_NONE"
+			}
+			"armor_creeps"					"0"
+			"armor_heroes"					"0"
+			"move_pct_cap"					"40"
+			"scepter_magic_immune_per_hero"
+			{
+				"special_bonus_scepter"		"1.5"
+			}
+			"immunity_resist"				"50"
+		}
+	}
+
+	// 凤凰-觉醒
+	"special_bonus_unique_phoenix_upgrade"
+	{
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"phoenix_sun_ray"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"hotspot_start_length_pct"	"50"
+			"hotspot_end_multiplier_pct"	"180"
+			"hotspot_reference_length"	"1200"
+		}
+
+		"Modifiers"
+		{
+			"modifier_special_bonus_unique_phoenix_upgrade"
+			{
+				"Passive"			"1"
+				"IsHidden"			"0"
+				"IsPurgable"		"0"
+				"RemoveOnDeath"		"0"
+				"Attributes"		"MODIFIER_ATTRIBUTE_PERMANENT"
+			}
+		}
+	}
+	// 屠夫 觉醒肉钩
+	// 大幅强化的施法距离与钩速（固定值，不再随力量增长），可切换是否钩友方单位
+	"pudge_meat_hook_lua"
+	{
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"pudge_meat_hook"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"FightRecapLevel"				"1"
+		"ScriptFile"					"abilities/pudge_meat_hook_lua"
+		"MaxLevel"						"5"
+
+		"precache"
+		{
+			"soundfile"		"soundevents/game_sounds_heroes/game_sounds_pudge.vsndevts"
+			"particle"		"particles/units/heroes/hero_pudge/pudge_meathook_chain.vpcf"
+			"particle"		"particles/units/heroes/hero_pudge/pudge_meathook_impact.vpcf"
+			"particle"		"particles/units/heroes/hero_pudge/pudge_meathook.vpcf"
+		}
+
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3 0.3"
+		"AbilityManaCost"				"120"
+
+		"AbilityValues"
+		{
+			"hook_damage"
+			{
+				"value"								"150 220 290 360 430"
+				"special_bonus_unique_pudge_7"		"+170"
+			}
+			"distance_to_damage"
+			{
+				"value"					"0"
+				"special_bonus_shard"	"50"
+			}
+			"hook_speed"							"2100 2400 2700 3000 3300"
+			"hook_width"							"100"
+			"hook_base_distance"					"1800 2100 2400 2700 3000"
+			"vision_radius"							"500"
+			"vision_duration"						"4"
+			"hook_followthrough_constant"			"0.1"
+			"AbilityCooldown"
+			{
+				"value"							"14 13 12 11 10"
+				"special_bonus_unique_pudge_5"	"-4"
+			}
+		}
+	}
+
+	// 剑圣 觉醒剑刃风暴
+	// 通道期间每秒对周围敌人造成 基础伤害 + 目标最大生命% 的魔法伤害，魔免+减益免疫，结束时自我强效驱散
+	"juggernaut_blade_fury_custom"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/juggernaut_blade_fury_custom"
+		"AbilityTextureName"			"juggernaut_blade_fury_immortal_crimson"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"5"
+
+		"precache"
+		{
+			"particle"		"particles/units/heroes/hero_juggernaut/juggernaut_blade_fury.vpcf"
+			"soundfile"		"soundevents/game_sounds_heroes/game_sounds_juggernaut.vsndevts"
+		}
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"						"350"	// 260
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"					"5"
+			"damage"
+			{
+				"value"								"80 160 240 320 400"
+				"special_bonus_unique_juggernaut"	"+240"
+			}
+			"AbilityCooldown"			"20 19 18 17 16"
+			"AbilityManaCost"			"100 105 110 115 120"
+			"health_damage_pct"
+			{
+				"value"							"2"
+				"CalculateSpellDamageTooltip"	"1"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_MAGICAL"
+				"display_type"					"kMagicalDamagePercentage"
+			}
+			"damage_reduction_pct"		"50"
+			"talent_bonus_movespeed"
+			{
+				"value"		"0"
+				"special_bonus_unique_juggernaut_blade_fury_movespeed"	"+100"
+			}
+			"magic_resistance_bonus"	"80"
+		}
+	}
+
+	// 狙击手 觉醒刺杀
+	// 改为可主动施放的群体暗杀，附带暴击
+	"special_bonus_unique_sniper_assassinate_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_sniper/sniper_assassinate_upgrade"
+		"AbilityTextureName"			"sniper_assassinate_muh_keen_gun"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"MaxLevel"						"4"
+		"RequiredLevel"					"6"
+		"LevelsBetweenUpgrades"			"6"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCooldown"				"10.0"
+		"AbilityManaCost"				"150 200 250 300"
+		"AbilityCastRange"				"3000"
+		"AoERadius"						"%scepter_radius"
+		"HasScepterUpgrade"				"1"
+
+		"precache"
+		{
+			"particle"		"particles/units/heroes/hero_sniper/sniper_assassinate.vpcf"
+			"particle"		"particles/econ/items/sniper/sniper_charlie/sniper_crosshair_charlie.vpcf"
+			"soundfile"		"soundevents/game_sounds_heroes/game_sounds_sniper.vsndevts"
+		}
+
+		"AbilityValues"
+		{
+			"scepter_radius"
+			{
+				"value"						"350"
+				"affected_by_aoe_increase"	"1"
+			}
+			"scepter_crit_bonus"		"220 240 260 280"
+			"bonus_physical_damage"
+			{
+				"value"						"300 400 500 600"
+				"special_bonus_unique_sniper_1"	"+250"
+			}
+			"projectile_speed"			"3000"
+			"scepter_stun_duration"
+			{
+				"value"					"0"
+				"special_bonus_scepter"	"0.8 1.0 1.2 1.4"
+			}
+		}
+	}
+
+	// 斧王 自动淘汰之刃
+	// 开启自动施法后，只要淘汰之刃冷却就绪，自动对斩杀线内的低血敌人施放原版淘汰之刃
+	"axe_auto_culling_blade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/axe_auto_culling_blade"
+		"AbilityTextureName"			"axe_auto_culling_blade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"MaxLevel"						"1"
+		"AbilityCharges"				"3"
+		"AbilityChargeRestoreTime"		"12"
+	}
+
+	// 军团指挥官 自动决斗
+	"legion_commander_auto_duel"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/legion_commander_auto_duel"
+		"AbilityTextureName"			"legion_commander_duel"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"MaxLevel"						"1"
+		"AbilityValues"
+		{
+			"bonus_cast_range"			"200"
+			// modifier_black_king_bar_immune 的魔抗
+			"spell_reduce"				"60"
+		}
+	}
+
+	// 死灵法师 竭心光环-觉醒
+	// 重写为 DataDriven 脚本伤害，可吃技能增强；伤害削弱，aura_damage 为每秒最大生命百分比
+	"necrolyte_heartstopper_aura_datadriven"
+	{
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityTextureName"			"necrolyte/apostle_of_decay_icons/necrolyte_heartstopper_aura"
+		"HasScepterUpgrade"				"1"
+		"IsBreakable"					"1"
+		"MaxLevel"						"5"
+
+		"AbilityValues"
+		{
+			"aura_radius"
+			{
+				"value"						"700"
+				"affected_by_aoe_increase"	"1"
+			}
+			"aura_damage"
+			{
+				"value"							"0.6 0.9 1.2 1.5 1.8"
+				"special_bonus_unique_necrophos_2"	"+0.5"
+				"CalculateSpellDamageTooltip"	"1"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_MAGICAL"
+				"display_type"					"kMagicalDamagePercentage"
+			}
+			"aura_damage_interval"		"0.5"
+			"heal_reduction_pct"
+			{
+				"value"					"0"
+				"special_bonus_unique_necrophos_5"	"-20"
+			}
+			"heal_regen_to_damage"
+			{
+				"value"					"0"
+				"special_bonus_scepter"	"+40"
+			}
+		}
+
+		"Modifiers"
+		{
+			"modifier_heartstopper_aura_datadriven"
+			{
+				"Passive"		"1"
+				"IsHidden"		"0"
+				"Aura"			"modifier_heartstopper_debuff_datadriven"
+				"Aura_Radius"	"%aura_radius"
+				"Aura_Teams"	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+				"Aura_Types"	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+			}
+
+			"modifier_heartstopper_debuff_datadriven"
+			{
+				"IsDebuff"		"1"
+				"IsHidden"		"0"
+				"IsPurgable"	"0"
+				"ThinkInterval"	"%aura_damage_interval"
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_TARGET"	"%heal_reduction_pct"
+					"MODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE"		"%heal_reduction_pct"
+				}
+				"OnIntervalThink"
+				{
+					"RunScript"
+					{
+						"ScriptFile"	"heroes/hero_necrolyte/heartstopper_aura"
+						"Function"		"HeartstopperAura"
+					}
+				}
+			}
+		}
+	}
+
+	// 宙斯 神王-觉醒
+	// 开启自动施法后，自动对施法距离内敌人施放弧形闪电/雷击（英雄优先，只有小兵时仅放弧形闪电）
+	"special_bonus_unique_zuus_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_zuus_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityTextureName"			"zuus_static_field_alt1"
+		"MaxLevel"						"1"
+	}
+
+	// 幻影刺客 窒碍短匕-觉醒
+	// 壳技能占原槽位提供自动施法开关，实际投掷由隐藏保留的原生技能负责；施放短匕或幻影突袭后获得魔法免疫
+	// AbilityValues 仅供技能面板显示，须与原版 + npc_abilities_override.txt 差分 + 觉醒加成后的最终值一致
+	"special_bonus_unique_phantom_assassin_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_phantom_assassin_upgrade"
+		"AbilityTextureName"			"phantom_assassin_stifling_dagger"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilitySound"					"Hero_PhantomAssassin.Dagger.Cast"
+		"AbilityCastRange"				"700 850 1000 1150 1300"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_1"
+		"AbilityManaCost"				"30"
+		"MaxLevel"						"5"
+
+		"precache"
+		{
+			"soundfile"		"soundevents/game_sounds_heroes/game_sounds_phantom_assassin.vsndevts"
+		}
+
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"				"6"
+				"special_bonus_unique_phantom_assassin_7"	"-2.0"
+			}
+			"move_slow"						"-50"
+			"dagger_speed"					"2100"
+			"duration"						"2.1 2.4 2.7 3 3.3"
+			"base_damage"					"65 70 75 80 85"
+			"attack_factor"
+			{
+				"value"				"-70 -55 -40 -25 -10"
+				"special_bonus_unique_phantom_assassin_5"	"+15"
+			}
+			"attack_factor_tooltip"
+			{
+				"value"				"30 45 60 75 90"
+				"special_bonus_unique_phantom_assassin_5"	"+15"
+				"DamageTypeTooltip"	"DAMAGE_TYPE_PHYSICAL"
+			}
+			"strike_immune_duration"
+			{
+				"value"				"2.0"
+				"special_bonus_unique_phantom_assassin_4"	"+0.8"
+			}
+			"dagger_immune_duration"		"1.0"
+			// modifier_black_king_bar_immune 的魔抗
+			"spell_reduce"					"60"
+		}
+	}
+
+	// 巫医 神语-觉醒
+	// 死亡守卫/变身术守卫被召唤时，攻击力按巫医当前技能增强% 提升
+	"special_bonus_unique_witch_doctor_upgrade"
+	{
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityTextureName"			"witch_doctor/ribbitar_icon/witch_doctor_death_ward"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"search_radius"			"300"
+			"spell_amp_ratio_pct"	"50"
+		}
+
+		"Modifiers"
+		{
+			"modifier_special_bonus_unique_witch_doctor_upgrade"
+			{
+				"Passive"		"1"
+				"IsHidden"		"0"
+				"IsPurgable"	"0"
+				"RemoveOnDeath"	"0"
+				"Attributes"	"MODIFIER_ATTRIBUTE_PERMANENT"
+
+				"OnAbilityExecuted"
+				{
+					"RunScript"
+					{
+						"ScriptFile"			"abilities/special_bonus_unique_witch_doctor_upgrade"
+						"Function"				"OnAbilityExecuted"
+						"search_radius"			"%search_radius"
+						"spell_amp_ratio_pct"	"%spell_amp_ratio_pct"
+					}
+				}
+			}
+		}
+	}
+
+	// 影魔 魂之挽歌护体-觉醒
+	"special_bonus_unique_nevermore_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/special_bonus_unique_nevermore_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"nevermore_dark_lord_demon"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"invulnerability_duration"	"1.67"
+			"cast_speed_pct"			"50"
+			// modifier_black_king_bar_immune 的魔抗
+			"spell_reduce"				"60"
+		}
+	}
+
+	// 莉娜 神灭斩-觉醒
+	// 新增被动：每次施放神灭斩，对目标额外造成等同大招当前伤害的纯粹伤害（吃技能增强）
+	"special_bonus_unique_lina_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_lina_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"lina/lina_ti6_immortal/lina_laguna_blade"
+		"MaxLevel"						"1"
+	}
+
+	// 卓尔游侠 裂影箭-觉醒
+	// 新增被动：普攻有概率分裂出数支箭射向主目标周围的敌人，造成本次攻击伤害的百分比并附带霜冻箭减速
+	"special_bonus_unique_drow_ranger_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_drow_ranger_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"			"drow_ranger_multishot_arcana"
+		"MaxLevel"						"1"
+
+		"precache"
+		{
+			"particle"		"particles/units/heroes/hero_drow/drow_marksmanship_attack.vpcf"
+			"soundfile"		"soundevents/game_sounds_heroes/game_sounds_drow.vsndevts"
+		}
+
+		"AbilityValues"
+		{
+			"splinter_chance"				"40"
+			"splinter_targets"			"2"
+			"splinter_radius"			"500"
+			"splinter_damage_pct"		"50"
+			"slow_duration"				"1.5"
+			"projectile_speed"			"1250"
+		}
+	}
+
+	// 钢背兽 自动喷刺-觉醒
+	// 开启自动施法后，仅在范围内有敌方英雄时自动施放倒刺喷射与黏液（黏液锁最近英雄）
+	"special_bonus_unique_bristleback_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_bristleback_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityTextureName"			"bristleback/bb_2022_immortal_ability_icon/bb_2022_immortal_bristleback"
+		"MaxLevel"						"1"
+	}
+
+	// 齐天大圣-觉醒
+	"special_bonus_unique_monkey_king_upgrade"
+	{
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"monkey_king_wukongs_command_ti9"
+		"MaxLevel"						"1"
+
+		"Modifiers"
+		{
+			"modifier_special_bonus_unique_monkey_king_upgrade"
+			{
+				"Passive"			"1"
+				"IsHidden"			"0"
+				"IsPurgable"		"0"
+				"RemoveOnDeath"		"0"
+				"Attributes"		"MODIFIER_ATTRIBUTE_PERMANENT"
+			}
+		}
+	}
+
+	// 寒冬飞龙-觉醒
+	"special_bonus_unique_winter_wyvern_upgrade"
+	{
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"winter_wyvern_winters_curse"
+		"MaxLevel"						"1"
+
+		"Modifiers"
+		{
+			"modifier_special_bonus_unique_winter_wyvern_upgrade"
+			{
+				"Passive"			"1"
+				"IsHidden"			"0"
+				"IsPurgable"		"0"
+				"RemoveOnDeath"		"0"
+				"Attributes"		"MODIFIER_ATTRIBUTE_PERMANENT"
+			}
+		}
+	}
+
+	// 发条技师-觉醒
+	"special_bonus_unique_rattletrap_upgrade"
+	{
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"rattletrap_overclocking"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"duration"				"3"
+			"damage_reduction_pct"	"-60"
+			// modifier_black_king_bar_immune 的魔抗
+			"spell_reduce"			"60"
+		}
+
+		"Modifiers"
+		{
+			"modifier_special_bonus_unique_rattletrap_upgrade"
+			{
+				"Passive"			"1"
+				"IsHidden"			"0"
+				"IsPurgable"		"0"
+				"RemoveOnDeath"		"0"
+				"Attributes"		"MODIFIER_ATTRIBUTE_PERMANENT"
+				"TextureName"		"rattletrap_overclocking"
+				"ThinkInterval"		"0.3"
+
+				"OnIntervalThink"
+				{
+					"RunScript"
+					{
+						"ScriptFile"	"abilities/special_bonus_unique_rattletrap_upgrade"
+						"Function"		"OnAutoConsumeThink"
+					}
+				}
+
+				"OnAbilityExecuted"
+				{
+					"RunScript"
+					{
+						"ScriptFile"	"abilities/special_bonus_unique_rattletrap_upgrade"
+						"Function"		"OnCogsCast"
+					}
+				}
+			}
+
+			"modifier_special_bonus_unique_rattletrap_upgrade_shield"
+			{
+				"IsBuff"		"1"
+				"Duration"		"%duration"
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE"	"%damage_reduction_pct"
+				}
+			}
+		}
+	}
+
+	// 光之守卫 冲击波-觉醒
+	"special_bonus_unique_keeper_of_the_light_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_keeper_of_the_light_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"keeper_of_the_light/kotl_ti7_immortal/keeper_of_the_light_illuminate_alt"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"base_damage_bonus"				"100"
+			"max_focus_stacks"				"10"
+			"damage_pct_per_stack"			"20"
+			"focus_duration"				"20"	// 须长于冲击波冷却，否则聚光在下一发可用前就过期
+		}
+	}
+
+	// 斯温-觉醒
+	"special_bonus_unique_sven_upgrade"
+	{
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"sven_storm_bolt"
+		"MaxLevel"						"5"
+		"LinkedAbility"					"sven_storm_bolt"	// 双向联动同步升级
+
+		"AbilityValues"
+		{
+			"duration"				"2"
+			"strength_bonus"		"20 40 60 80 100"
+			"attackspeed_bonus"	"20 40 60 80 100"
+			// modifier_black_king_bar_immune 的魔抗
+			"spell_reduce"			"60"
+		}
+
+		"Modifiers"
+		{
+			"modifier_special_bonus_unique_sven_upgrade"
+			{
+				"Passive"			"1"
+				"IsHidden"			"0"
+				"IsPurgable"		"0"
+				"RemoveOnDeath"		"0"
+				"Attributes"		"MODIFIER_ATTRIBUTE_PERMANENT"
+
+				"OnAbilityExecuted"
+				{
+					"RunScript"
+					{
+						"ScriptFile"	"abilities/special_bonus_unique_sven_upgrade"
+						"Function"		"OnStormBoltCast"
+					}
+				}
+			}
+
+			"modifier_special_bonus_unique_sven_upgrade_buff"
+			{
+				"IsBuff"		"1"
+				"Duration"		"%duration"
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_STATS_STRENGTH_BONUS"			"%strength_bonus"
+					"MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT"		"%attackspeed_bonus"
+				}
+			}
+		}
+	}
+	// 末日使者 觉醒末日
+	// 无神杖时保持敌方单体末日；有神杖时可将友方真实英雄或自己变为移动范围末日载体
+	"doom_bringer_doom_awakened"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/doom_bringer_doom_awakened"
+		"AbilityTextureName"			"doom_bringer_doom"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_BOTH"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"4"
+		"RequiredLevel"					"6"
+		"LevelsBetweenUpgrades"			"6"
+		"AbilityCastPoint"				"0.5"
+		"AbilityCastRange"				"550"
+		"AbilityCooldown"				"60"
+		"AbilityManaCost"				"150 200 250 300"
+		"HasScepterUpgrade"			"1"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		"AbilityValues"
+		{
+			"duration"					"12 14 16 18"
+			"damage"					"66 132 198 264"
+			"scepter_aura_radius"
+			{
+				"value"					"350"
+				"affected_by_aoe_increase"	"1"
+			}
+			"does_break"
+			{
+				"value"					"0"
+				"special_bonus_scepter"	"+1"
+			}
+		}
+	}
+	// 巫妖 寒灾轮回-觉醒
+	"special_bonus_unique_lich_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_lich_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"			"lich_chain_frost"
+		"MaxLevel"						"1"
+
+		"precache"
+		{
+			"particle"				"particles/units/heroes/hero_lich/lich_chain_frost.vpcf"
+		}
+
+		"AbilityValues"
+		{
+			"intelligence_damage_multiplier"		"0.75"
+			"nova_detonation_multiplier_per_stack"	"0.75"
+			"mark_duration"						"8"
+			"mark_max_stacks"					"3"
+			"detonation_radius"					"350"
+			"freeze_duration"					"0.6"
+		}
+	}
+	// 术士 地狱火献祭-觉醒
+	"special_bonus_unique_warlock_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"						"abilities/ts_abilities/special_bonus_unique_warlock_upgrade"
+		"AbilityBehavior"					"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"			"warlock_rain_of_chaos"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"regen_to_damage_pct"		"150"
+		}
+	}
+
+	// 尸王 觉醒
+	"special_bonus_unique_undying_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_undying_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"undying_decay"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			"trigger_cooldown"				"0.6"
+		}
+	}
+
+	// 水晶室女 极寒领域-觉醒
+	"special_bonus_unique_crystal_maiden_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_crystal_maiden_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"crystal_maiden_freezing_field"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			// modifier_black_king_bar_immune 的魔抗
+			"spell_reduce"				"60"
+		}
+	}
+
+	// 小小 觉醒
+	// 效果由 npc_abilities_override.txt 中 tiny_tree_grab / tiny_grow 的 special_bonus 键实现，本技能仅作拥有标记
+	"special_bonus_unique_tiny_upgrade"
+	{
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"tiny_tree_grab"
+		"MaxLevel"						"1"
+
+		"precache"
+		{
+			"particle"				"particles/units/heroes/hero_tiny/tiny_avalanche_projectile_lvl1.vpcf"
+			"particle"				"particles/units/heroes/hero_tiny/tiny_avalanche_projectile_lvl2.vpcf"
+			"particle"				"particles/units/heroes/hero_tiny/tiny_avalanche_projectile_lvl3.vpcf"
+			"particle"				"particles/units/heroes/hero_tiny/tiny_avalanche_projectile_lvl4.vpcf"
+		}
+
+		"Modifiers"
+		{
+			"modifier_special_bonus_unique_tiny_upgrade"
+			{
+				"Passive"			"1"
+				"IsHidden"			"0"
+				"IsPurgable"		"0"
+				"RemoveOnDeath"		"0"
+				"Attributes"		"MODIFIER_ATTRIBUTE_PERMANENT"
+			}
+		}
+	}
+	// 戴泽 觉醒
+	"special_bonus_unique_dazzle_upgrade"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/ts_abilities/special_bonus_unique_dazzle_upgrade"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"			"dazzle_shallow_grave"
+		"MaxLevel"						"1"
+
+		"AbilityValues"
+		{
+			// modifier_black_king_bar_immune 的魔抗
+			"spell_reduce"				"60"
+		}
+	}
+
+	// 蓝猫 球状闪电-觉醒
+	"special_bonus_unique_storm_spirit_upgrade"
+	{
+		"BaseClass"			"ability_lua"
+		"ScriptFile"			"abilities/ts_abilities/special_bonus_unique_storm_spirit_upgrade"
+		"AbilityBehavior"		"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityTextureName"		"storm_spirit_ball_lightning"
+		"MaxLevel"			"1"
+
+		"AbilityValues"
+		{
+			"vortex_duration_multiplier"		"0.5"
+			"vortex_trigger_cooldown"		"3"
+		}
+	}
+}

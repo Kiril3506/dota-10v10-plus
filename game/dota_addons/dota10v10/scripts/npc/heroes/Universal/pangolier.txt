@@ -1,0 +1,111 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Pangolier
+    //=================================================================================================================
+    "pangolier_swashbuckle"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "75 80 85 90 95"
+        "AbilityValues"
+        {
+                "AbilityCooldown"
+                {
+                    "value"             "20 18 16 14 12"
+                }
+                "dash_range"            "400 500 600 700 800"
+                "damage"
+                {
+                    "value"     "30 60 90 120 150"
+                }
+                "attack_damage"
+                {
+                    "value"             "0"
+                    "special_bonus_unique_pangolier_3"  "+75"
+                }
+                "strikes"
+                {
+                    "value"         "5"
+                }
+        }
+    }
+    "pangolier_shield_crash"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "70 80 90 100 110"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                  "70 130 190 250 310"
+            }
+            "hero_shield"
+            {
+                "value" "100 200 300 400 500"
+                "special_bonus_unique_pangolier_shield_crash_herostacks"         "+200"
+            }
+            "AbilityCooldown"
+            {
+                "value"                 "18 16 14 12 10"
+            }
+            "jump_duration"         "0.2"
+            "jump_duration_gyroshell"   "0.4"
+        }
+    }
+    "pangolier_lucky_shot"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "chance_pct"            "17"
+            "duration"              "3.5 4 4.5 5 5.5"
+            "attack_slow"           "40 80 120 160 200"
+            "armor"
+            {
+                "value"                  "3 6 9 12 15"
+                "special_bonus_unique_pangolier_luckyshot_armor"            "+4"
+            }
+        }
+    }
+    "pangolier_gyroshell"
+    {
+        "MaxLevel" "4"
+        "AbilityManaCost"               "100 150 200 250"
+        "AbilityDamage"                 "100 200 300 400"
+        "AbilityValues"
+        {
+                "AbilityCooldown"
+                {
+                    "value"         "90 80 70 60"
+                    "special_bonus_unique_pangolier_5"  "-20"
+                }
+                "forward_move_speed"
+                {
+                    "value"     "700"
+                    "special_bonus_facet_pangolier_thunderbolt" "+200"
+                }
+                "turn_rate_boosted"
+                {
+                    "value"         "360"
+                    "special_bonus_facet_pangolier_thunderbolt" "+40%"
+                }
+                "turn_rate"
+                {
+                    "value"     "270"
+                    "special_bonus_facet_pangolier_thunderbolt" "+40%"
+                }
+                "radius"
+                {
+                    "value"         "600"
+                    "affected_by_aoe_increase"  "1"
+                }
+                "hit_radius"
+                {
+                    "value"     "300"
+                    "affected_by_aoe_increase"  "1"
+                }
+                "stun_duration"          "0.8 1.0 1.2 1.4"
+                "shield_crash_cooldown"         "8 6 4 2"
+        }
+    }
+}

@@ -1,0 +1,96 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Spirit Breaker
+    //=================================================================================================================
+    "spirit_breaker_charge_of_darkness"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "90 100 110 120 130"
+        "AbilityValues"
+        {
+            "movement_speed"
+            {
+                "value"         "275 325 375 425 475"
+            }
+            "stun_duration"         "1.2 1.5 1.8 2.1 2.4"
+            "AbilityCooldown"
+            {
+                "value"         "22 19 16 13 10"
+            }
+        }
+    }
+    "spirit_breaker_bulldoze"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "22 20 18 16 14"
+        "AbilityManaCost"               "30 40 50 60 70"
+        "LinkedAbility"                 "spirit_breaker_empowering_haste"
+        "AbilityDraftPreAbility"        "spirit_breaker_empowering_haste"
+        "AbilityValues"
+        {
+            "movement_speed"                "10 15 20 25 30"
+            "status_resistance"             "55 60 65 70 75"
+            "damage_barrier"
+            {
+                "value"                     "200"
+                "special_bonus_unique_spirit_breaker_shield" "+800"
+            }
+        }
+    }
+    "spirit_breaker_empowering_haste"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "15"
+        "LinkedAbility"                 "spirit_breaker_bulldoze"
+        "AbilityDraftPreAbility"        "spirit_breaker_bulldoze"
+        "AbilityValues"
+        {
+            "bonus_movespeed_pct_self"
+            {
+                "value" "8 12 16 20 24"
+            }
+            "bonus_movespeed_pct_allies"
+            {
+                "value" "4 6 8 10 12"
+            }
+            "bonus_movespeed_pct_extra"
+            {
+                "value" "4 6 8 10 12"
+            }
+        }
+    }
+    "spirit_breaker_greater_bash"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+                "damage"
+                {
+                    "value" "25 30 35 40 45"
+                }
+                "duration"              "0.9 1.1 1.3 1.5 1.7"
+                "knockback_distance"    "143 152 158 162 165"
+        }
+    }
+    "spirit_breaker_nether_strike"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "60 50 40 30"
+        "AbilityManaCost"               "125 150 175 200"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                 "150 300 450 600"
+            }
+        }
+    }
+    "spirit_breaker_herd_mentality"
+    {
+        "AbilityValues"
+        {
+            "xp_gain_rate"              "100"
+        }
+    }
+}

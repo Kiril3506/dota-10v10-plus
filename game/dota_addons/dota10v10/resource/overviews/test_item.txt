@@ -1,0 +1,8 @@
+test_item
+{
+	material materials/overviews/test_item.vmat
+	pos_x -1280
+	pos_y 1280
+	scale 2.500
+}
+

@@ -1,0 +1,78 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ability: Pugna
+    //=================================================================================================================
+    "pugna_nether_blast"
+    {
+        "MaxLevel"  "5"
+        "AbilityManaCost" "100 115 130 145 160"
+        "AbilityValues"
+        {
+            "blast_damage"
+            {
+                "value" "120 195 270 345 420"
+            }
+        }
+    }
+    "pugna_decrepify"
+    {
+        "MaxLevel" "5"
+        "AbilityCastRange" "550 600 650 700 750"
+        "AbilityCooldown" "15.0 13.0 11.0 9.0 7.0"
+        "AbilityValues"
+        {
+            "bonus_heal_amp_pct_allies" "10 15 20 25 30"
+            "bonus_spell_damage_pct"
+            {
+                "value" "-20 -30 -40 -50 -60"
+            }
+            "bonus_movement_speed" "-45 -50 -55 -60 -65"
+        }
+    }
+    "pugna_nether_ward"
+    {
+        "AbilityCooldown" "30"
+        "AbilityValues"
+        {
+            "mana_multiplier"
+            {
+                "value" "1 1.2 1.4 1.6 1.8"
+                "special_bonus_unique_pugna_3" "+1.5"
+            }
+        }
+    }
+    "pugna_life_drain"
+    {
+        "MaxLevel" "4"
+        "AbilityManaCost" "125 175 225 275"
+        "AbilityValues"
+        {
+            "health_drain"
+            {
+                "value" "160 240 320 400"
+                "CalculateSpellDamageTooltip" "1"
+                "DamageTypeTooltip" "DAMAGE_TYPE_MAGICAL"
+            }
+            "ally_healing"
+            {
+                "value" "240 420 600 780"
+            }
+            "shard_damage_pct_from_ward"
+            {
+                "special_bonus_shard" "80"
+            }
+        }
+    }
+    "pugna_oblivion_savant"
+    {
+        "AbilityValues"
+        {
+            "tower_scale"
+            {
+                "value" "0"
+                "special_bonus_facet_pugna_rewards_of_ruin" "10"
+            }
+        }
+    }
+}

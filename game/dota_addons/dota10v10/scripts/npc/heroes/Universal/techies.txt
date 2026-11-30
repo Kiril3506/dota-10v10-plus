@@ -1,0 +1,97 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ability: Techies
+    //=================================================================================================================
+    "techies_land_mines"
+    {
+        "AbilityManaCost" "140 270 420"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value" "400 600 800"
+            }
+            "AbilityChargeRestoreTime"
+            {
+                "value" "36 32 28"
+                "special_bonus_unique_techies_3" "-2"
+            }
+            "mres_reduction" "30 40 50"
+        }
+    }
+    "techies_suicide"
+    {
+        "SpellImmunityType" "SPELL_IMMUNITY_ENEMIES_YES"
+        "MaxLevel" "5"
+        "AbilityManaCost" "100 125 150 175 200"
+        "AbilityCastPoint" "0.5"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value" "40 35 30 25"
+                "special_bonus_unique_techies_5" "-15"
+            }
+            "radius"
+            {
+                "value" "600"
+                "affected_by_aoe_increase" "1"
+            }
+            "damage"
+            {
+                "value" "300 400 450 500 550"
+            }
+            "stun_duration" "0.8 1 1.2 1.4 1.6"
+            "duration" "0.5"
+        }
+    }
+    "techies_sticky_bomb"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown" "16 14 12 10 8"
+        "AbilityManaCost" "100 115 130 145 160"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value" "150 250 350 450 550"
+            }
+            "slow" "25 35 45 55 65"
+            "secondary_slow" "15 25 35 45 55"
+        }
+    }
+    "techies_reactive_tazer"
+    {
+        "SpellImmunityType" "SPELL_IMMUNITY_ENEMIES_YES"
+        "MaxLevel" "5"
+        "AbilityCooldown" "22 20 18 16 14"
+        "AbilityValues"
+        {
+            "disarm_duration" "2.4 2.7 3 3.3 3.6"
+            "bonus_ms" "15 20 25 30 35"
+        }
+    }
+    "techies_minefield_sign"
+    {
+        "AbilityValues"
+        {
+            "aura_radius"
+            {
+                "value" "600"
+                "special_bonus_scepter" "+600"
+                "affected_by_aoe_increase" "1"
+            }
+            "AbilityCooldown"
+            {
+                "value" "30.0"
+            }
+            "trigger_radius"
+            {
+                "value" "300"
+                "affected_by_aoe_increase" "1"
+            }
+            "bonus_mine_damage_pct" "30"
+        }
+    }
+}

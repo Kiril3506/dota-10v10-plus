@@ -1,0 +1,225 @@
+"DOTAAbilities"
+{   
+    //=================================================================================================================
+    // Мегумин
+    //=================================================================================================================
+
+    "Megumin_armageddon" 
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/megumin.lua"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+        "AbilityUnitTargetTeam"      "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"      "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"      "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "Megumin/Armageddon"
+        "AOERadius"                 "%target_radius"
+        "AbilityChannelTime"            "4"
+        "AbilityCastRange"              "900"
+        "AbilityCastAnimation"        "ACT_DOTA_CAST_ABILITY_1"
+        "AnimationPlaybackRate"      "1"
+        "AnimationIgnoresModelScale"    "1"
+        "AbilityManaCost"           "180 220 260 300"
+        "AbilityCooldown"           "22"
+
+        "AbilityValues"
+        {
+            "damage"                    "145 160 190 200"
+            "int_multi"                 "60"
+            "radius"                    "150"
+            "target_radius"             "600"
+            "blasts"                    "4 6 9 11"
+        }
+    }
+
+    "megumin_meteor"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/megumin.lua"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"      "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"      "DAMAGE_TYPE_MAGICAL"
+        "AbilityTextureName"            "Megumin/Meteors"
+        "AbilityManaCost"               "130 170 210 250"
+        "AbilityCastAnimation"        "ACT_DOTA_CAST_ABILITY_2"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES_STRONG"
+        "AbilityCastPoint"            "0.1"
+        
+        "AbilityValues"
+        {
+            "stun_duration"         "1.25"
+            "damage"                "70 100 210 300"
+            "fire_damage"           "50 80 105 130"
+            "fire_duration"         "3"
+            "AbilityCharges"
+            {
+                "value"                                         "0"
+                "special_bonus_unique_megumin_1"                "+2"
+            }
+            "AbilityCooldown"
+            {
+                "value"                                     "20 19 18 17"
+                "special_bonus_unique_megumin_1"              "=0"
+            }
+            "AbilityChargeRestoreTime"
+            {
+                "value"                                     "20 19 18 17"
+            }
+        }
+    }
+
+    "special_bonus_unique_megumin_1"
+    {
+        "BaseClass"                     "special_bonus_base"                                                        
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+    }
+
+    "Megumin_mana_aura"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/megumin.lua"
+        "AbilityBehavior"              "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_AURA"
+        "AbilityUnitTargetTeam"      "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityTextureName"            "Megumin/ManaAura"
+        "AbilityCooldown"              "20" 
+        "AbilityCastAnimation"        "ACT_DOTA_CAST_ABILITY_3" 
+        "AbilityCastPoint"            "0.05"
+
+        "AbilityValues"
+        {
+            "mana_regen_passive"        "2.25 3.5 4.75 6"
+            "radius"                    "900"
+            "mana_regen_active"         "20 25 30 35"
+            "duration"                  "1.5"
+            "spell_damage"              "3 6 9 12"
+        }
+    }
+
+    "Megumin_ExplosionMagic"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/megumin.lua"
+        "AbilityTextureName"            "Megumin/ExplosionMagic"
+        "AbilityType"                  "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"              "DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitDamageType"      "DAMAGE_TYPE_MAGICAL"   
+        "SpellImmunityType"          "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"        "SPELL_DISPELLABLE_NO"
+        "AbilityManaCost"               "300 400 500"
+        "HasScepterUpgrade"             "1"
+        "AbilityCastAnimation"        "ACT_DOTA_CAST_ABILITY_6"
+        "AbilityCooldown"              "100"
+        "AbilityChannelTime"            "8"
+        "HasShardUpgrade"               "1"
+         
+        "AbilityValues"
+        {
+            "effect_radius"          "800"
+            "delay"                  "0.2"
+            "radius"                    "150"
+            "blast_damage"            "225 290 355"
+            "interval"                "0.1"
+            "block_cooldown"            "22"
+            "debuff_duration"          "1.5"
+
+            "stun_duration"             "7"
+            "scepter_damage"            "10"
+            "scepter_manacost"          "80"
+        }
+    }
+
+    "special_bonus_birzha_megumin_1"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "30"    
+        }
+    }
+
+    "special_bonus_birzha_megumin_2"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "25"        
+        }
+    }   
+    "special_bonus_birzha_megumin_3"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "2" 
+        }
+    }
+    "special_bonus_birzha_megumin_4"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-15"
+        }
+    }
+    "special_bonus_birzha_megumin_5"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "1.25"
+        }
+    }
+    "special_bonus_birzha_megumin_6"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "6"             
+        }
+    }
+    "special_bonus_birzha_megumin_7"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "2"         
+        }
+    }
+    "special_bonus_birzha_megumin_8"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "4" 
+        }
+    }
+}

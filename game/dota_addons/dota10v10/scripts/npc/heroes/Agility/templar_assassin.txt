@@ -1,0 +1,96 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Templar Assassin
+    //=================================================================================================================
+    "templar_assassin_refraction"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "instances"
+            {
+                "value"                     "4 6 8 10 12"
+                "special_bonus_unique_templar_assassin"     "+8"
+            }
+            "shield_per_instance"
+            {
+                "value"                     "100"
+            }
+            "bonus_damage"
+            {
+                "value"                     "15 30 45 60 75"
+            }
+        }
+    }
+    "templar_assassin_meld"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCooldown"               "12 10 8 6 4"
+        "AbilityManaCost"               "35 40 45 50 55"
+        "AbilityValues"
+        {
+            "bonus_damage"
+            {
+                "value" "55 105 155 205 255"
+            }   
+            "bonus_armor"
+            {
+                "value" "-3 -5 -7 -9 -11"
+            }
+            "bash_duration"
+            {
+                "value"             "0"
+                "special_bonus_unique_templar_assassin_7"           "=2.0"
+            }
+            "attack_range_increase_max"
+            {
+                "special_bonus_facet_templar_assassin_hidden_reach"         "800"
+            }
+            "attack_range_increase_time"
+            {
+                "special_bonus_facet_templar_assassin_hidden_reach"         "8"
+            }
+        }
+    }
+    "templar_assassin_psi_blades"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+                "bonus_attack_range"
+                {
+                    "value"     "100 150 200 250 300"
+                }
+                "attack_spill_range"
+                {
+                    "value"                         "400 500 600 700 800"
+                }
+                "attack_spill_pct"          "60 70 80 90 100"
+        }
+    }
+    "templar_assassin_psionic_trap"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "11.0 9.0 7.0 5.0"
+        "AbilityValues"
+        {
+            "max_traps"
+            {
+                "value"     "5 8 11 14"
+            }
+            "trap_bonus_damage"
+            {
+                "value"     "225 300 375 450"
+            }
+        }
+    }
+    "templar_assassin_trap"
+    {
+        "MaxLevel" "4"
+    }
+    "templar_assassin_trap_teleport"
+    {
+        "MaxLevel" "4"
+    }
+}

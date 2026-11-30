@@ -1,0 +1,160 @@
+"DOTAAbilities"
+{
+	"aomine_streetball_freestyle"
+	{
+	    "BaseClass"             "ability_lua"
+	    "ScriptFile"            "heroes/aomine/aomine_streetball_freestyle.lua"
+	    "AbilityTextureName"    "aomine/streetball_freestyle"
+	    "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	    "MaxLevel"				"1"
+	    "Innate"                "1"
+	    
+	    "AbilityValues"
+	    {
+	        "attack_count"      "4"
+	        "crit_multiplier"   "130"
+	        "slow_pct"          "-20"
+	        "slow_duration"     "1.5"
+	    }
+	}
+	"aomine_speed_dribble"
+	{
+	    "BaseClass"             "ability_lua"
+	    "ScriptFile"            "heroes/aomine/aomine_speed_dribble.lua"
+	    "AbilityTextureName"    "aomine/speed_dribble"
+	    "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+	    "AbilityUnitDamageType" "DAMAGE_TYPE_PURE"
+	    "HasShardUpgrade"           "1"
+	    
+	    // Система зарядов
+	    "AbilityHasCharges"     "1"
+	    "AbilityCharges"        "1 1 1 2 2"
+
+	    "MaxLevel"				"5"
+	    "AbilityCastPoint"      "0.0"
+	    "AbilityCooldown"       "5.0" // КД между рывками
+	    "AbilityManaCost"       "50 60 70 80 90"
+
+	    "AbilityValues"
+	    {
+	    	"AbilityChargeRestoreTime" 
+	    	{
+	    		"value"					"25.0 23.0 21.0 18.0"
+	    		"special_bonus_unique_aomine_5"		"-2.0"
+	    	}
+	        "dash_distance"     "500"
+	        "dash_speed"        "1400"
+	        "bonus_damage_pct"  "10 20 25 30 35"
+	        "buff_duration"     "2.0"
+	    }
+	}
+	"aomine_vanishing_agility"
+	{
+	    "BaseClass"             "ability_lua"
+	    "ScriptFile"            "heroes/aomine/aomine_vanishing_agility.lua"
+	    "AbilityTextureName"    "aomine/vanishing_agility"
+	    "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+    	"AbilityCooldown"       "30.0"
+
+	    "MaxLevel"				"5"
+
+	    "AbilityValues"
+	    {
+	        "evasion_chance"    "15 20 25 30 35"
+	        "ms_bonus_pct"      "15"
+	        "duration"          "3.0"
+	    }
+	}
+	"aomine_formless_shot"
+	{
+	    "BaseClass"             "ability_lua"
+	    "ScriptFile"            "heroes/aomine/aomine_formless_shot.lua"
+	    "AbilityTextureName"    "aomine/formless_shot"
+	    "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+	    "AbilityUnitTargetTeam" "DOTA_UNIT_TARGET_TEAM_ENEMY"
+	    "AbilityUnitTargetType" "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+	    "AbilityUnitDamageType" "DAMAGE_TYPE_PHYSICAL"
+	    "HasScepterUpgrade"         "1"
+	    
+	    "AbilityCastRange"      "600"
+	    "AbilityCastPoint"      "0.2"
+	    "AbilityManaCost"       "90 100 110 120 130"
+	    "MaxLevel"				"5"
+
+	    "AbilityValues"
+	    {
+	    	"AbilityCooldown"       
+	    	{
+	    		"value"				"26 24 22 20 18"
+	    		"special_bonus_unique_aomine_6"		"-2"
+	    	}
+	        "base_damage"       "50 80 120 150 180"
+	        "agi_multiplier"    "0.2"
+	        "stun_duration"     "0.4 0.6 0.8 1.0 1.2"
+	        "slow_pct"
+            {
+                "value"                         "0"
+                "special_bonus_unique_aomine_4"  "50"
+            }
+            "slow_duration"         "2.5"
+	    }
+	}
+	"aomine_the_zone"
+	{
+	    "BaseClass"             "ability_lua"
+	    "ScriptFile"            "heroes/aomine/aomine_the_zone.lua"
+	    "AbilityTextureName"    "aomine/the_zone"
+	    "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+	    "AbilityType"           "DOTA_ABILITY_TYPE_ULTIMATE"
+	    "MaxLevel"				"1"
+	    
+	    "AbilityCastPoint"      "0.0"
+	    "AbilityCooldown"       "100.0"
+	    "AbilityManaCost"       "0"
+
+	    "AbilityValues"
+	    {
+	        "duration"          "15.0"
+	        "cooldown_reduction_pct" "70"
+	        "kills_required"    "5"
+	    }
+	}
+	"aomine_absolute_ace"
+	{
+	    "BaseClass"             "ability_lua"
+	    "ScriptFile"            "heroes/aomine/aomine_absolute_ace.lua"
+	    "AbilityTextureName"    "aomine/absolute_ace"
+	    "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	    "AbilityType"           "DOTA_ABILITY_TYPE_ULTIMATE"
+	    "MaxLevel"				"4"
+	    "LevelsBetweenUpgrades"                 "6"
+        "RequiredLevel"                         "6"
+
+	    "AbilityValues"
+	    {
+	        "radius"                "1400"
+	        "damage_per_missing"    
+	        {
+	        	"value"								"5 10 15 20"
+	        	"special_bonus_unique_aomine_8"		"+20"
+	        }
+	        "armor_per_missing"     
+	        {
+	        	"value"								"0.5 1 2 3"
+	        	"special_bonus_unique_aomine_8"		"+3"
+	        }
+	        "solo_as_bonus"         
+	        {
+	        	"value"								"80"
+	        	"special_bonus_unique_aomine_8"		"+80"
+	        }
+	        "solo_status_res"       "20"
+	    }
+	}
+	"aomine_intrinsic_passive"
+	{
+	    "BaseClass"                     "ability_lua"
+	    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+	    "ScriptFile"            		"heroes/aomine/modifier_aomine_sound_controller.lua"
+	}
+}

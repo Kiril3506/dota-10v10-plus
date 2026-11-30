@@ -1,0 +1,201 @@
+"DOTAHeroes"
+{
+	"gameplay_generation_of_miracles_select"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/kise/generation_select"
+		"MaxLevel"						"3"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityTextureName"			"gameplay_generation_of_miracles_select"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "LevelsBetweenUpgrades"         "6"
+        "RequiredLevel"                 "6"
+        "MaxLevel"                      "4"
+
+		"AbilityValues"
+		{
+			"duration"					
+            {
+                "value"                         "20.0 30.0 40.0 50.0"
+                "special_bonus_unique_kise_7"   "+15"
+            }
+			"cooldown_after_duration"	"120.0"
+		}
+	}
+	"kise_flash_imitation"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/kise/kise_flash_imitation"
+        "AbilityTextureName"            "kise_flash_imitation"
+        
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "MaxLevel"                      "5"
+        
+        "AbilityCastRange"              "600 650 700 750 800"
+        "AbilityCastPoint"              "0.15"
+        "AbilityCooldown"               "13.0 12.0 10.0 8.0 6.0"
+        "AbilityManaCost"               "70 80 90 100 120"
+        
+        "AbilityValues"
+        {
+            "bonus_damage"              
+            {
+                "value"                             "80 140 200 260 290"
+                "special_bonus_unique_kise_6"       "+40"
+            }
+            "duration"                  "4.0 5.0 6.0 7.0 8.0"
+            "crit_multiplier"           "150 175 200 225 250"
+        }
+    }
+	"kise_perfect_steal"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/kise/kise_perfect_steal"
+        "AbilityTextureName"            "kise_perfect_steal"
+        
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        
+        "AbilityCastPoint"              "0.1"
+        "AbilityCastRange"              "500"
+        "AbilityManaCost"               "90 100 110 120 140"
+        "MaxLevel"                      "5"
+        
+        "AbilityValues"
+        {
+            "dash_speed"                "1200"
+            "dash_distance"             "500"
+            "hit_radius"                "150"
+            "AbilityCooldown"               
+            {
+                "value"             "16.0 14.0 12.0 10.0 8.0"
+                "special_bonus_unique_kise_4" "-2"
+            }
+            "damage"                    "70 130 190 250 300"
+            "disarm_duration"           
+            {
+                "value"                         "1.5 2.0 2.5 3.0 3.5"
+                "special_bonus_unique_kise_5"   "+1.5"
+            }
+            "steal_duration"            "4.0"
+            "ms_steal_pct"              "15 20 25 30 35"
+            "ministun_duration"         
+            {
+                "value"                         "0.2"
+                "special_bonus_unique_kise_2"   "+0.2"
+            }
+        }
+    }
+	"kise_zone"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/kise/kise_zone"
+        "MaxLevel"                      "1"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "kise_zone"
+        "AbilityValues"
+        {
+            "duration"                  "15.0" // Длительность Входа в Зону
+            "min_movespeed"             "550"
+            "max_movespeed"             "900"
+            "evasion"                   "25"
+            "status_resistance"         "15"
+            "outgoing_damage"           "10"
+            "vision_bonus"              "600"
+            "truesight_radius"          "300"
+        }
+    }
+	"rubick_steal_spell_lua"
+    {
+        "BaseClass"             "ability_lua"
+        "ScriptFile"            "heroes/kise/rubick_steal_spell_lua.lua" // Путь к Lua скрипту
+        "MaxLevel"              "3"
+        "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam" "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetType" "DOTA_UNIT_TARGET_HERO"
+        "AbilityTextureName"    "rubick_spell_steal"
+        
+        "AbilityCastPoint"      "0.1"
+        "AbilityCooldown"       "18 16 12 6 4"
+        "AbilityManaCost"       "25"
+        "HasScepterUpgrade"         "1"
+        "maxlevel"                  "5"
+        "RequiredLevel"          "1"
+        "HasShardUpgrade"        "1"
+
+
+        "AbilityValues"
+        {
+            "projectile_speed"              "1500"
+            "duration"
+            {
+                "value"                     "120"
+                "special_bonus_unique_kise_3"      "+40"
+            }
+            "AbilityCastRange"
+            {
+                "value"                     "600 800 1000 1300 1400"
+                "special_bonus_unique_kise_1"   "+200"
+            }
+        }
+    }
+
+    "rubick_empty_1_lua"
+    {
+        "BaseClass"             "ability_lua"
+        "ScriptFile"            "heroes/kise/rubick_empty_1.lua" 
+        "AbilityTextureName"    "invoker_empty1" 
+        "MaxLevel"              "1"
+        "AbilityType"           "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+    }
+    // Способности выбора персонажей
+    "select_character_akashi"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/kise/generation_select"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "select_character_akashi"
+        "MaxLevel"                      "1"
+    }
+
+    "select_character_midorima"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/kise/generation_select"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "select_character_midorima"
+        "MaxLevel"                      "1"
+    }
+
+    "select_character_aomine"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/kise/generation_select"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "select_character_aomine"
+        "MaxLevel"                      "1"
+    }
+
+    "select_character_murasakibara"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/kise/generation_select"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "select_character_murasakibara"
+        "MaxLevel"                      "1"
+    }
+    "select_character_kise"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/kise/generation_select"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "rubick_empty1" // Иконка отмены / Кисе
+        "MaxLevel"                      "1"
+    }
+}

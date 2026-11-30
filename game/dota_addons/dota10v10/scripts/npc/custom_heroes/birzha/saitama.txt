@@ -1,0 +1,239 @@
+"DOTAAbilities"
+{   
+    //=================================================================================================================
+    // Сайтама
+    //=================================================================================================================
+
+    "saitama_fast_attack"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/saitama.lua"
+        "AbilityTextureName"            "saitama/fast_attack"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityCooldown"               "22 18 14 12"
+        "AbilityManaCost"               "75"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+
+        "AbilityValues"
+        {
+            "attack_count"      
+            {
+                "value"                     "3 4 5 6"
+                "LinkedSpecialBonus"        "special_bonus_birzha_saitama_4"
+            }
+            "base_damage"       
+            {
+                "value"                     "30 50 70 90"
+                "LinkedSpecialBonus"        "special_bonus_birzha_saitama_1"
+            }
+            "damage_from_attack"            "30 40 50 60"
+        }
+    }
+
+    "saitama_jump"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/saitama.lua"
+        "AbilityTextureName"            "saitama/jump"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+        "AbilityCooldown"               "21 20 19 18"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityManaCost"               "80"
+        "AbilityCastRange"              "600"
+
+        "AbilityValues"
+        {
+            "damage"                    "125 225 325 425"
+            "stun_duration"             "0.75 1 1.25 1.5"
+            "radius"                    "150"
+            "limeter_radius"            "5"
+        }
+    }
+
+    "saitama_kick"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/saitama.lua"
+        "AbilityTextureName"            "saitama/kick"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+        "AbilityCooldown"               "10"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityCastRange"              "150"
+
+        "AbilityValues"
+        {
+            "base_damage"               "100 150 200 250"
+            "damage_from_attack"        "50"
+            "stun_duration"             "0.75 1 1.25 1.5"
+            "radius_kick"               "150"
+            "radius_damage"             "300"
+        }
+    }
+
+    "saitama_react"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/saitama.lua"
+        "AbilityTextureName"            "saitama/react"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "MaxLevel"                      "1"
+        "HasScepterUpgrade"             "1"
+        "IsGrantedByScepter"            "1"
+        
+        "AbilityValues"
+        {
+            "chance"                    "10"
+        }
+    }
+
+    "saitama_lemiter"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/saitama.lua"
+        "AbilityTextureName"            "saitama/lemiter"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "MaxLevel"                      "1"
+        
+        "AbilityValues"
+        {
+            "damage_for_stack"          "1600"
+            "damage_per_stack"      
+            {
+                "value"                     "1"
+                "LinkedSpecialBonus"        "special_bonus_birzha_saitama_5"
+            }
+            "resist_per_stack"      
+            {
+                "value"                     "-0.5"
+                "LinkedSpecialBonus"        "special_bonus_birzha_saitama_6"
+            }
+            "max_charges"                   "25"
+        }
+    }
+
+    "saitama_punch"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/saitama.lua"
+        "AbilityTextureName"            "saitama/punch"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityCastPoint"              "1.6"
+        "AbilityCooldown"               "40"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityCastAnimation"          "ACT_INVALID"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "HasShardUpgrade"               "1"
+        "AbilityManaCost"               "200 150 100"
+        
+        "AbilityValues"
+        {
+            "damage"        
+            {
+                "value"                     "200 300 400"
+                "LinkedSpecialBonus"        "special_bonus_birzha_saitama_8"
+            }
+            "knockback_duration"        "0.5"
+            "range"                     "1000"
+            "limeter_range"             "25"
+        }
+    }
+
+    "special_bonus_birzha_saitama_1"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "20"            
+        }
+    }
+    "special_bonus_birzha_saitama_2"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-5"            
+        }
+    }
+    "special_bonus_birzha_saitama_3"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-0.1"          
+        }
+    }
+    "special_bonus_birzha_saitama_4"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "1"         
+        }
+    }
+    "special_bonus_birzha_saitama_5"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "1"         
+        }
+    }
+    "special_bonus_birzha_saitama_6"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-0.5"          
+        }
+    }
+    "special_bonus_birzha_saitama_7"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0"         
+        }
+    }
+    "special_bonus_birzha_saitama_8"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "100"           
+        }
+    }
+}

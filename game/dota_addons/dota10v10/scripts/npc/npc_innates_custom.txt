@@ -1,0 +1,1757 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Innate abilities
+	//=================================================================================================================
+	// NOTE: INNATES ARE USING CUSTOM PRECACHE FROM LUA
+	// because keyvalues there not supporting duplicate keys - multiple particle / sound entries will override each other
+	// syntax as follows:
+	// "custom_precache"
+	// {
+	// 		"<path>" 	"type"
+	// }
+	// I.e. "particles/custom/innates/rend/rend_projectile.vpcf" 	"particle"
+	//
+	// It is also possible to define ability values for innates per-map, i.e.
+	// "AbilityValuesMapOverride" // in innate body
+	// {
+	// 		"demo" // full map name
+	// 		{
+	// 			"armor_tear" "150"
+	// 		}
+	// }
+	//
+
+	//removed
+	"innate_war_veteran"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/war_veteran"
+		"AbilityTextureName"		"innates/innate_war_veteran"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_dmg"						"25"
+		}
+	}
+
+	"innate_magician"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/magician"
+		"AbilityTextureName"		"innates/innate_magician"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"base_int"						"0"
+			"level_int"						"1.0"
+			"aoe_radius_increase"			"25"
+
+			"level_int_bonus"				"0.6"
+			"level_int_bonus_tooltip"		"1.6"
+			"aoe_radius_increase_upgrade"	"45"
+
+			"damage_per_ability"			"5" // %
+		}
+	}
+
+	"innate_nimble"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/nimble"
+		"AbilityTextureName"		"innates/innate_nimble"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"base_agi"						"0"
+			"level_agi"						"1.5"
+			"speed_per_stack"				"4"
+			"max_stacks"					"40"
+			"max_speed_steal_tooltip"		"200"
+
+			"level_agi_bonus"				"1.2"
+			"level_agi_bonus_tooltip"		"2.7"
+		}
+	}
+
+	"innate_brute"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/brute"
+		"AbilityTextureName"		"innates/innate_brute"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"base_str"					"0"
+			"level_str"					"1.5"
+			"level_str_upgrade"			"2.0"
+			"hp_regen_per_str"			"0.25"
+			"hp_regen_per_str_upgrade"	"0.50"
+			"dmg_per_hp_threshold"		"400"
+			"bash_chance"				"25"
+			"bash_duration"				"1.2"
+			"bash_damage_base"			"150"
+			"bash_damage_hp_pct"		"8"
+			"bash_cooldown"				"1.0"
+		}
+	}
+
+	//removed
+	"innate_warrior"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/warrior"
+		"AbilityTextureName"		"innates/innate_warrior"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_dmg"						"45"
+		}
+	}
+
+	"innate_healer"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/healer"
+		"AbilityTextureName"		"innates/innate_healer"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_heal"					"25"
+			"percent_heal"					"1"
+
+			// upgrades
+			"upgrade_bonus_heal"			"10" // %
+			"upgrade_bonus_heal_tooltip"	"35" // %
+			"upgrade_percent_heal"			"0.5" // %
+			"upgrade_percent_heal_tooltip"	"1.5" // %
+
+			// per point of hp regen
+			"spell_amp_creeps"				"0.2" // %
+			"spell_amp_duel"				"0.2" // %
+
+			"hp_regen_as_damage_pct"		"20" // %
+			"damage_radius"					"500"
+		}
+
+		"custom_precache"
+		{
+			"particles/custom/innates/harmful_healing_radius_indicator.vpcf"			"particle"
+		}
+	}
+
+	//removed
+	"innate_assassin"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/assassin"
+		"AbilityTextureName"		"innates/innate_assassin"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"crit_chance"					"18"
+			"crit_dmg"						"200"
+		}
+	}
+
+	"innate_trickster"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/trickster"
+		"AbilityTextureName"		"innates/innate_trickster"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"stack_ms"						"10"
+			"stack_as"						"20"
+			"stack_damage"					"3" // %
+			"stack_accuracy"				"2"
+			"stack_time"					"1"
+			"max_stacks"					"10"
+			"full_multiplier"				"2"
+
+			// UPGRADES
+			"upgrade_max_stacks"			"16"
+			"stack_evasion"					"0.8"
+			"stack_magic_resistance"		"0.8"
+
+			"swap_debuff_duration"			"2.5"
+			"swap_cooldown"					"10"
+		}
+
+		"custom_precache"
+		{
+			"particles/units/heroes/hero_vengeful/vengeful_nether_swap.vpcf"		"particle"
+			"particles/units/heroes/hero_vengeful/vengeful_nether_swap_target.vpcf"		"particle"
+		}
+	}
+
+	"innate_berserker"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/berserker"
+		"AbilityTextureName"		"innates/innate_berserker"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"hp_pct_activation_threshold"	"35"
+			"damage_immunity_duration"		"0.75"
+			"berserk_damage_increase"		"25"
+			"berserk_lifesteal"				"25"
+
+			"bat_reduction"					"40"
+			"damage_reduction"				"15"
+			"second_proc_threshold"			"20"
+			"second_proc_bonus_damage"		"0"
+			"second_proc_lifesteal"			"0"
+		}
+	}
+
+	//removed
+	"innate_iron_body"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/iron_body"
+		"AbilityTextureName"		"innates/innate_iron_body"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_armor"					"12"
+			"bonus_resist"					"50"
+		}
+	}
+
+	"innate_blank_soul"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/blank_soul"
+		"AbilityTextureName"		"innates/innate_blank_soul"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityCastRange"					"700"
+
+		"AbilityValues"
+		{
+			"magic_resist"					"20"
+			"status_resist"					"20"
+			"radius"						"700"
+
+			"magic_resist_upgrade"			"35"
+			"status_resist_upgrade"			"40"
+			"spell_damage_upgrade"			"20"
+
+			"ally_magic_resist"				"20"
+			"ally_status_resist"			"20"
+		}
+	}
+
+	//removed
+	"innate_gambler"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/gambler"
+		"AbilityTextureName"		"innates/innate_gambler"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"refund_percent"				"50"
+			"bonus_gold"					"50"
+		}
+	}
+	
+	//removed
+	"innate_lucky_stars"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/lucky_stars"
+		"AbilityTextureName"		"innates/innate_lucky_stars"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_gold"					"100"
+		}
+	}
+
+	"innate_late_bloomer"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/late_bloomer"
+		"AbilityTextureName"		"innates/innate_champion"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"stats_per_stack"					"0.35"
+
+			"stats_per_stack_bonus"				"0.12"
+			"stats_per_stack_bonus_tooltip"		"0.47"
+			"mid_round_multiplier"				"125"
+			"overtime_multiplier"				"250" // %, increase, as in +250%
+			"duel_multiplier"					"200" // %, increase, as in +200%
+		}
+	}
+
+	"innate_duelist"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/duelist"
+		"AbilityTextureName"		"innates/innate_duelist"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_gold"								"35"
+			"duel_bonus_outgoing_damage"				"30"
+			"duel_damage_resistance"					"10"
+
+			// upgrades
+			"duel_bonus_outgoing_damage_upgrade"		"35"
+			"duel_bonus_outgoing_damage_upgrade_tooltip""65"
+
+			"bonus_gold_upgrade"						"265"
+			"bonus_gold_upgrade_tooltip"				"300"
+			"creep_gold_reduction"						"-100"
+			"redemption_cd"					"2" // rounds w/o deaths
+		}
+	}
+
+    //removed
+	"innate_second_chance"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/second_chance"
+		"AbilityTextureName"		"innates/innate_second_chance"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_lives"					"1"
+		}
+	}
+
+	"innate_soul_link"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/soul_link"
+		"AbilityTextureName"		"innates/innate_soul_link"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"radius"					"900"
+			"shared_stats_pct"			"15"
+			"shared_stats_upgrade_pct"	"30"
+			"damage_redirected_pct"	"25"
+			"lifesteal_pct"			"25"
+		}
+	}
+
+	"innate_swift_arcana"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/swift_arcana"
+		"AbilityTextureName"		"innates/innate_arcane_acceleration"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"duration"				"6"
+			"max_stacks"			"3"
+			"movespeed_pct"			"20"
+			"attackspeed"			"30"
+			"cooldown_reduction"	"15"
+			"cdr_upgrade"			"30"
+			"burst_radius"			"500"
+			"burst_base_damage"		"150"
+			"burst_int_mult"		"1.2"
+			"free_cast_chance"		"20"
+		}
+	}
+
+	//removed
+	"innate_mammonite"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/mammonite"
+		"AbilityTextureName"		"innates/innate_mammonite"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"gold_per_damage"				"20"
+		}
+	}
+
+	"innate_capitalist"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/capitalist"
+		"AbilityTextureName"		"innates/innate_capitalist"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"interest_cap"					"10000"
+			"interest_percent"				"5"
+			"bonus_gold"					"10"
+
+			"upgrade_interest_cap"			"50000"
+
+			"book_stat_bonus"				"33"
+
+			"upgrade_interest_percent"		"0"
+			"upgrade_bonus_gold"			"215"
+			"upgrade_bonus_gold_tooltip"	"225"
+		}
+	}
+
+	//removed
+	"innate_frenzy"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/frenzy"
+		"AbilityTextureName"		"innates/innate_frenzy"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_attack_speed"			"20"
+		}
+	}
+
+	//removed
+	"innate_linkens"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/linkens"
+		"AbilityTextureName"		"innates/innate_linkens"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"cooldown"						"5"
+		}
+	}
+
+	//removed
+	"innate_lotus"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/lotus"
+		"AbilityTextureName"		"innates/innate_lotus"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"cooldown"						"3"
+		}
+	}
+
+	"innate_aghanims_blessing"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/aghanims_blessing"
+		"AbilityTextureName"		"innates/innate_aghanims_blessing"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_stats"					"0.2"
+
+			"bonus_stats_upgrade"			"0.15"
+			"bonus_stats_upgrade_tooltip"	"0.35"
+			"spell_amp_per_upgrade"				"12.5"
+			"proc_cooldown_value"			"0.2"
+		}
+	}
+
+	//removed
+	"innate_sweeping_edge"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/sweeping_edge"
+		"AbilityTextureName"		"innates/innate_sweeping_edge"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"cleave_amount"					"75"
+			"cleave_radius"					"650"
+		}
+	}
+
+	//removed
+	"innate_fast_learner"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/fast_learner"
+		"AbilityTextureName"		"innates/innate_fast_learner"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"frequency"						"10"
+			"amount"						"3"
+		}
+	}
+
+	"innate_rend"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/rend"
+		"AbilityTextureName"		"innates/innate_rend"
+		"MaxLevel"					"1"
+
+		"SpellImmunityType"			"SPELL_IMMUNITY_ENEMIES_YES"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"armor_tear"						"1.0"
+			"crit_damage"						"300"
+			"crit_chance_per_negative_armor"	"2"
+
+			// upgrades
+			"bonus_armor_tear"					"0.5"
+			"bonus_armor_tear_tooltip"			"1.5"
+			"armor_stolen"						"0.6"
+
+			"bleed_distance_threshold"			"100"
+			"bleed_damage"						"5" // per rend stack, per 100 distance
+		}
+
+		"AbilityValuesMapOverride"
+		{
+			"demo"
+			{
+				"armor_tear"					"2"
+			}
+		}
+
+		"custom_precache"
+		{
+			"particles/custom/innates/rend/rend_projectile.vpcf" 	"particle"	
+		}
+	}
+
+	//removed
+	"innate_glass_cannon"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/glass_cannon"
+		"AbilityTextureName"		"innates/innate_glass_cannon"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"outgoing_amp"					"40"
+			"incoming_amp"					"30"
+		}
+	}
+
+	"innate_winner"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/winner"
+		"AbilityTextureName"		"innates/innate_winner"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"bonus_damage"					"5"
+
+			// upgrades
+			"bonus_damage_upgrade"			"2.5"
+			"bonus_damage_upgrade_tooltip"	"7.5"
+			"bonus_damage_with_loss"		"9"
+			"bonus_damage_creeps"			"3.5"
+		}
+	}
+
+	"innate_momentum"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/momentum"
+		"AbilityTextureName"		"innates/innate_momentum"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE || DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		
+		"AbilityValues"
+		{
+			"main_stat_bonus"						"3"
+			"other_stat_bonus"						"2"
+
+			// upgrades
+			"main_stat_bonus_upgrade"				"0.75"
+			"main_stat_bonus_upgrade_tooltip"		"3.75"
+			"other_stat_bonus_upgrade"				"0.5"
+			"other_stat_bonus_upgrade_tooltip"		"2.5"
+
+			"main_stat_bonus_upgrade_2"				"3"
+			"main_stat_bonus_upgrade_2_tooltip"		"6"
+			"other_stat_bonus_upgrade_2"			"2"
+			"other_stat_bonus_upgrade_2_tooltip"	"4"
+		}
+	}
+
+	"innate_sunk_cost"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/sunk_cost"
+		"AbilityTextureName"		"innates/innate_sunk_cost"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"main_stat_bonus"					"0.9"
+			"other_stat_bonus"					"0.6"
+
+			// upgrades
+			"main_stat_bonus_upgrade"			"0.45"
+			"main_stat_bonus_upgrade_tooltip"	"1.35"
+			"other_stat_bonus_upgrade"			"0.3"
+			"other_stat_bonus_upgrade_tooltip"	"0.9"
+
+			"min_bet_value"						"3000"
+			"high_bet_multiplier"				"200"
+
+			"percent_bet_limit_increase"		"100"
+			"bet_gold_amp_pct"					"75"
+		}
+	}
+
+	"innate_flexible"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/flexible"
+		"AbilityTextureName"		"innates/innate_flexible"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"round_interval"				"10"
+			"round_books"					"1" // granted on every <round_interval>
+
+			"bonus_choices"					"4"
+			"bonus_choices_summon_book"		"1"
+			
+			// upgrades
+			"retraining_book_stats"			"4"
+			"summon_book_stats"				"6"
+
+			"bonus_books_initial"			"4" // granted when you select upgrade
+			"bonus_books"					"2" // granted on every <round_interval>
+			"bonus_books_tooltip"			"3"
+		}
+	}
+
+	//removed
+	"innate_revenge"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/revenge"
+		"AbilityTextureName"		"innates/innate_revenge"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"bonus_lives"					"1"
+		}
+	}
+
+	//removed
+	"innate_one_man_army"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/one_man_army"
+		"AbilityTextureName"		"innates/innate_one_man_army"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"damage_out"					"100"
+			"damage_in"						"-100"
+		}
+	}
+
+	"innate_extra_delivery"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/extra_delivery"
+		"AbilityTextureName"		"innates/innate_extra_delivery"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"bonus_items"					"0"
+			"tier_increase"					"1"
+		}
+	}
+
+	//removed
+	"innate_breaker"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/breaker"
+		"AbilityTextureName"		"innates/innate_breaker"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"aura_radius"					"1200"
+		}
+	}
+
+	"innate_twinstrike"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/twinstrike"
+		"AbilityTextureName"		"innates/innate_twinstrike"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"extra_attack_chance"			"30"
+			"attack_delay"					"0.1"
+
+			// upgrades
+			"chance_bonus"					"10"
+			"chance_bonus_tooltip"			"40"
+			"additional_target_chance"		"100"
+			"additional_target_count"		"1"
+			"extra_attack_count"			"2"
+		}
+
+		"custom_precache"
+		{
+			"particles/econ/attack/attack_modifier_ti9.vpcf"		"particle"
+		}
+	}
+
+	"innate_switcheroo"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/switcheroo"
+		"AbilityTextureName"		"innates/innate_switcheroo"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"melee_armor_base"				"7"
+			"melee_armor_gain"				"0.7"
+			"melee_status_resistance"		"45"
+			"ranged_base_attack_range"		"600"
+			"ranged_attack_speed_base"		"40"
+			"ranged_attack_speed_gain"		"4"
+
+			// upgrades
+			"melee_armor_base_upgrade"		"14"
+			"melee_armor_gain_upgrade"		"1.4"
+			"ranged_attack_speed_base_upgrade"	"80"
+			"ranged_attack_speed_gain_upgrade"	"8"
+
+			"melee_status_resistance_upgrade" 	"70"
+			"ranged_base_attack_range_upgrade" 	"900"
+			"ranged_projectile_speed_upgrade" 	"3000"
+
+			"melee_health_base" 			"600"
+			"melee_health_gain" 			"60"
+			"ranged_slow_duration"			"1"
+			"slow_pct"						"100"
+			"attack_speed_slow_pct"			"200"
+		}
+	}
+
+	"innate_tinkerer"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/tinkerer"
+		"AbilityTextureName"		"innates/innate_tinkerer"
+		"MaxLevel"					"5"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"neutral_item_stats_pct_increase"	"130"
+
+			// UPGRADES
+			"bonus_neutral_stats"				"200"
+			"bonus_neutral_cdr"					"99 90 80 65 50"
+			"bonus_artifact_stats"				"500 300 150 100 50"
+		}
+	}
+
+	"innate_toppler_of_mountains"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/toppler_of_mountains"
+		"AbilityTextureName"		"innates/innate_toppler_of_mountains"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"custom_precache"
+		{
+			"particles/units/heroes/hero_bounty_hunter/bounty_hunter_track_shield.vpcf"	"particle"				
+			"particles/custom/innates/toppler.vpcf"										"particle"				
+		}
+
+		"AbilityValues"
+		{
+			"max_health_as_damage"					"4"
+			"damage_cooldown"						"1"
+
+			// upgrades
+			"bonus_max_health_as_damage"			"1.25"
+			"bonus_max_health_as_damage_tooltip"	"5.25"
+			"upgrade_damage_reduction"				"0.0"
+			"aura_radius"							"1800"
+			"heal_pct"								"25" // %
+		}
+	}
+
+	"innate_blitz_strike"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/blitz_strike"
+		"AbilityTextureName"		"innates/innate_blitz_strike"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellImmunityType"			"SPELL_IMMUNITY_ENEMIES_YES"
+		
+		"AbilityValues"
+		{
+			"pct_health_threshold"			"60"
+			"damage_multiplier"				"200"
+
+			"bonus_crit"					"60"
+			"bonus_crit_tooltip"			"260"
+
+			"bonus_crit2"					"200"
+			"bonus_crit2_tooltip"			"400"
+			"reduction_health_threshold"	"20"
+			"damage_reduction"				"50"
+
+			"stun_radius"					"1500"
+			"stun_duration"					"1"
+		}
+	}
+
+	"innate_speed_demon"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/speed_demon"
+		"AbilityTextureName"		"innates/innate_speed_demon"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"bonus_stats"					"0.5" // x3/2/1 for 1st/2nd/3rd
+			"bonus_speed"					"0.5" // x3/2/1 for 1st/2nd/3rd
+			"bonus_stats_second"			"1.0" // tooltip only
+			"bonus_speed_second"			"1.0" // tooltip only
+			"bonus_stats_first"				"1.5" // tooltip only
+			"bonus_speed_first"				"1.5" // tooltip only
+
+			"bonus_stats_upgrade"			"2.1 1.4 0.7"
+
+			"demonic_summoning_interval"		"5"
+			"demonic_summoning_base_health"		"1500"
+			"demonic_summoning_damage_pct"		"50" // % of owner movespeed, set on spawn
+			"demonic_summoning_movespeed_pct"	"100" // % of owner movespeed, set on spawn
+
+			"distance_threshold"			"750"
+			"threshold_duration"			"1"
+			"attribute_multiplier"			"3"
+			"damage_radius"					"750"
+			"damage_cooldown"				"5"
+		}
+
+		"custom_precache"
+		{
+			"particles/econ/items/queen_of_pain/qop_2022_immortal/queen_2022_scream_of_pain_owner.vpcf"	"particle"
+			"soundevents/game_sounds_heroes/game_sounds_queenofpain.vsndevts"							"soundfile"
+			"models/items/warlock/golem/hellsworn_golem/hellsworn_golem.vmdl"							"model"
+		}
+	}
+
+	"innate_magical_constitution"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/magical_constitution"
+		"AbilityTextureName"		"innates/innate_magical_constitution"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"mana_health_ratio"				"70"
+
+			// upgrades
+			"mana_ratio_bonus"				"35"
+			"mana_ratio_bonus_tooltip"		"105"
+
+			"mana_regen_to_hp_regen_pct"	"500"
+
+			"mana_spent_as_health"			"60"
+			"max_health_bonus_pct"			"200"
+		}
+	}
+
+	"innate_brawler"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/brawler"
+		"AbilityTextureName"		"innates/innate_brawler"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"stacks_creep"						"1"
+			"stacks_hero"						"3"
+			"attack_speed_stack"				"4"
+			"damage_stack"						"4"
+			"move_speed_stack"					"2"
+			"buff_duration"						"3.5"
+
+			"bonus_attack_speed_stack"			"2"
+			"bonus_attack_speed_stack_tooltip"	"6"
+			"bonus_damage_stack"				"2"
+			"bonus_damage_stack_tooltip"		"6"
+			"bonus_move_speed_stack"			"1"
+			"bonus_move_speed_stack_tooltip"	"3"
+			
+			"bully_stack_chance"				"40"
+
+			"hothead_attack_speed_stack_tooltip""10"
+			"hothead_damage_stack_tooltip"		"10"
+			"hothead_move_speed_stack_tooltip"	"5"
+			"effect_multiplier"					"3"
+			"status_resistance"					"20"
+			"taunt_duration"					"0.7"
+			"taunt_chance"						"20"
+		}
+	}
+
+	"innate_cascading_arcana"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/cascading_arcana"
+		"AbilityTextureName"		"innates/innate_cascading_arcana"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"reduction_stack"				"1"
+			"reduction_max"					"160"
+
+			"reduction_max_upgrade"			"300"
+			"armor_reduction_stack"			"0.7"
+			"armor_reduction_max"			"120"
+
+			"reapply_stacks_difference"		"1"
+		}
+	}
+
+	"innate_magus"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/magus"
+		"AbilityTextureName"		"innates/innate_magus"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"ability_proc_chance"			"10"
+			"proc_cooldown"					"0.5"
+			"proc_cooldown_hero"			"4.0"
+
+			// upgrades
+			"ability_proc_chance_upgrade"	"16"
+			"proc_chance_silence"			"60"
+			"proc_chance_individual"		"9"
+		}
+	}
+
+	"innate_unstable_arcana"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/unstable_arcana"
+		"AbilityTextureName"		"innates/innate_unstable_arcana"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"refresh_chance"							"30"
+			"proc_cooldown_value"						"0.2"
+
+			// upgrades
+			"bonus_refresh_chance"						"20"
+			"bonus_refresh_chance_tooltip"				"50"
+			"bonus_refresh_chance_unlimited"			"1"
+			"bonus_refresh_chance_unlimited_tooltip"	"31"
+			"bonus_refresh_chance_single"				"60"
+			"bonus_refresh_chance_single_tooltip"		"90"
+		}
+	}
+
+	"innate_giant_strikes"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/giant_strikes"
+		"AbilityTextureName"		"innates/innate_giant_strikes"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"locked_attack_speed"				"130"
+			"damage_per_attack_speed"			"1.5"
+			"base_attack_range_bonus"			"100"
+
+			"upgraded_damage_per_attack_speed"	"2.5"
+			"upgraded_locked_attack_speed"		"190"
+
+			"titan_attack_range"				"700"
+			"titan_splash_radius"				"300"
+			"titan_splash_pct"					"60"
+		}
+
+		"custom_precache"
+		{
+			"particles/units/heroes/hero_sven/sven_spell_great_cleave.vpcf"		"particle"
+			"particles/neutral_fx/mud_golem_hurl_boulder.vpcf"		"particle"
+		}
+	}	
+	"innate_overwhelming_presence"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/overwhelming_presence"
+		"AbilityTextureName"		"innates/innate_overwhelming_presence"
+		"MaxLevel"					"1"
+		"AbilityCastRange"			"300"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"damage_amp"						"35"
+			"healing_reduction"					"35"
+			"aura_radius"						"300"
+
+			// upgrades
+			"aura_radius_bonus"					"500"
+			"aura_radius_bonus_tooltip"			"800"
+			"damage_amp_bonus"					"20"
+			"damage_amp_bonus_tooltip"			"55"
+			"healing_reduction_bonus"			"20"
+			"healing_reduction_bonus_tooltip"	"55"
+
+			"pull_radius"						"1000"
+			"pull_speed"						"200" // per second
+		}
+
+		"custom_precache"
+		{
+			"particles/custom/innates/overwhelming_presence_radius_indicator.vpcf"			"particle"
+		}
+	}
+
+	"innate_unrelenting"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/unrelenting"
+		"AbilityTextureName"		"innates/innate_unrelenting"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"damage_immunity"				"2"
+		}
+	}
+
+	"innate_unstoppable_force"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/unstoppable_force"
+		"AbilityTextureName"		"innates/innate_unstoppable_force"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"unit_distance_stack_interval"				"100"
+			"pct_damage_boost_per_stack"				"40"
+			"pct_damage_boost_per_stack_max_hp_based"	"4"
+			"pct_considered_massive_damage"				"400.0"
+			"duration"									"2"
+		}
+	}
+
+	"innate_parry"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/parry"
+		"AbilityTextureName"		"innates/innate_parry"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"extra_attack_chance"				"50"
+			"attack_delay"						"0"
+
+			"bonus_chance_spells"				"15"
+			"bonus_chance_spells_tooltip"		"65"
+			"chance_reduction_block"			"15"
+			"chance_reduction_block_tooltip"	"35"
+			"chance_disarmed"					"100"
+			"damage_bonus_disarmed"				"100"
+
+			"taunt_duration"					"2"
+			"taunt_interval"					"5"
+			"taunt_radius"				    	"1000"
+		}
+
+		"custom_precache"
+		{
+			"particles/econ/items/axe/axe_ti9_immortal/axe_ti9_call.vpcf"		"particle"
+		}
+	}
+
+	"innate_overdrive"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/overdrive"
+		"AbilityTextureName"		"innates/innate_overdrive"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"bonus_damage_base"		"110"
+			"bonus_damage_loss"		"4"
+
+			// upgrades
+			"bonus_damage_base_upgrade"		"130"
+			"bonus_damage_min"				"50"
+			"bonus_damage_overtime_base"	"100"
+		}
+	}
+
+	"innate_slow_burn"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/slow_burn"
+		"AbilityTextureName"		"innates/innate_slow_burn"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"bonus_damage_base"					"0"
+			"bonus_damage_gain"					"2.5"
+
+			// upgrades
+			"bonus_damage_gain_upgrade"			"1.25"
+			"bonus_damage_gain_upgrade_tooltip"	"3.75"
+
+			"debuff_duration"					"5"
+			"max_debuff_stacks"					"10"
+			"movespeed_slow_pct"				"10"
+			"attack_speed_slow"					"50"
+
+			"aoe_gain"							"4"
+		}
+	}
+
+	"innate_master_of_wealth"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/innates/master_of_wealth"
+		"AbilityTextureName"		"innates/innate_master_of_wealth"
+		"MaxLevel"					"1"
+
+		"AbilityType"				"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"item_multiplier"							"45"
+			"spell_damage_penalty"						"100"
+
+			// upgrades
+			"item_mulitplier_bonus"						"10"
+			"item_mulitplier_bonus_tooltip"				"55"
+			"item_mulitplier_bonus_neutrals"			"5"
+			"item_mulitplier_bonus_neutrals_tooltip"	"50"
+			"spell_damage_penalty_silence"				"0"
+			"item_multiplier_bonus_silence"				"35"
+			"item_multiplier_bonus_silence_tooltip"		"80"
+		}
+	}
+
+	"innate_universal"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_universal"
+		"AbilityTextureName"			"innates/innate_universal"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"all_stats_per_level"					"0.4"
+			"bonus_damage_from_stats"				"0.25"
+
+			// upgrades
+			"all_stats_per_level_bonus"				"0.4"
+			"all_stats_per_level_bonus_tooltip"		"0.8"
+			"bonus_damage_from_stats_bonus" 		"0.3"
+			"bonus_damage_from_stats_bonus_tooltip" "0.55"
+			"iron_branches_stat_override" 			"7"
+			"iron_branches_stat_override_tooltip" 	"8"
+		}
+	}
+
+	"innate_mana_break"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/mana_break"
+		"AbilityTextureName"			"innates/innate_mana_break"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"mana_to_damage_pct"				"6"
+
+			// upgrades
+			//"mana_to_damage_pct_bonus"	"4.5"
+			//"mana_to_damage_pct_bonus_tooltip"	"13.5"
+			"damage_to_healing_pct"		"35"
+			"health_to_damage_pct"		"15"
+		}
+
+		"custom_precache"
+		{
+			"soundevents/game_sounds_heroes/game_sounds_antimage.vsndevts"								"soundfile"					
+			"particles/econ/items/antimage/antimage_weapon_basher_ti5/am_manaburn_basher_ti_5.vpcf"		"particle"					
+		}
+	}
+
+	"innate_sub_zero"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_sub_zero"
+		"AbilityTextureName"			"innates/innate_sub_zero"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"chill_ms_slow"				"6"
+			"chill_as_slow"				"15"
+			"max_stacks"				"5"
+			"chill_duration"			"5.0"
+			"freeze_duration"			"1.5"
+			"target_cooldown"			"8.0"
+
+			"upgraded_freeze_duration"	"2.5"
+			"brittle_ice_bonus_damage"	"30"
+			"blizzard_radius"			"400"
+			"blizzard_dps"				"120"
+			"blizzard_duration"			"4.0"
+		}
+
+		"custom_precache"
+		{			
+			"soundevents/game_sounds_heroes/game_sounds_crystalmaiden.vsndevts" 						"soundfile"					
+			"particles/units/heroes/hero_crystalmaiden/maiden_frostbite_buff.vpcf" 					"particle"					
+			"particles/units/heroes/hero_crystalmaiden/maiden_freezing_field_snow.vpcf" 			"particle"
+			"particles/generic_gameplay/generic_slow.vpcf"											"particle"
+			"particles/units/heroes/hero_ancient_apparition/ancient_apparition_cold_feet_frozen.vpcf" "particle"
+		}
+	}
+	"innate_immunity"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_immunity"
+		"AbilityTextureName"			"innates/innate_immunity"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"shield_multiplier"				"1.5"
+			"recharge_time"					"8"
+
+			"shield_multiplier_upgraded"	"2.5"
+			"break_immunity_duration"		"3"
+
+			"second_chance_hp_threshold"	"25"
+			"second_chance_restore_pct"		"50"
+			"second_chance_cooldown"		"60"
+		}
+
+		"custom_precache"
+		{
+			"particles/items2_fx/medallion_of_courage_friend.vpcf"		"particle"
+			"particles/items_fx/black_king_bar_avatar.vpcf"				"particle"
+			"particles/items3_fx/lotus_orb_shield.vpcf"					"particle"
+		}
+	}
+
+	"innate_bulky_band"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_bulky_band"
+		"AbilityTextureName"			"innates/innate_bulky_band"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"bonus_health_pct"					"35"
+			"bonus_armor"						"6"
+			"bonus_magic_resistance"			"25"
+
+			"bonus_health_pct_upgraded"			"60"
+			"bonus_armor_upgraded"				"12"
+			"bonus_magic_resistance_upgraded"	"40"
+
+			"caretaker_armor"					"20"
+			"caretaker_magic_resistance"		"25"
+
+			"health_as_damage_pct"				"3"
+		}
+	}
+
+	"innate_dexterous_team"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_dexterous_team"
+		"AbilityTextureName"			"innates/innate_dexterous_team"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"evasion"			"20"
+			"move_speed_pct"	"20"
+			"status_resistance"	"20"
+
+			"vengeance_bonus"	"20"
+			"max_stack"			"3"
+			"vengeance_duration" "15"
+
+			"damage_bonus"		"50"
+			"back_angle"		"90"
+
+			"pure_damage_pct"	"35"
+		}
+
+		"custom_precache"
+		{
+			"particles/units/heroes/hero_riki/riki_backstab.vpcf"		"particle"
+			"particles/units/heroes/hero_pugna/pugna_ward_attack_light.vpcf"	"particle"
+		}
+	}
+
+	"innate_sovereign"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_sovereign"
+		"AbilityTextureName"			"innates/innate_sovereign"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+		"AbilityValues"
+		{
+			"radius"						"900"
+			"bonus_damage_pct"				"35"
+			"bonus_attack_speed"			"40"
+
+			"radius_upgraded"				"1400"
+			"bonus_damage_pct_upgraded"		"60"
+			"power_shift_pct"				"25"
+		}
+
+		"custom_precache"
+		{
+			"particles/custom/innates/sovereign_radius_indicator.vpcf"		"particle"
+		}
+	}
+
+	"innate_feel_my_pain"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_feel_my_pain"
+		"AbilityTextureName"			"innates/innate_feel_my_pain"
+		"MaxLevel"						"1"
+
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		
+		"AbilityValues"
+		{
+			"damage_pct"	"100"
+			"radius"		"500"
+			"self_dps_pct"		"2"
+
+			"masochist_self_dps"	"10"
+
+			"unbreakable_self_damage_resist"	"50"
+		}
+
+		"custom_precache"
+		{
+			
+		}
+	}
+
+	"innate_elemental_trinity"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_elemental_trinity"
+		"AbilityTextureName"			"innates/innate_elemental_trinity"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"cycle_time"				"12"
+
+			"fire_damage_pct"			"30"
+			"fire_splash_radius"		"300"
+			"fire_splash_pct"			"50"
+
+			"ice_lifesteal_pct"			"25"
+			"ice_slow_pct"				"40"
+			"ice_slow_duration"			"3.0"
+
+			"lightning_as_bonus"		"50"
+			"lightning_damage"			"150"
+			"lightning_bounces"			"4"
+			"lightning_bounce_radius"	"500"
+
+			"nature_heal_pct"			"15"
+			"power_multiplier"			"1.6"
+		}
+
+		"custom_precache"
+		{
+			"particles/units/heroes/hero_invoker/invoker_exort_orb.vpcf"			"particle"
+			"particles/units/heroes/hero_invoker/invoker_wex_orb.vpcf"				"particle"
+			"particles/units/heroes/hero_invoker/invoker_quas_orb.vpcf"				"particle"
+			"particles/items_fx/chain_lightning.vpcf"								"particle"
+			"particles/generic_gameplay/generic_lifesteal.vpcf"						"particle"
+			"particles/generic_gameplay/generic_slow.vpcf"							"particle"
+			"particles/units/heroes/hero_jakiro/jakiro_liquid_fire_explosion.vpcf"	"particle"
+			"particles/units/heroes/hero_chen/chen_hand_of_god.vpcf"				"particle"
+		}
+	}
+	"innate_spellfury"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_spellfury"
+		"AbilityTextureName"			"innates/innate_spellfury"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"movespeed"		"10"
+			"cast_speed"	"5"
+			"spell_amp"		"5"
+			"lifesteal"		"2.5"
+
+			"lifesteal_creep_reduction"		"60"
+
+			// Victorious Fury
+			"stacks_per_win"	"2"
+
+			// Protective Fury
+			"barrier_hp_pct"	"8"
+
+			// Temporal Fury
+			"temp_movespeed"	"40"
+			"temp_cast_speed"	"20"
+			"temp_spell_amp"	"20"
+			"temp_lifesteal"	"10"
+			"stack_duration"	"12"
+		}
+
+		"custom_precache"
+		{
+			"particles/custom/innates/spellfury_buff.vpcf"	"particle"
+		}
+	}
+
+	"innate_trapper"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_trapper"
+		"AbilityTextureName"			"innates/innate_trapper"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		
+		"AbilityValues"
+		{
+			"trap_count"			"8"
+			"spawn_radius"			"1800"
+			"spawn_radius_6v6_duel"	"2800"
+			"min_spawn_distance"	"275"
+
+			"activation_range"		"150"
+			"radius"				"300"
+			"duration"				"3"
+			"dps"					"30"
+			"dps_hp_pct"			"3"
+			"healing_reduction_pct"	"50"
+
+			"summon_power_potency"		"200" // tooltip only, also change value in summon_buff
+
+			// Deep Wounds
+			"wounds_slow"			"65"
+			"wounds_dps"			"30"
+			"wounds_dps_hp_pct"		"3"
+			"wounds_duration"		"3"
+
+			// Sneaky Traps
+			"spawn_cooldown"		"5"
+
+			//Explosive Traps
+			"explosive_damage"			"180"
+			"explosive_damage_hp_pct"	"18"
+			"explosive_radius"			"500"
+			"puddle_dps"				"90"
+		}
+
+		"custom_precache"
+		{
+			"models/heroes/lanaya/lanaya_trap_crystal_invis.vmdl"	"model"
+			"particles/units/heroes/hero_templar_assassin/templar_assassin_trap.vpcf"	"particle"
+		}
+	}
+
+	"innate_one_summon_army"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/innates/innate_one_summon_army"
+		"AbilityTextureName"			"innates/innate_one_summon_army"
+		"MaxLevel"						"1"
+
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		
+				"AbilityValues"
+		{
+			"stats_pct"					"100"
+			"health_pct"				"150"
+			"damage_pct"				"100"
+
+			// Power Up
+			"power_stats_pct"			"150"
+			"power_health_pct"			"200"
+
+			// Life in Death
+			"resurrect_delay"			"6.0"
+
+			// Massacre
+			"splash_pct"				"70"
+			"crit_chance"				"25"
+			"crit_mult"					"220"
+		}
+
+		"custom_precache"
+		{
+			"particles/econ/items/bloodseeker/bloodseeker_eztzhok_weapon/bloodseeker_bloodrage_eztzhok.vpcf"	"particle"
+			"particles/econ/items/doom/doom_ti8_immortal_arms/doom_ti8_immortal_devour.vpcf"					"particle"
+		}
+	}
+}

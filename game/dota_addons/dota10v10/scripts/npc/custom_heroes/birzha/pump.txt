@@ -1,0 +1,160 @@
+"DOTAAbilities"
+{   
+    //=================================================================================================================
+    // Pump
+    //=================================================================================================================
+
+    "pump_charm"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/pump.lua"
+        "AbilityTextureName"            "pump/charm"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityCooldown"               "24 21 18 15"
+        "AbilityManaCost"               "85 105 125 145"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "AbilityCastAnimation"          "ACT_DOTA_IDLE"
+
+        "AbilityValues"
+        {
+            "damage"                    "30 50 70 90"
+            "bonus_damage"
+            {
+                "value"                         "5 10 15 20"
+                "special_bonus_unique_birzha_pump_3"   "+20"
+            }
+            "duration"                  
+            {
+                "value"                         "3"
+                "special_bonus_unique_birzha_pump_6"   "+2"
+            }
+            "radius"                    
+            {
+                "value"                             "325 350 375 400"
+                "special_bonus_unique_birzha_pump_1"       "+100"
+                "affected_by_aoe_increase"  "1"
+            }
+            "int_multiplier"            
+            {
+                "value"                             "35"
+                "special_bonus_unique_birzha_pump_2"       "+15"
+            }
+        }
+    }
+
+    "pump_sugar"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/pump.lua"
+        "AbilityTextureName"            "pump/sugar"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"    
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityCooldown"               "20"
+        "AbilityManaCost"               "80 90 100 110"
+        "HasShardUpgrade"               "1"
+
+        "AbilityValues"
+        {
+            "range"                 "1200"
+            "min_stun_duration"     "0.5"
+            "max_stun_duration"     "0.8 1 1.2 1.4"
+            "min_damage"            "50"
+            "max_damage"            "350"
+            "shard_knockback"       "150"
+        }
+    }
+
+    "pump_skid"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/pump.lua"
+        "AbilityTextureName"            "pump/skid"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityCooldown"               "16 14 12 10"
+        "AbilityManaCost"               "80 90 100 110"
+        "AbilityCastAnimation"          "ACT_DOTA_IDLE"
+
+        "AbilityValues"
+        {
+            "spell_resist"              "10 20 30 40"
+            "effect_resist"             "10 20 30 40"
+            "duration"                  
+            {
+                "value"                             "1 2 3 4"
+                "special_bonus_birzha_unique_pump_4"       "+1"
+            }
+            "radius"
+            {
+                "value"                 "600"
+                "affected_by_aoe_increase"  "1"
+            } 
+        }
+    }
+
+    "pump_spooky"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/pump.lua"
+        "AbilityTextureName"            "pump/spooky"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityCooldown"               "90 85 75"
+        "AbilityManaCost"               "200 250 300"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "HasScepterUpgrade"             "1"
+
+
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"             "500"
+                "affected_by_aoe_increase"  "1"
+            }
+            "duration"          "5"
+            "damage"            "75 125 175"
+        }
+    }
+    "special_bonus_birzha_pump_5"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "3"
+        }
+    }
+    "special_bonus_birzha_pump_7"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0"         
+        }
+    }
+    "special_bonus_birzha_pump_8"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0" 
+        }
+    }
+}

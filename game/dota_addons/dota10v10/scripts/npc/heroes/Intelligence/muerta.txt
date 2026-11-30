@@ -1,0 +1,56 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // MUERTA
+    //=================================================================================================================
+    "muerta_dead_shot"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "16 14 12 10 8"
+        "AbilityManaCost"               "100 120 140 160 180"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                     "100 175 250 325 400"
+            }
+            "ricochet_fear_duration"        "0.8 0.95 1.1 1.25 1.4"
+        }
+    }
+    "muerta_the_calling"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "140 155 170 185 200"
+        "AbilityValues"
+        {
+            "damage"                        "45 90 135 180 225"
+            "duration"                      "4 5 6 7 8"
+            "silence_duration"              "1.5 2 2.5 3 3.5"
+        }
+    }
+    "muerta_gunslinger"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "double_shot_chance"
+            {
+                "value"                 "18 27 36 45 54"
+            }
+        }
+    }
+    "muerta_pierce_the_veil"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "60 55 50 45"
+        "AbilityManaCost"               "150 250 350 450"
+        "AbilityValues"
+        {
+            "bonus_damage"              "70 100 130 160"
+        }
+    }
+    "muerta_parting_shot"
+    {
+        "AbilityCooldown"               "180"
+    }
+}

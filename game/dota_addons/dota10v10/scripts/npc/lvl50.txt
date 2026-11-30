@@ -1,0 +1,154 @@
+"DOTAAbilities"
+{
+	"abaddon_eternal_covenant"
+	{
+	    "BaseClass"                     "ability_lua"
+	    "ScriptFile"                    "heroes/abaddon/abaddon_eternal_covenant"
+	    "AbilityTextureName"            "abaddon_eternal_covenant"
+	    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+	    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+	    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+	    "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NOT_SELF"
+	    "SpellImmunityType"             "SPELL_IMMUNITY_ALLIES_YES"
+	    "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+	    "FightRecapLevel"               "1"
+
+	    "AbilityCastPoint"              "0.2"
+	    "AbilityCastRange"              "600"
+	    "AbilityCooldown"               "200"
+	    "AbilityManaCost"               "300"
+	    "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_4"
+	    
+	    "RequiredLevel"                 "50"
+	    "MaxLevel"                      "1"
+
+	    "AbilityValues"
+	    {
+	        "duration"          "5"
+	        "stun_duration"     "3"
+	        "heal_multiplier"   "2"
+	    }
+	}
+	"alchemist_gold_damage"
+	{
+	    "BaseClass"                         "ability_lua"
+	    "ScriptFile"                        "heroes/alchemist/alchemist_gold_damage"
+	    "AbilityTextureName"                "alchemist_goblins_greed"
+	    "AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	    "MaxLevel"                          "1"
+	    "RequiredLevel"                     "50"
+	    
+	    "AbilityValues"
+	    {
+	        "damage_per_gold"               "0.005"
+	        "max_bonus_damage"              "350"
+	    }
+	}
+	"bristleback_spike_bomb"
+	{
+	    "BaseClass"                     "ability_lua"
+	    "ScriptFile"                    "heroes/bristleback/bristleback_spike_bomb"
+	    "AbilityTextureName"            "bristleback_quill_spray"
+	    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+	    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+	    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+	    "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+	    "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+	    "FightRecapLevel"               "1"
+	    "MaxLevel"                      "1"
+	    "RequiredLevel"                 "50"
+
+	    "AbilityCastPoint"              "0.1"
+	    "AbilityChannelTime"            "3.0"
+	    "AbilityCooldown"               "150"
+	    "AbilityManaCost"               "300"
+
+	    "AbilityValues"
+	    {
+	        "pull_radius"           "700"
+	        "explosion_radius"      "800"
+	        "base_damage"           "350"
+	        "damage_per_spray"      "50"
+	        "pull_speed"            "150"
+	        "spray_interval"        "0.5"
+	    }
+	}
+	"centaur_apocalyptic_stomp"
+	{
+	    "BaseClass"                     "ability_lua"
+	    "ScriptFile"                    "heroes/centaur/centaur_apocalyptic_stomp"
+	    "AbilityTextureName"            "apocalyptic_stomp"
+	    "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"	
+	    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+	    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+	    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+	    "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+	    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+	    "FightRecapLevel"               "1"
+
+	    "MaxLevel"                      "1"
+	    "RequiredLevel"                 "50"
+
+	    "AbilityCastPoint"              "0.5"
+	    "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+	    "AbilityCooldown"               "200"
+	    "AbilityManaCost"               "500"
+
+	    "AbilityValues"
+	    {
+	        "global_damage"     "250"
+	        "slow_pct"          "35"
+	        "slow_duration"     "3.5"
+	        "stun_radius"       "600"
+	        "stun_duration"     "2.0"
+	    }
+	}
+	"clockwerk_eternal_mechanism"
+	{
+	    "BaseClass"                     "ability_lua"
+	    "ScriptFile"                    "heroes/clockwerk/clockwerk_eternal_mechanism"
+	    "AbilityTextureName"            "rattletrap_battery_assault"
+	    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	    "MaxLevel"                      "1"
+	    "RequiredLevel"                 "50"
+	    
+	    "AbilityValues"
+	    {
+	        "damage_threshold"          "200"
+	        "max_stacks"                "10"
+	        "hp_regen_per_stack"        "0.5"
+	        "magic_res_per_stack"       "2"
+	        "cogs_damage_per_stack"     "15"
+	        "overload_duration"         "8"
+	        "cooldown_after_overload"   "10"
+	        "hookshot_speed_bonus"      "70"
+	    }
+	}
+	"chaos_knight_chaotic_rift"
+	{
+	    "BaseClass"                     "ability_lua"
+	    "ScriptFile"                    "heroes/chaos_knight/chaos_knight_chaotic_rift"
+	    "AbilityTextureName"            "chaos_knight_phantasm"
+	    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+	    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+	    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+	    "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+	    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+	    "FightRecapLevel"               "1"
+	    "RequiredLevel"                 "50"
+	    "MaxLevel"                      "1"
+
+	    "AbilityCastPoint"              "0.4"
+	    "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_4"
+	    "AbilityCooldown"               "180"
+	    "AbilityManaCost"               "400"
+
+	    "AbilityValues"
+	    {
+	        "duration"              "12"
+	        "illusion_damage_out"   "55"
+	        "illusion_damage_in"    "220"
+	        "slow_pct"              "30"
+	    }
+	}
+}

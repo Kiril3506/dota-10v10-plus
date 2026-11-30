@@ -1,0 +1,144 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Keeper of the Light
+    //=================================================================================================================
+    "keeper_of_the_light_illuminate"
+    {
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"    // SPELL_IMMUNITY_ENEMIES_NO 无视魔免
+        "MaxLevel"                      "5"
+        "AbilityManaCost"               "100 125 150 175 200"
+        "AbilityValues"
+        {
+            "total_damage"
+            {
+                "value"             "185 290 395 500 605"
+            }
+            "channel_vision_step"       "150 180 210 240 270"
+        }
+    }
+    "keeper_of_the_light_mana_leak"
+    {
+        "MaxLevel"                      "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"// 无视魔免
+        "AbilityCooldown"               "16 14 12 10 8"
+        "AbilityCastRange"              "400 500 600 700 800"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"         "4.0 5.0 6.0 7.0 8.0"
+            }
+            "stun_duration"
+            {
+                "value"         "1.5 2.0 2.5 3.0 3.5"
+            }
+        }
+    }
+    "keeper_of_the_light_chakra_magic"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "mana_restore"
+            {
+                "value"         "210 340 470 600 730"   // 105 170 235 300 365 x2
+            }
+            "cooldown_reduction"    "3 4 5 6 7"
+            "mana_leak_pct" "4.5 5 5.5 6.0 6.5"
+            "AbilityCooldown"
+            {
+                "value"         "19 16 13 10 7"
+            }
+        }
+    }
+    "keeper_of_the_light_spirit_form"
+    {
+        "MaxLevel"                      "4"
+        "AbilityCooldown"               "85 80 75 70"
+        "AbilityManaCost"               "75 125 175 225"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"             "40.0 45.0 50.0 55.0"
+            }
+            "cast_range"            "100 175 250 325"
+        }
+    }
+    "keeper_of_the_light_recall"
+    {
+        "MaxLevel"                              "4"
+        "AbilityValues"
+        {
+            "teleport_delay"
+            {
+                "value"                         "6 5 4 3"
+            }
+            "ally_movespeed_pct"
+            {
+                "value"                         "12 16 20 24"
+            }
+            "AbilityCooldown"
+            {
+                "value"                         "21 18 15 12"
+                "special_bonus_shard"           "=0"
+            }
+            "AbilityChargeRestoreTime"
+            {
+                "value"                         "0 0 0 0"
+                "special_bonus_shard"           "21 18 15 12"
+            }
+        }
+    }
+    "keeper_of_the_light_blinding_light"
+    {
+        "MaxLevel"                      "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"    // SPELL_IMMUNITY_ENEMIES_NO 无视魔免
+        "AbilityCastRange"              "500 575 650 725 800"
+        "AbilityManaCost"               "120 130 140 150 160"
+        "AbilityValues"
+        {
+                "radius"
+                {
+                    "value"         "425 450 475 500 525"
+                }
+                "knockback_duration"    "0.6"
+                "damage"
+                {
+                    "value"                                         "180 280 380 480 580"   // 90 140 190 240 290 x2
+                }
+                "AbilityCooldown"
+                {
+                    "value"                                         "24 21 18 15 12"
+                }
+        }
+    }
+    "keeper_of_the_light_radiant_bind"
+    {
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"    // SPELL_IMMUNITY_ENEMIES_NO 无视魔免
+        "AbilityValues"
+        {
+            "magic_resistance"
+            {
+                "value"             "20 30 40 50"
+            }
+        }
+    }
+    "keeper_of_the_light_will_o_wisp"
+    {
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"    // SPELL_IMMUNITY_ENEMIES_NO 无视魔免
+        "AbilityValues"
+        {
+                "on_count"                  "6"         // 5
+                "hit_count"                 "12"        // 7
+                "wisp_damage"
+                {
+                    "value"                                 "155"   // 85
+                    "hero_levelup"                          "+5"    // 额外添加
+                }
+                "off_duration"              "1.0"       // 1.85
+                "fixed_movement_speed"      "150"       // 60
+        }
+    }
+}

@@ -1,0 +1,87 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Sven
+    //=================================================================================================================
+    "sven_storm_bolt"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "20 18 16 14 12"
+        "AbilityDamage"                 "80 160 240 320 400"
+        "AbilityManaCost"               "110 120 130 140 150"
+        "AbilityValues"
+        {
+                "bolt_stun_duration"
+                {
+                    "value"     "1.0 1.2 1.4 1.6 1.8"
+                }
+                "bolt_aoe"
+                {
+                    "value"         "250 270 290 310 330"
+                }
+        }
+    }
+    "sven_great_cleave"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "cleave_ending_width"
+            {
+                "value"         "270 300 330 360 390"
+            }
+            "cleave_distance"
+            {
+                "value"         "400 500 600 700 800"
+            }
+            "great_cleave_damage"
+            {
+                "value"             "50 60 70 80 90"
+            }
+        }
+    }
+    "sven_warcry"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "40 35 30 25 20"
+        "AbilityManaCost"               "40 45 50 55 60"
+        "AbilityValues"
+        {
+            "movespeed"
+            {
+                "value"     "10 14 18 22 26"
+                "special_bonus_shard"   "+3"
+            }
+            "bonus_armor"
+            {
+                "value"     "6 9 12 15 18"
+                "special_bonus_unique_sven_7"       "+10"
+            }
+            "shard_passive_armor"
+            {
+                "special_bonus_shard"       "12"
+            }
+            "shard_passive_movespeed"
+            {
+                "special_bonus_shard"       "0.76"
+            }
+            "base_barrier_amount"
+            {
+                "special_bonus_facet_sven_heavy_plate"      "=1000 =2000 =3000 =4000 =5000"
+            }
+        }
+    }
+    "sven_gods_strength"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "90" 
+        "AbilityManaCost"               "150 200 250 300"
+        "AbilityValues"
+        {
+            "gods_strength_damage"
+            {
+                "value"     "130 160 190 220"
+            }
+        }
+    }
+}

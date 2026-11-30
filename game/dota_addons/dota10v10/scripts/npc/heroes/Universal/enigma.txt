@@ -1,0 +1,108 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Enigma
+    //=================================================================================================================
+    "enigma_malefice"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "100 110 120 130 140"
+        "AbilityCooldown"               "20 18 16 14 12"
+        "AbilityValues"
+        {
+            "stun_duration"
+            {
+                "value"                             "0.3 0.5 0.7 0.9 1.1"
+            }
+            "damage"
+            {
+                "value"                             "55 70 85 100 115"
+            }
+            "eidolon_spawns_per_tick"
+            {
+                "value"                                     "0"
+                "special_bonus_shard"                        "+0"
+            }
+        }
+    }
+    "enigma_demonic_conversion"
+    {
+        "AbilityCooldown"               "60"
+        "AbilityDuration"               "60.0"
+        "AbilityValues"
+        {
+            "spawn_count"
+            {
+                "value"         "1"
+                "special_bonus_unique_enigma"   "+3"
+            }
+            "eidelon_max_health"
+            {
+                "value"         "200 300 400 500 600"
+            }
+            "eidolon_bonus_damage"
+            {
+                "value"         "0"
+                "special_bonus_unique_enigma_3" "+40"
+            }
+            "eidolon_bonus_attack_speed"
+            {
+                "value"         "0"
+                "special_bonus_unique_enigma_4"     "+50"
+            }
+            "eidelon_base_damage"       "44 50 60 70 80"
+            "eidelon_base_movespeed"            "350"
+            "eidolon_attack_range"      "500 550 600 650"
+        }
+    }
+    "enigma_midnight_pulse"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "45 40 35 30 25"
+        "AbilityManaCost"               "65 90 115 140 165"
+        "AbilityValues"
+        {
+                "damage_percent"              "4 5 6 7 8"
+                "duration"
+                {
+                    "value"         "10"
+                }
+                "base_damage"               "10 20 30 40 50"
+        }
+    }
+    "enigma_black_hole"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "120"
+        "AbilityManaCost"                "300 400 500 600"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"     "100 150 200 250"
+            }
+            "scepter_pct_damage"
+            {
+                "special_bonus_scepter"         "4"
+            }
+        }
+    }
+    "enigma_gravity_well"
+    {
+        "MaxLevel"                        "5"
+
+        "AbilityValues"
+        {
+            "damage_reduction"  "9 11 13 15 17"
+        }
+    }
+    "enigma_event_horizon"
+    {
+        "MaxLevel"                      "5"
+
+        "AbilityValues"
+        {
+            "speed_bonus"       "8 12 16 20 24"
+        }
+    }
+}

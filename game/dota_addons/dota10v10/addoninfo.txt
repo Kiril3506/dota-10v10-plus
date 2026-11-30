@@ -1,0 +1,22 @@
+"AddonInfo"
+{
+	"maps"					"dota hard custom"
+	"PenaltiesEnabled"		"0"
+	"EnablePickRules"		"1"
+	"IsPlayable"			"1"
+	"HeroGuidesSupported"	"1"
+	"ForceDefaultGuide"		"0"
+
+	"dota"
+	{
+		"MaxPlayers"	"10"
+	}
+	"hard"
+	{
+		"MaxPlayers"	"10"
+	}
+	"custom"
+	{
+		"MaxPlayers"	"10"
+	}
+}

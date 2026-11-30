@@ -1,0 +1,1381 @@
+"DOTAAbilities"
+{
+	//////////////////////////////////////////////////////////
+    //MIDAS
+    /////////////////////////////////////////////////////////
+    "item_skull_of_midas"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_skull_of_midas"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE |DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_MOVEMENT"
+        "AbilityTextureName"            "special/skull_of_midas"
+
+        "ItemCost"                      "500"
+        "ItemPurchasable"               "1"
+        "ItemKillable"                  "1"
+        "ItemSellable"                  "1"
+        "ItemShareability"              "ITEM_FULLY_SHAREABLE_STACKING"
+        "ItemShopTags"                  "midas;skull"
+        "ItemQuality"    "artifact"
+        "ItemDisassembleRule" "DOTA_ITEM_DISASSEMBLE_NEVER"
+        "ItemPermanent"                 "0"
+        "IsTempestDoubleClonable"       "1"
+        "MaxUpgradeLevel"               "2"
+        "ItemBaseLevel"                 "1"
+
+        "AbilityCooldown"               "120"
+
+        "AbilityValues"
+        {
+            "gold_bonus"          "50"
+        }
+    }
+
+    "item_recipe_ledger_of_midas_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "2000"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_ledger_of_midas_1"
+        "ItemRequirements"
+        {
+            "01"                        "item_skull_of_midas;item_vitality_booster;item_vitality_booster"
+        }
+    }
+    "item_ledger_of_midas_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_ledger_of_midas"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "item_ledger_of_midas_1"
+
+        "ItemAliases"                   "midas;ledger"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "1"
+
+        "AbilityValues"
+        {
+            "bonus_health"          "500 900 1200 2000"
+
+            "interval"              "1"
+            "tick_gold"             "5 15 30 60"
+        }
+    }
+     "item_recipe_ledger_of_midas_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "3500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_ledger_of_midas_2"
+        "ItemRequirements"
+        {
+            "01"                        "item_ledger_of_midas_1"
+        }
+    }
+    "item_ledger_of_midas_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_ledger_of_midas"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "item_ledger_of_midas_2"
+
+        "ItemAliases"                   "midas;ledger"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "2"
+
+        "AbilityValues"
+        {
+            "bonus_health"          "500 900 1200 2000"
+
+            "interval"              "1"
+            "tick_gold"             "5 15 30 60"
+        }
+    }
+    "item_recipe_ledger_of_midas_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "7500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_ledger_of_midas_3"
+        "ItemRequirements"
+        {
+            "01"                        "item_ledger_of_midas_2"
+        }
+    }
+    "item_ledger_of_midas_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_ledger_of_midas"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "item_ledger_of_midas_3"
+
+        "ItemAliases"                   "midas;ledger"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "3"
+
+        "AbilityValues"
+        {
+            "bonus_health"          "500 900 1200 2000"
+
+            "interval"              "1"
+            "tick_gold"             "5 15 30 60"
+        }
+    }
+    "item_recipe_ledger_of_midas_4"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "15500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_ledger_of_midas_4"
+        "ItemRequirements"
+        {
+            "01"                        "item_ledger_of_midas_3"
+        }
+    }
+    "item_ledger_of_midas_4"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_ledger_of_midas"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "item_ledger_of_midas_4"
+
+        "ItemAliases"                   "midas;ledger"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "4"
+
+        "AbilityValues"
+        {
+            "bonus_health"          "500 900 1200 2000"
+
+            "interval"              "1"
+            "tick_gold"             "5 15 30 60"
+        }
+    }
+     "item_recipe_midas_crown_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1100"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_midas_crown_1"
+        "ItemRequirements"
+        {
+            "01"                        "item_skull_of_midas;item_tiara_of_selemene"
+        }
+    }
+    "item_midas_crown_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_midas_crown"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"
+        "AbilityTextureName"            "item_midas_crown_1"
+
+        "ItemAliases"                   "midas;crown"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "1"
+
+        "AbilityCooldown"               "80"
+        "AbilityManaCost"               "100 200 300 500"
+
+        "AbilityValues"
+        {
+            "bonus_mp_regen"            "5 10 15 20"
+
+            "aura_radius"               "900 1200 1600 2000"
+            "reward_pct"                "75"
+            "reward_max"                "75 150 300 600"
+            "duration"                  "5 6 7 8"
+        }
+    }
+
+    "item_recipe_midas_crown_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "3500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_midas_crown_2"
+        "ItemRequirements"
+        {
+            "01"                        "item_midas_crown_1"
+        }
+    }
+    "item_midas_crown_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_midas_crown"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"
+        "AbilityTextureName"            "item_midas_crown_2"
+
+        "ItemAliases"                   "midas;crown"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "2"
+
+        "AbilityCooldown"               "80"
+        "AbilityManaCost"               "100 200 300 500"
+
+        "AbilityValues"
+        {
+            "bonus_mp_regen"            "5 10 15 20"
+
+            "aura_radius"               "900 1200 1600 2000"
+            "reward_pct"                "75"
+            "reward_max"                "75 150 300 600"
+            "duration"                  "5 6 7 8"
+        }
+    }
+
+    "item_recipe_midas_crown_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "7500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_midas_crown_3"
+        "ItemRequirements"
+        {
+            "01"                        "item_midas_crown_2"
+        }
+    }
+    "item_midas_crown_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_midas_crown"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"
+        "AbilityTextureName"            "item_midas_crown_3"
+
+        "ItemAliases"                   "midas;crown"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "3"
+
+        "AbilityCooldown"               "80"
+        "AbilityManaCost"               "100 200 300 500"
+
+        "AbilityValues"
+        {
+            "bonus_mp_regen"            "5 10 15 20"
+
+            "aura_radius"               "900 1200 1600 2000"
+            "reward_pct"                "75"
+            "reward_max"                "75 150 300 600"
+            "duration"                  "5 6 7 8"
+        }
+    }
+
+    "item_recipe_midas_crown_4"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "15500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_midas_crown_4"
+        "ItemRequirements"
+        {
+            "01"                        "item_midas_crown_3"
+        }
+    }
+    "item_midas_crown_4"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_midas_crown"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"
+        "AbilityTextureName"            "item_midas_crown_4"
+
+        "ItemAliases"                   "midas;crown"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "4"
+
+        "AbilityCooldown"               "80"
+        "AbilityManaCost"               "100 200 300 500"
+
+        "AbilityValues"
+        {
+            "bonus_mp_regen"            "5 10 15 20"
+
+            "aura_radius"               "900 1200 1600 2000"
+            "reward_pct"                "75"
+            "reward_max"                "75 150 300 600"
+            "duration"                  "5 6 7 8"
+        }
+    }
+
+    "item_recipe_midas_armlet_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1100"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_midas_armlet_1"
+        "ItemRequirements"
+        {
+            "01"                        "item_skull_of_midas;item_blitz_knuckles"
+        }
+    }
+    "item_midas_armlet_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_midas_armlet"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "item_midas_armlet_1"
+
+        "ItemAliases"                   "midas;armlet"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "1"
+
+        "AbilitySharedCooldown"         "item_midas_armlet"
+        "AbilityCooldown"               "75"
+        "AbilityManaCost"               "50 100 200 350"
+
+        "AbilityValues"
+        {
+            "bonus_attack_speed"    "25 75 125 200"
+
+            "gold_per_kill"         "10 20 40 70"
+            "duration"              "6 8 10 12"
+            "bonus_gold_pct"        "150 175 200 300"
+        }
+    }
+
+    "item_recipe_midas_armlet_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "3500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_midas_armlet_2"
+        "ItemRequirements"
+        {
+            "01"                        "item_midas_armlet_1"
+        }
+    }
+    "item_midas_armlet_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_midas_armlet"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "item_midas_armlet_2"
+
+        "ItemAliases"                   "midas;armlet"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "2"
+
+        "AbilitySharedCooldown"         "item_midas_armlet"
+        "AbilityCooldown"               "75"
+        "AbilityManaCost"               "150 175 200 300"
+
+        "AbilityValues"
+        {
+            "bonus_attack_speed"    "25 75 125 200"
+
+            "gold_per_kill"         "10 20 40 70"
+            "duration"              "6 8 10 12"
+            "bonus_gold_pct"        "150 175 200 300"
+        }
+    }
+
+    "item_recipe_midas_armlet_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "7500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_midas_armlet_3"
+        "ItemRequirements"
+        {
+            "01"                        "item_midas_armlet_2"
+        }
+    }
+    "item_midas_armlet_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_midas_armlet"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "item_midas_armlet_3"
+
+        "ItemAliases"                   "midas;armlet"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "3"
+
+        "AbilitySharedCooldown"         "item_midas_armlet"
+        "AbilityCooldown"               "75"
+        "AbilityManaCost"               "150 175 200 300"
+
+        "AbilityValues"
+        {
+            "bonus_attack_speed"    "25 75 125 200"
+
+            "gold_per_kill"         "10 20 40 70"
+            "duration"              "6 8 10 12"
+            "bonus_gold_pct"        "150 175 200 300"
+        }
+    }
+
+    "item_recipe_midas_armlet_4"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "15000"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_midas_armlet_4"
+        "ItemRequirements"
+        {
+            "01"                        "item_midas_armlet_3"
+        }
+    }
+    "item_midas_armlet_4"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/custom/item_midas_armlet"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "item_midas_armlet_4"
+
+        "ItemAliases"                   "midas;armlet"
+        "IsTempestDoubleClonable"       "1"
+
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "4"
+
+        "AbilitySharedCooldown"         "item_midas_armlet"
+        "AbilityCooldown"               "75"
+        "AbilityManaCost"               "150 175 200 300"
+
+        "AbilityValues"
+        {
+            "bonus_attack_speed"    "25 75 125 200"
+
+            "gold_per_kill"         "10 20 40 70"
+            "duration"              "6 8 10 12"
+            "bonus_gold_pct"        "150 175 200 300"
+        }
+    }
+    "item_recipe_treant_boots_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_treant_boots_1"
+        "ItemRequirements"
+        {
+            "01"                        "item_boots;platemail"
+        }
+    }
+    "item_treant_boots_1"
+    {
+
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_treant_boots"
+        "AbilityTextureName"            "boots/treant_boots_inactive_1"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_TOGGLE"
+
+        //// Item Info
+        ////-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1000"
+        "ItemShopTags"                  ""
+        "ItemQuality"                   "rare"
+        "ItemAliases"                   ""
+
+        "AbilityCooldown"               "5"
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "1"
+
+        "AbilityValues"
+        {
+            "ms_bonus"                  "50 75 100 150"
+            "armor_bonus"               "2 5 10 15"
+
+            "active_hp_regen"           "15 30 50 70"
+            "active_hp_regen_per_stack" "3 8 15 25"
+            "active_armor_bonus"        "5 10 15 20"
+            "active_armor_per_stack"    "1 1.5 2 4"
+            "active_max_stack"          "10"
+        }
+    }
+
+    "item_recipe_treant_boots_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "3500"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_treant_boots_2"
+        "ItemRequirements"
+        {
+            "01"                        "item_treant_boots_1"
+        }
+    }
+    "item_treant_boots_2"
+    {
+
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_treant_boots"
+        "AbilityTextureName"            "boots/treant_boots_inactive_2"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_TOGGLE"
+
+        //// Item Info
+        ////-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1000"
+        "ItemShopTags"                  ""
+        "ItemQuality"                   "rare"
+        "ItemAliases"                   ""
+
+        "AbilityCooldown"               "5"
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "2"
+
+        "AbilityValues"
+        {
+            "ms_bonus"                  "50 75 100 150"
+            "armor_bonus"               "2 5 10 15"
+
+            "active_hp_regen"           "15 30 50 70"
+            "active_hp_regen_per_stack" "3 8 15 25"
+            "active_armor_bonus"        "5 10 15 20"
+            "active_armor_per_stack"    "1 1.5 2 4"
+            "active_max_stack"          "10"
+        }
+    }
+    "item_recipe_treant_boots_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "8000"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_treant_boots_3"
+        "ItemRequirements"
+        {
+            "01"                        "item_treant_boots_2"
+        }
+    }
+    "item_treant_boots_3"
+    {
+
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_treant_boots"
+        "AbilityTextureName"            "boots/treant_boots_inactive_3"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_TOGGLE"
+
+        //// Item Info
+        ////-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1000"
+        "ItemShopTags"                  ""
+        "ItemQuality"                   "rare"
+        "ItemAliases"                   ""
+
+        "AbilityCooldown"               "5"
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "3"
+
+        "AbilityValues"
+        {
+            "ms_bonus"                  "50 75 100 150"
+            "armor_bonus"               "2 5 10 15"
+
+            "active_hp_regen"           "15 30 50 70"
+            "active_hp_regen_per_stack" "3 8 15 25"
+            "active_armor_bonus"        "5 10 15 20"
+            "active_armor_per_stack"    "1 1.5 2 4"
+            "active_max_stack"          "10"
+        }
+    }
+    "item_recipe_treant_boots_4"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "12000"
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_treant_boots_4"
+        "ItemRequirements"
+        {
+            "01"                        "item_treant_boots_3"
+        }
+    }
+    "item_treant_boots_4"
+    {
+
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_treant_boots"
+        "AbilityTextureName"            "boots/treant_boots_inactive_4"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_TOGGLE"
+
+        //// Item Info
+        ////-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1000"
+        "ItemShopTags"                  ""
+        "ItemQuality"                   "rare"
+        "ItemAliases"                   ""
+
+        "AbilityCooldown"               "5"
+        "MaxUpgradeLevel"               "4"
+        "ItemBaseLevel"                 "4"
+
+        "AbilityValues"
+        {
+            "ms_bonus"                  "50 75 100 150"
+            "armor_bonus"               "2 5 10 15"
+
+            "active_hp_regen"           "15 30 50 70"
+            "active_hp_regen_per_stack" "3 8 15 25"
+            "active_armor_bonus"        "5 10 15 20"
+            "active_armor_per_stack"    "1 1.5 2 4"
+            "active_max_stack"          "10"
+        }
+    }
+     "item_recipe_eforce_hat_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "4000"//evolut t4 from signature t2
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_eforce_hat_1"
+        "ItemRequirements"
+        {
+            "01"                        "item_platemail;item_chainmail;item_chainmail;item_buckler_custom_1"
+        }
+    }
+
+    "item_eforce_hat_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_armor_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "evolut/eforce_hat"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "9000"
+        "ItemShopTags"                  "armor"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "buckler"
+
+        "MaxUpgradeLevel"               "3"
+        "ItemBaseLevel"                 "1"
+
+        "AbilityValues"
+        {
+            "bonus_armor"               "5 10 15"
+
+            "aura_radius"               "900"
+            "aura_armor"                "15 20 25"
+        }
+
+    }
+    "item_recipe_eforce_hat_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "3000"//evolut t4 upgrade2
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_eforce_hat_2"
+        "ItemRequirements"
+        {
+            "01"                        "item_eforce_hat_1"
+        }
+    }
+
+    "item_eforce_hat_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_armor_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "evolut/eforce_hat"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "12000"
+        "ItemShopTags"                  "armor;allstats"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "buckler"
+
+        "MaxUpgradeLevel"               "3"
+        "ItemBaseLevel"                 "2"
+
+        "AbilityValues"
+        {
+            "bonus_armor"               "5 10 15"
+
+            "aura_radius"               "900"
+            "aura_armor"                "15 20 25"
+        }
+    }
+    "item_recipe_eforce_hat_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "5000"//evolut t4 upgrade3
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_eforce_hat_3"
+        "ItemRequirements"
+        {
+            "01"                        "item_eforce_hat_2"
+        }
+    }
+
+    "item_eforce_hat_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_armor_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "evolut/eforce_hat"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "16000"
+        "ItemShopTags"                  "armor;allstats"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "buckler"
+
+        "MaxUpgradeLevel"               "3"
+        "ItemBaseLevel"                 "3"
+
+        "AbilityValues"
+        {
+            "bonus_armor"               "5 10 15"
+
+            "aura_radius"               "900"
+            "aura_armor"                "15 20 25"
+        }
+    }
+    "item_recipe_buckler_custom_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "AbilityTextureName"            "custom/buckler"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "550"//signature t2
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_buckler_custom_1"
+        "ItemRequirements"
+        {
+            "01"                        "item_chainmail;item_platemail"
+        }
+    }
+
+    "item_buckler_custom_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_armor_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "buckler"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "2500"
+        "ItemShopTags"                  "armor;allstats"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "buckler"
+
+        "MaxUpgradeLevel"               "1"
+        "ItemBaseLevel"                 "1"
+
+        "AbilityValues"
+        {
+            "bonus_allstats"            "8"
+            "bonus_armor"               "3"
+
+            "aura_radius"               "900"
+            "aura_armor"                "5"
+        }
+    }
+        "item_recipe_fulish_barrel_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "650"//evolut t4 from signature t2
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_fulish_barrel_1"
+        "ItemRequirements"
+        {
+            "01"                        "item_blade_of_attack;item_broadsword"
+        }
+    }
+
+    "item_fulish_barrel_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_damage_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "evolut/fulish_barrel"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "2100"
+        "ItemShopTags"                  "damage"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "wine_jovel"
+
+        "MaxUpgradeLevel"               "3"
+        "ItemBaseLevel"                 "1"
+
+        "AbilityValues"
+        {
+            "bonus_damage"              "40 60 90"
+
+            "aura_radius"               "900"
+            "aura_damage_pct"           "10 15 20"
+        }
+
+    }
+    "item_recipe_fulish_barrel_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "750"//evolut t4 upgrade2
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_fulish_barrel_2"
+        "ItemRequirements"
+        {
+            "01"                        "item_fulish_barrel_1;item_broadsword"
+        }
+    }
+
+    "item_fulish_barrel_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_damage_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "evolut/fulish_barrel"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "3850"
+        "ItemShopTags"                  "damage"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "wine_jovel"
+
+        "MaxUpgradeLevel"               "3"
+        "ItemBaseLevel"                 "2"
+
+        "AbilityValues"
+        {
+            "bonus_damage"              "40 60 90"
+
+            "aura_radius"               "900"
+            "aura_damage_pct"           "10 15 20"
+        }
+    }
+    "item_recipe_fulish_barrel_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "800"//evolut t4 upgrade3
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_fulish_barrel_3"
+        "ItemRequirements"
+        {
+            "01"                        "item_fulish_barrel_2;item_claymore"
+        }
+    }
+
+    "item_fulish_barrel_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_damage_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "evolut/fulish_barrel"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "6000"
+        "ItemShopTags"                  "damage;allstats"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "wine_jovel"
+
+        "MaxUpgradeLevel"               "3"
+        "ItemBaseLevel"                 "3"
+
+        "AbilityValues"
+        {
+            "bonus_damage"              "40 60 90"
+
+            "aura_radius"               "900"
+            "aura_damage_pct"           "10 15 20"
+        }
+    }
+     "item_recipe_tushi_lamp_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "550"//evolut t4 from signature t2
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_tushi_lamp_1"
+        "ItemRequirements"
+        {
+            "01"                        "item_glimmer_cape;item_ring_of_tarrasque"
+        }
+    }
+
+    "item_tushi_lamp_1"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_mag_resist_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "evolut/tushi_lamp"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "4500"
+        "ItemShopTags"                  "hp_regen"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "pipe_of_insight_custom"
+
+        "MaxUpgradeLevel"               "3"
+        "ItemBaseLevel"                 "1"
+
+        "AbilityValues"
+        {
+            "bonus_hp_regen"            "15 20 25"
+
+            "aura_radius"               "900"
+            "aura_hp_regen"             "10 20 30"
+            "aura_magic_resist_pct"     "15 20 25"
+        }
+
+    }
+    "item_recipe_tushi_lamp_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1500"//evolut t4 upgrade2
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_tushi_lamp_2"
+        "ItemRequirements"
+        {
+            "01"                        "item_tushi_lamp_1"
+        }
+    }
+
+    "item_tushi_lamp_2"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_mag_resist_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "evolut/tushi_lamp"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "6000"
+        "ItemShopTags"                  "hp_regen"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "pipe_of_insight_custom"
+
+        "MaxUpgradeLevel"               "3"
+        "ItemBaseLevel"                 "2"
+
+        "AbilityValues"
+        {
+            "bonus_hp_regen"            "15 20 25"
+
+            "aura_radius"               "900"
+            "aura_hp_regen"             "10 20 30"
+            "aura_magic_resist_pct"     "15 20 25"
+        }
+    }
+    "item_recipe_tushi_lamp_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "custom/imba_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1200"//evolut t4 upgrade3
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_tushi_lamp_3"
+        "ItemRequirements"
+        {
+            "01"                        "item_tushi_lamp_2;item_ring_of_tarrasque"
+        }
+    }
+
+    "item_tushi_lamp_3"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_mag_resist_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityTextureName"            "evolut/tushi_lamp"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "9000"
+        "ItemShopTags"                  "hp_regen"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "pipe_of_insight_custom"
+
+        "MaxUpgradeLevel"               "3"
+        "ItemBaseLevel"                 "3"
+
+        "AbilityValues"
+        {
+            "bonus_hp_regen"            "15 20 25"
+
+            "aura_radius"               "900"
+            "aura_hp_regen"             "10 20 30"
+            "aura_magic_resist_pct"     "15 20 25"
+        }
+    }
+}

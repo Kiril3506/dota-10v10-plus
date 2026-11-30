@@ -1,0 +1,73 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Bloodseeker
+    //=================================================================================================================
+    "bloodseeker_bloodrage"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCooldown"               "14 13 12 11 10"
+        "AbilityValues"
+        {
+                "attack_speed"
+                {
+                    "value"     "55 80 105 130 155"
+                }
+                "spell_amp"
+                {
+                    "value"     "15 20 25 30 35"
+                }
+        }
+    }
+    "bloodseeker_blood_bath"
+    {
+        "MaxLevel"                      "5"
+        "AbilityManaCost"               "90 100 110 120 130"
+        "AbilityValues"
+        {
+                "AbilityCooldown"
+                {
+                    "value"         "15 14 13 12 11"
+                }
+                "silence_duration"          "3 4 5 6 7"
+                "damage"
+                {
+                    "value"         "100 155 210 265 320"
+                    "special_bonus_unique_bloodseeker_2"    "+180"  // +100 +80
+                }
+        }
+    }
+    "bloodseeker_thirst"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "bonus_movement_speed"
+            {
+                "value"                                 "10 20 30 40 50"
+            }
+        }
+    }
+    "bloodseeker_rupture"
+    {
+        "MaxLevel" "4"
+        "AbilityManaCost"               "125 175 225 275"
+        "AbilityValues"
+        {
+            "duration"                  "9 10 11 12"
+            "movement_damage_pct"
+            {
+                "value" "35 45 55 65"
+            }
+            "AbilityCooldown"
+            {
+                "value"         "60 55 50 45"   // 75 70 65
+            }
+        }
+    }
+    // 食血动物 先天技能
+    "bloodseeker_sanguivore"
+    {
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI"
+    }
+}

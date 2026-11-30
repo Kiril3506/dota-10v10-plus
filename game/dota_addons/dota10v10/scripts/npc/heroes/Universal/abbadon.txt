@@ -1,0 +1,110 @@
+"DOTAAbilities"
+{
+	"abaddon_death_coil"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "7.0 6.5 6.0 5.5 5.0"
+        "AbilityValues"
+        {
+            "target_damage"
+            {
+                "value"         "100 175 250 325 400"
+                "special_bonus_unique_abaddon_2"    "+100"
+            }
+            "heal_amount"
+            {
+                "value"         "100 175 250 325 400"
+                "special_bonus_unique_abaddon_2"    "+100"
+            }
+            "effect_radius"
+            {
+                "value"             "0"
+                "special_bonus_unique_abaddon_4"    "+500"
+            }
+            "damage_percentage_on_perform_attack"
+            {
+                "value"                                     "0"
+                "special_bonus_facet_abaddon_mists_of_fate" "=40 =60 =80 =100 =120"
+            }
+        }
+    }
+    "abaddon_aphotic_shield"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "95 110 125 140 155"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ALLIES_YES"
+        "AbilityCastPoint"              "0.0"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"             "12 10 8 6 4"
+            }
+            "damage_absorb"
+            {
+                "value"         "120 160 200 240 280"
+                "special_bonus_unique_abaddon"      "+220"
+            }
+            "regen"
+            {
+                "value"         "0"
+                "special_bonus_unique_abaddon_7"        "+30"
+            }
+        }
+    }
+    "abaddon_withering_mist"
+    {
+        "AbilityValues"
+        {
+            "hp_threshold_pct"      "60.0"
+            "heal_reduction_pct"
+            {
+                "value"             "40"
+                "special_bonus_unique_abaddon_6"        "+20"
+            }
+        }
+    }
+    "abaddon_frostmourne"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "curse_slow"
+            {
+                "value"                                 "15 20 25 30 35"
+            }
+            "curse_attack_speed"
+            {
+                "value"             "20 40 60 80 100"
+                "special_bonus_unique_abaddon_3" "+130" 
+            }
+            "curse_dps"
+            {
+                "value" "30 40 50 60 70"
+                "special_bonus_unique_abaddon_5"    "+80"
+            }
+        }
+    }
+    "abaddon_borrowed_time"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"                             "70"
+            }
+            "hp_threshold"                          "350 500 650 800"
+            "duration"
+            {
+                "value"     "4.0 4.5 5.0 5.5"
+                "special_bonus_scepter" "+1.5"
+            }
+            "ally_threshold_scepter"
+            {
+                "value"                             "250"
+                "RequiresScepter"                   "1"
+            }
+        }
+    }
+}

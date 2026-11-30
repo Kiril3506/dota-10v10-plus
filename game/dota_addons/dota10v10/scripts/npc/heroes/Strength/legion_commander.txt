@@ -1,0 +1,108 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+    // Ability: Legion Commander
+    //=================================================================================================================
+    "legion_commander_overwhelming_odds"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "100 110 120 130 140"
+        "AbilityValues"
+        {
+                "damage"                "40 70 100 130 160"
+                "damage_per_unit"       "14 16 18 20 22"
+                "damage_per_hero"
+                {
+                    "value"             "35 65 95 125 155"
+                    "special_bonus_unique_legion_commander_4"   "+40"
+                }
+                "bonus_attack_speed"        "50 75 100 125 150"
+        }
+    }
+    // 强攻
+    "legion_commander_press_the_attack"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "16.0 15.0 14.0 13.0 12.0"
+        "AbilityValues"
+        {
+            "move_speed"
+            {
+                "value"         "10 14 18 22 26"
+                "special_bonus_unique_legion_commander_pta_movespeed"   "+8"
+            }
+            "hp_regen"
+            {
+                "value"             "50 70 90 110 130"
+                "special_bonus_unique_legion_commander_6"   "+60"    
+            }
+            "radius"
+            {
+                "value"                     "0"
+                "special_bonus_unique_legion_commander_5"           "+450" 
+                "affected_by_aoe_increase"                          "1"
+            }
+        }
+    }
+    "legion_commander_moment_of_courage"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "1.9 1.6 1.3 1.0 0.7"
+        "AbilityValues"
+        {
+            "hp_leech_percent"
+            {
+                "value"     "55 65 75 85 95"
+            }
+        }
+    }
+    "special_bonus_unique_legion_commander_8"
+    {
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "BaseClass"                     "special_bonus_base"
+        "ad_linked_abilities"           "legion_commander_press_the_attack"
+        "AbilityValues"
+        {
+            "value"
+            {
+                "value" "2.0"
+            }
+        }
+    }
+    "legion_commander_duel"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"             "3.75 4.5 5.25 6.0"
+            }
+            "reward_damage"
+            {
+                "value"         "15 25 35 45"
+            }
+            "assist_reward_damage"
+            {
+                "special_bonus_facet_legion_commander_spoils_of_war"    "10 15 20 25"
+            }
+            "AbilityCooldown"
+            {
+                "value"                 "60 55 50 45"
+            }
+        }
+    }
+    "legion_commander_outfight_them"
+    {
+        "MaxLevel"                      "5"
+
+        "AbilityValues"
+        {
+            "heal_bonus_pct"
+            {
+                "value"                     "30 40 50 60 70"
+            }
+        }
+    }
+}

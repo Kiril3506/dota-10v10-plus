@@ -1,0 +1,27 @@
+"DOTAAbilities"
+{
+	"quantum_entanglement"
+	{
+	    "BaseClass"                     "ability_lua"
+	    "ScriptFile"                    "heroes/eclipse/quantum_entanglement"
+	    "AbilityTextureName"            "wisp_tether"
+	    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	    "Innate"                        "1"
+
+	    // Новый современный блок параметров
+	    "AbilityValues"
+	    {
+	        "w_beam_ms_bonus_pct"       "15"
+	        "distance_step"             "500"
+	        "bonus_mag_res_per_step"    "3"
+	        "bonus_armor_per_step"      "2"
+	        "max_mag_res_bonus"         "18"
+	        "max_armor_bonus"           "12"
+	        "debuff_duration"           "4"
+	        "damage_vuln_pct"           "15"
+	        "light_incoming_magic_mult" "50"
+	        "shadow_incoming_phys_mult" "50"
+	        "is_shadow_form"            "0"
+	    }
+	}
+}

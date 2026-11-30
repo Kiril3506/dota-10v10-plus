@@ -1,0 +1,99 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Mirana
+    //=================================================================================================================
+    "mirana_selemenes_faithful"
+    {
+        "AbilityValues"
+        {
+            "bonus_lotus"   "200"
+        }
+    }
+    "mirana_arrow"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCastRange"              "4500"
+        "AbilityCastPoint"              "0.2"
+        "AbilityDamage"                 "60 150 240 330 420"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+                {
+                    "value"                     "17 16 15 14 13"
+                }
+                "arrow_speed"       "1200.0"
+                "arrow_min_stun"    "1.0"
+                "arrow_max_stun"    "4.0 4.5 5.0 5.5 6.0"
+                "arrow_bonus_damage"
+                {
+                    "value"             "360"
+                }
+        }
+    }
+    "mirana_invis"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"         "85.0"
+                "special_bonus_unique_mirana_4"         "-25"
+            }
+                "fade_delay"            "2.5 2.0 1.5 1.0"
+                "bonus_movement_speed"      "12 16 20 24"
+                "bonus_outgoing_damage_pct"             "9.0 12.0 15.0 18.0"
+        }
+    }
+    "mirana_leap"
+    {
+        "MaxLevel" "5"
+        "AbilityChargeRestoreTime"      "24 21 18 15 12"
+        "AbilityValues"
+        {
+            "leap_speedbonus"   "8 16 24 32 40"
+            "leap_speedbonus_as"
+            {
+                "value"             "25 50 75 100 125"
+                "special_bonus_unique_mirana_1" "+125"
+            }
+            "root_radius"
+            {
+                "value"                                         "450"
+            }
+            "root_duration"
+            {
+                "value"                                         "2.0"
+            }
+        }
+    }
+    "mirana_starfall"
+    {
+        "MaxLevel" "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCastPoint"              "0.2"
+        "AbilityManaCost"                "80 90 100 110 120"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"                                  "12.0"
+                "special_bonus_unique_mirana_3"             "-4"
+            }
+            "damage"
+            {
+                "value"         "150 250 350 400 450"
+                "special_bonus_unique_mirana_7" "+350"
+            }
+            "starfall_radius"
+            {
+                "value"         "825"
+            }
+            "starfall_secondary_radius"
+            {
+                "value"         "825"
+            }
+        }
+    }
+}

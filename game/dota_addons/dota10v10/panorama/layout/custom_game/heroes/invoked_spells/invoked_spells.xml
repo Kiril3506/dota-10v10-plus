@@ -1,0 +1,24 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/layout/custom_game/heroes/invoked_spells/invoked_spells.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/layout/custom_game/heroes/invoked_spells/invoked_spells.js" />
+    </scripts>
+    <Panel id="InvokedSpellsContainer" class="InvokedSpellsRoot" hittest="false" style="visibility: collapse;">
+        <Button id="SpellListToggleBtn" class="SpellListToggleBtn" onactivate="ToggleSpellList()" onmouseover="ShowToggleTooltip()" onmouseout="HideToggleTooltip()" style="visibility: collapse;">
+            <Label id="SpellListToggleLabel" text="Скиллы" hittest="false" />
+        </Button>
+        <Panel id="SpellListWindow" class="SpellListWindow" hittest="true" style="visibility: collapse;">
+            <Panel class="SpellListHeader">
+                <Label id="SpellListTitle" class="SpellListTitle" text="ЗАКЛИНАНИЯ" />
+                <Label id="SpellListSubtitle" class="SpellListSubtitle" text="" />
+                <Button id="SpellListCloseBtn" class="SpellListCloseBtn" onactivate="CloseSpellList()">
+                    <Label text="✕" hittest="false" />
+                </Button>
+            </Panel>
+            <Panel id="SpellListColumns" class="SpellListColumns" />
+        </Panel>
+    </Panel>
+</root>

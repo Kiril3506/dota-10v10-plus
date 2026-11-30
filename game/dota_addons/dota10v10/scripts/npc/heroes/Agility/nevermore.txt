@@ -1,0 +1,165 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Nevermore
+    //=================================================================================================================
+    "nevermore_shadowraze1"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "80 85 90 95 100"
+        "AbilityValues"
+        {
+                "shadowraze_damage"
+                {
+                    "value"             "90 180 270 360 450"
+                }
+                "shadowraze_radius"
+                {
+                    "value"     "350"
+                    "affected_by_aoe_increase"  "1"
+                }
+                "stack_bonus_damage"
+                {
+                    "value"             "35 50 65 80 95"
+                }
+                "movement_speed_debuff"
+                {
+                    "value"                                         "0 0 0 0 0"
+                    "special_bonus_facet_nevermore_shadowmire"      "=6 =8 =10 =12 =14"
+                }
+        }
+    }
+    "nevermore_shadowraze2"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "80 85 90 95 100"
+        "AbilityValues"
+        {
+                "shadowraze_damage"
+                {
+                    "value"             "90 180 270 360 450"
+                }
+                "shadowraze_radius"
+                {
+                    "value"     "350"
+                    "affected_by_aoe_increase"  "1"
+                }
+                "stack_bonus_damage"
+                {
+                    "value"             "35 50 65 80 95"
+                }
+                "movement_speed_debuff"
+                {
+                    "value"                                          "0 0 0 0 0"
+                    "special_bonus_facet_nevermore_shadowmire"      "=6 =8 =10 =12 =14"
+                }
+        }
+    }
+    "nevermore_shadowraze3"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "80 85 90 95 100"
+        "AbilityValues"
+        {
+                "shadowraze_damage"
+                {
+                    "value"             "90 180 270 360 450"
+                }
+                "shadowraze_radius"
+                {
+                    "value"     "350"
+                    "affected_by_aoe_increase"  "1"
+                }
+                "stack_bonus_damage"
+                {
+                    "value"             "35 50 65 80 95"
+                }
+                "movement_speed_debuff"
+                {
+                    "value"                                          "0 0 0 0 0"
+                    "special_bonus_facet_nevermore_shadowmire"      "=6 =8 =10 =12 =14"
+                }
+        }
+    }
+    "nevermore_necromastery"
+    {
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI"
+        "AbilityValues"
+        {
+            "necromastery_max_souls"
+            {
+                "value"                                     "50"        // 20
+                "special_bonus_unique_nevermore_1"          "+50"       // +5
+            }
+            "souls_per_hero_kill"
+            {
+                "value"                                     "4"
+                "special_bonus_unique_nevermore_upgrade"    "=10"   // 原版不存在，手动修改：觉醒后击杀英雄获得10灵魂
+            }
+            "souls_per_kill"
+            {
+                "value"                                     "1"
+                "special_bonus_unique_nevermore_upgrade"    "=3"    // 原版不存在，手动修改：觉醒后击杀小兵获得3灵魂
+            }
+        }
+    }
+    "nevermore_dark_lord"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "presence_armor_reduction"
+            {
+                "value"     "-3 -5 -7 -9 -11"
+            }
+            "bonus_armor_per_stack"
+            {
+                "value"                     "0"
+                "special_bonus_facet_nevermore_lasting_presence"    "+1"
+            }
+        }
+    }
+    "nevermore_frenzy"
+    {
+        "MaxLevel"                      "5"
+        "AbilityManaCost"                "60 65 70 75 80"
+        "AbilityValues"
+        {
+            "bonus_attack_speed"
+            {
+                "value"         "40 55 70 85 100"
+            }
+            "bonus_move_speed"
+            {
+                "value"         "5 7 9 11 13"
+            }
+            "cast_speed_pct"
+            {
+                "value"                                                 "100"
+                "special_bonus_unique_nevermore_frenzy_castspeed"       "+50"
+            }
+            "cast_speed_pct_tooltip"
+            {
+                "value"                                                 "0"
+                "special_bonus_unique_nevermore_frenzy_castspeed"       "=160"
+            }
+            "soul_cost"             "5 5 4 4 3"
+        }
+    }
+    "nevermore_requiem"
+    {
+        "MaxLevel" "4"
+        "AbilityDamage"                 "80 120 160 200"
+        "AbilityManaCost"               "175 200 225 250"
+        "AbilityValues"
+        {
+                "AbilityCooldown"
+                {
+                    "value"      "120 110 100 90"
+                    "special_bonus_scepter" "-30"
+                }
+                "requiem_reduction_ms"  "-25 -30 -35 -40"
+                "requiem_reduction_mres"    "-5 -10 -15 -20"
+        }
+    }
+}

@@ -1,0 +1,141 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Lina
+    //=================================================================================================================
+    "lina_dragon_slave"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "110 120 130 140 150"
+        "AbilityValues"
+        {
+            "dragon_slave_damage"
+            {
+                "value"                         "150 225 300  400 525"
+                "special_bonus_unique_lina_dragon_slave_damage" "+100"
+            }
+            "dragon_slave_burn_damage_tooltip"
+            {
+                "value" "0"
+                "special_bonus_facet_lina_dot" "=150 =225 =300 =400 =525"
+                "special_bonus_unique_lina_dragon_slave_damage" "+100"
+            }
+            "AbilityCooldown"
+            {
+                "value" "11 10 9 8 7"
+                "special_bonus_unique_lina_1" "-3"
+            }
+        }
+    }
+    "special_bonus_unique_lina_dragon_slave_damage"
+    {
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"                "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "BaseClass"                     "special_bonus_base"
+    }
+    "lina_light_strike_array"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "11 10 9 8 7"
+        "AbilityManaCost"                "100 115 130 145 160"
+        "AbilityValues"
+        {
+                "light_strike_array_aoe"
+                {
+                    "value" "300"
+                }
+                "light_strike_array_stun_duration"  "1.3 1.6 1.9 2.2 2.5"
+                "light_strike_array_damage"
+                {
+                    "value"                          "110 160 210 260 310"
+                }
+                "light_strike_array_burn_damage_tooltip"
+                {
+                    "value"                          "0"
+                    "special_bonus_facet_lina_dot" "=110 =160 =210 =260 =310"
+                }
+        }
+    }
+    "lina_fiery_soul"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "fiery_soul_attack_speed_bonus"
+            {
+                "value"                             "8 16 24 32 40"
+            }
+            "fiery_soul_move_speed_bonus"
+            {
+                "value"                         "1.5 2 2.5 3 3.5"
+            }
+            "target_crit_multiplier"
+            {
+                "value" "0"
+                "special_bonus_unique_lina_crit_debuff" "+175"
+            }
+        }
+    }
+    "lina_flame_cloak"
+    {
+        "AbilityValues"
+        {
+            "magic_resistance"                  "50"
+            "spell_amp"                          "50"
+        }
+    }
+    "lina_laguna_blade"
+    {
+        "MaxLevel" "4"
+        "AbilityManaCost"               "150 300 450 600"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                         "600 900 1200 1500"
+            }
+            "burn_damage_tooltip"
+            {
+                "value" "0"
+                "special_bonus_facet_lina_dot" "=600 =900 =1200 =1500"
+            }
+            "AbilityCooldown"
+            {
+                "value" "70 60 50  40"
+            }
+            "supercharge_stacks"
+            {
+                "value" "0 0 0 0"
+                "special_bonus_facet_lina_supercharge" "=10 =11 =12 =13"
+            }
+            "barrier_pct"
+            {
+                "value" "0"
+                "special_bonus_shard" "200"
+            }
+            "barrier_duration"
+            {
+                "value" "0"
+                "special_bonus_shard" "20"
+            }
+        }
+    }
+    "lina_combustion"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "damage_threshold"          "200"
+            "damage"
+            {
+                "value"                         "20 30 40 50 60"
+                "special_bonus_unique_lina_7"   "+50%"
+            }
+            "damage_illusions"
+            {
+                "value"                         "10 15 20 25 30"
+                "special_bonus_unique_lina_7"   "+50%"
+            }
+        }
+    }
+}

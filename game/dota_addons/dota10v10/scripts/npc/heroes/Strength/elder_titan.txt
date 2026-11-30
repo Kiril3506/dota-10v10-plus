@@ -1,0 +1,129 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+    // Ability: Elder Titan
+    //=================================================================================================================
+    "elder_titan_echo_stomp"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "sleep_duration"                	"2 2.8 3.6 4.4 5.2"
+            "stomp_damage"
+            {
+                "value"                 		"70 110 150 190 230"
+            }
+            "wake_damage_limit"
+            {
+                "value"             			"400 600 800 1000 1200"
+            }
+            "AbilityCooldown"
+            {
+                "value"             			"14 13 12 11 10"
+                "special_bonus_shard"           "-1"
+            }
+        }
+    }
+    "elder_titan_echo_stomp_spirit"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "sleep_duration"                					"2 3 4 5 6"
+            "stomp_damage"
+            {
+                "value"                 						"70 110 150 190 230"
+                "special_bonus_unique_elder_titan_2"            "+75"
+                "DamageTypeTooltip"             				"DAMAGE_TYPE_NONE"
+            }
+            "wake_damage_limit"
+            {
+                "value"             							"100 200 300 400 500"
+                "special_bonus_unique_elder_titan_4"            "+450"
+                "DamageTypeTooltip"             				"DAMAGE_TYPE_NONE"
+            }
+            "AbilityCooldown"
+            {
+                "value"             							"14 13 12 11 10"
+                "special_bonus_shard"               			"-1"
+            }
+        }
+    }
+    "elder_titan_ancestral_spirit"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               			"23 21 19 17 15"
+        "AbilityManaCost"               			"80 90 100 110 120"
+        "AbilityValues"
+        {
+            "move_pct_heroes"
+            {
+                "value"     						"5 6 7 8 9"
+            }
+            "damage_creeps"
+            {
+                "value" 							"5 10 15 20 25"
+            }
+            "damage_heroes"
+            {
+                "value"     						"17 38 59 80 101"
+                "special_bonus_unique_elder_titan"  "+25"
+                "CalculateSpellDamageTooltip"   	"0"
+                "DamageTypeTooltip"             	"DAMAGE_TYPE_NONE"
+            }
+            "armor_heroes"                  		"2 3 4 5 6"
+            "scepter_magic_immune_per_hero"
+            {
+                "special_bonus_scepter"     		"2"
+            }
+        }
+    }
+    "elder_titan_natural_order"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"     							"350"
+                "special_bonus_unique_elder_titan_5"    "+250"
+            }
+            "armor_reduction_pct"       				"40 50 60 80 90"
+            "magic_resistance_pct"      				"40 50 60 80 90"
+            "magic_resistance_per_tick"
+            {
+                "special_bonus_facet_elder_titan_deconstruction"        "1"
+            }
+            "armor_per_tick"
+            {
+                "special_bonus_facet_elder_titan_deconstruction"        "2"
+            }
+        }
+    }
+    "elder_titan_natural_order_spirit"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"     							"350"
+                "special_bonus_unique_elder_titan_5"    "+250"
+            }
+            "armor_reduction_pct"      					"40 50 60 80 90"
+            "magic_resistance_pct"      				"40 50 60 80 90"
+            "magic_resistance_per_tick"
+            {
+                "special_bonus_facet_elder_titan_deconstruction"        "1"
+            }
+            "armor_per_tick"
+            {
+                "special_bonus_facet_elder_titan_deconstruction"        "2"
+            }
+        }
+    }
+    "elder_titan_earth_splitter"
+    {
+        "AbilityCooldown"               "90"
+    }
+}

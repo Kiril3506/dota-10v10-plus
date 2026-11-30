@@ -1,0 +1,50 @@
+"DOTAAbilities"
+{ 
+	//=================================================================================================================
+    // Visage 
+    //=================================================================================================================
+    "visage_gravekeepers_cloak"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "max_layers"
+            {
+                "value" "6"
+            }
+            "damage_reduction"
+            {
+                "value" "15 20 25 30 35"
+            }
+            "recovery_time"
+            {
+                "value" "7 6 5 4 3"
+            }
+            "max_damage_reduction"
+            {
+                "value" "90"
+            }
+        }
+    }
+    "visage_soul_assumption"
+    {
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "MaxLevel"                      "5"
+        "AbilityManaCost"               "70 80 90 100 110"
+        "AbilityValues"
+        {
+                "soul_base_damage"          "20 30 40 50 60"
+                "soul_charge_damage"
+                {
+                    "value"         "200"
+                }
+                "stack_limit"               "2 3 4 5 6"
+                "stack_duration"            "12.0"
+                "damage_limit"
+                {
+                    "value"         "400"
+                    "DamageTypeTooltip"         "DAMAGE_TYPE_NONE"
+                }
+        }
+    }
+}

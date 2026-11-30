@@ -1,0 +1,189 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Largo
+    //=================================================================================================================
+    "largo_catchy_lick"
+    {
+        "MaxLevel"  "5"
+        "AbilityCooldown"           "13 11 9 7 5"
+        "AbilityManaCost"               "80 85 90 95 100"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"     "120 255 390 525 660"
+            }
+            "pull_distance"
+            {
+                "value"         "210 250 290 330 370"
+                "special_bonus_unique_largo_4"  "+80"
+            }
+            "pull_distance_ally"
+            {
+                "value"         "450" 
+                "special_bonus_unique_largo_4"  "+80"
+            }
+            "dispel_hp_regen"
+            {
+                "value"         "10 15 20 25 30"
+            }
+        }
+    }
+    "largo_frogstomp"
+    {
+        "MaxLevel"  "5"
+        "AbilityManaCost"               "85 95 105 115 125"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"                 "20 18 16 14 12"
+            }
+            "damage_per_stomp"
+            {
+                "value"                 "50 75 100 125 150"
+                "special_bonus_unique_largo_1"  "+50"
+            }
+            "total_ticks"
+            {
+                "value"                 "4 5 6 7 8"
+            }
+            "slow"
+            {
+                "value"                 "12 18 24 30 36"
+            }
+            "stun_duration"
+            {
+                "value"         "0.1 0.15 0.2 0.25 0.3"
+            }
+        }
+    }
+    "largo_croak_of_genius"
+    {
+        "MaxLevel"  "5"
+        "AbilityManaCost"               "25 35 45 55 65"
+        "AbilityValues"
+        {
+            "damage_portion_pct"
+            {
+                "value"                 "30 35 40 45 50"
+            }
+            "damage_hp_pct"
+            {
+                "value"                 "0"
+                "special_bonus_unique_largo_3"  "=1.5"
+            }
+            "duration"                  "14 18 22 26 30"
+        }
+    }
+    "largo_amphibian_rhapsody"
+    {
+        "MaxLevel"                      "4"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"                     "900"
+            }
+            "magic_damage_bonus"
+            {
+                "value"         "20 25 30 35"
+                "special_bonus_unique_largo_7" "+50%"
+            }
+            "spell_amp_bonus"
+            {
+                "value"         "20 30 40 50"
+                "special_bonus_unique_largo_7" "+50%"
+            }
+            "movespeed_bonus_burst"
+            {
+                "value"         "16 22 28 34"
+                "special_bonus_unique_largo_7" "+50%"
+            }
+            "slow_resistance"
+            {
+                "value"         "70 80 90 100"
+            }
+            "heal_burst"
+            {
+                "value"         "100 160 220 280"
+                "special_bonus_unique_largo_7" "+50%"
+            }
+            "armor_per_stack"               "8 12 16 20"
+            "song_cost_reduction_per_stack_tooltip" "1 1.5 2 2.5"
+            "damage_per_stack"
+            {
+                "value"     "0"
+                "special_bonus_scepter"     "+20 +30 +40 +50"
+                "special_bonus_unique_largo_7" "+25"
+            }
+            "burst_damage"
+            {
+                "value"     "0"
+                "special_bonus_scepter"     "+100"
+                "special_bonus_unique_largo_7" "+50"
+            }
+        }
+    }
+    "largo_song_fight_song"
+    {
+        "MaxLevel"                      "4"
+        "AbilityValues"
+        {
+            "song_cost_reduction_per_stack" "1 1.5 2 2.5"
+            "magic_damage_bonus_tooltip"
+            {
+                "value"         "20 25 30 35"
+                "special_bonus_unique_largo_7" "+50%"
+            }
+            "spell_amp_bonus_tooltip"
+            {
+                "value"         "20 30 40 50" 
+                "special_bonus_unique_largo_7" "+50%"
+            }
+            "AbilityManaCost"
+            {
+                "value"         "20 32 44 56"
+            }
+        }
+    }
+    "largo_song_double_time"
+    {
+        "MaxLevel"                      "4"
+        "AbilityValues"
+        {
+            "song_cost_reduction_per_stack" "1 1.5 2 2.5"
+            "movespeed_bonus_burst_tooltip"
+            {
+                "value"         "16 22 28 34"
+                "special_bonus_unique_largo_7" "+50%"
+            }
+            "slow_resistance_tooltip"
+            {
+                "value"         "70 80 90 100"
+            }
+            "AbilityManaCost"
+            {
+                "value"         "20 32 44 56"
+            }
+        }
+    }
+    "largo_song_good_vibrations"
+    {
+        "MaxLevel"                      "4"
+        "AbilityValues"
+        {
+            "song_cost_reduction_per_stack" "1 1.5 2 2.5"
+            "heal_burst_tooltip"
+            {
+                "value"         "100 160 220 280"
+                "special_bonus_unique_largo_7" "+50%"
+            }
+            "AbilityManaCost"
+            {
+                "value"         "20 32 44 56"
+            }
+        }
+    }
+}

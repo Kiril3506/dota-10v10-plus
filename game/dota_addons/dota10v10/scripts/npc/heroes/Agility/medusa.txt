@@ -1,0 +1,104 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Medusa
+    //=================================================================================================================
+    "medusa_cold_blooded"
+    {
+        "AbilityCooldown"               "8"
+    }
+    "medusa_split_shot"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+                "damage_modifier"
+                {
+                    "value"     "-50 -40 -30 -20 -10"
+                    "special_bonus_unique_medusa_2" "+10"
+                }
+                "damage_modifier_tooltip"
+                {
+                    "value"         "50 60 70 80 90"
+                    "special_bonus_unique_medusa_2" "+10"
+                }
+                "arrow_count"
+                {
+                    "value"         "4 5 6 7 8"
+                }
+        }
+    }
+    "medusa_mystic_snake"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"             "16 15 14 13 12"
+            }
+            "AbilityManaCost"                    "80 100 120 140 160"
+            "snake_jumps"
+            {
+                "value"                         "4 5 6 7 8"
+            }
+            "snake_damage"
+            {
+                "value"         "90 140 190 240 290"
+            }
+        }
+    }
+    "medusa_gorgon_grasp"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "65 85 105 125 145"
+        "AbilityCooldown"               "30 27 24 21 18"
+        "AbilityValues"
+        {
+            "duration"                  "0.8 1.2 1.6 2.0 2.4"
+            "damage"                    "30 70 110 150 190"
+        }
+    }
+    "medusa_stone_gaze"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"                         "5 5.5 6 6.5"
+            }
+            "bonus_physical_damage"
+            {
+                "value"                         "35 45 55 65"
+            }
+            "stone_duration"                    "2 2.2 2.4 2.6"
+        }
+    }
+    "medusa_venomed_volley"
+    {
+        "MaxLevel"                      "6"
+        "AbilityValues"
+        {
+            "move_slow"             "15 20 25 30 35 40"
+            "attack_slow"            "20 35 50 65 80 95"
+            "attack_count"          "3"
+        }
+    }
+    "medusa_undulation"
+    {
+        "AbilityValues"
+        {
+            "fixed_movespeed"              "550"
+            "stone_gaze_ms_tooltip_only"    "825"
+        }
+    }
+    "medusa_mana_shield"
+    {
+        "AbilityValues"
+        {
+            "damage_per_mana"                        "1.8"
+            "damage_per_mana_per_level"             "0.1"
+        }
+    }
+}

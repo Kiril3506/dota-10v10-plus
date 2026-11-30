@@ -1,0 +1,659 @@
+"DOTAAbilities"
+{
+	"item_recipe_mystic_booster"
+    {
+        "BaseClass"              "item_datadriven"
+        "AbilityTextureName"        "item_recipe"
+        "ItemCost"                  "0"
+        "ItemRecipe"                "1"
+        "ItemResult"                "item_mystic_booster"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "ItemRequirements"
+        {
+            "01"    "item_mana_booster;item_cyclone"
+        }
+    }
+
+    "item_mystic_booster"
+    {
+        "BaseClass"                 "item_lua"
+        "ScriptFile"                "items/booster"
+        "AbilityTextureName"        "items/mystic_booster"
+        "SpellDispellableType"      "SPELL_DISPELLABLE_YES"
+        "AbilityUnitTargetTeam"     "DOTA_UNIT_TARGET_TEAM_CUSTOM"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+        "ItemCost"                  "5400"
+        "AbilityManaCost"           "175"
+        "AbilityCooldown"           "20"
+        "AbilityCastRange"          "575"
+        "AbilitySharedCooldown"     "cyclone"
+        "ItemDeclarations"          "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+
+        "AbilityValues"
+        {
+            "mana"                  "750"
+            "int"                   "10"
+            "mana_regen"            "2.5"
+            "movement_speed"        "20"
+            "pure_damage"           "7"
+            "duration"          "2.5"
+            "damage"                "100"
+            "int_mult"          "1.25"
+
+            "mana_percent_bonus"    "1000"
+        }
+    }
+    "item_frostmorn"
+    {
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_frostmourne"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+        "Model"                         "models/props_gameplay/red_box.vmdl" 
+        "Effect"                        "particles/generic_gameplay/dropped_item.vpcf"
+        "AbilityTextureName"            "items/frostmourne"
+        "AbilityCooldown"               "18"
+        "AbilityManaCost"               "125"
+        "AbilityCastPoint"            "0"
+        "ItemCost"                      "5675"
+        "ItemShopTags"                  "agi;str;int;hard_to_tag;mana_pool;health_pool;unique"
+        "ItemQuality"                   "artifact"
+        "ItemAliases"                   "eos;eye of skadi"
+        "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+        "AbilitySharedCooldown"         "hex"
+        
+        "AbilityValues"
+        {
+            "strength"                  "32"
+            "bonus_health"              "220"
+            "bonus_mana"                "220"
+            "intellect"                 "57"
+            "regenmana"                 "9"
+            "agility"                   "32"
+            "cold_movement_speed"       "-35"
+            "cold_attack_speed"         "-45"
+            "cold_duration"             "3.0"
+            "regen_reduce"              "-40"
+            "duration"                  "4"
+            "duration_hex"              "1"
+        }
+    }
+    
+    "item_recipe_frostmorn"
+    {
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "BaseClass"              "item_datadriven"
+        "AbilityTextureName"        "item_recipe"
+        "ItemCost"                  "0"
+        "ItemRecipe"                "1"
+        "ID"                        "66290"
+        "ItemResult"                "item_frostmorn"
+        "ItemRequirements"
+        {
+            "01"    "item_skadi;item_sheepstick"
+        }
+    }
+    "item_recipe_mana_heart"
+    {
+        "BaseClass"              "item_datadriven"
+        "AbilityTextureName"        "recipe"
+        "Model"                     "models/props_gameplay/recipe.vmdl"
+        "ItemCost"                  "1200"
+        "ItemShopTags"              ""
+        "ItemRecipe"                "1"
+        "ItemResult"                "item_mana_heart"
+        "ItemRequirements"
+        {
+            "01" "item_mystic_staff;item_mana_booster"
+        }
+    }
+
+    "item_mana_heart"
+    {
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/mana_heart.lua"
+        "AbilityTextureName"            "items/mana_heart"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "ItemDisassembleRule"           "DOTA_ITEM_DISASSEMBLE_NEVER"
+
+        "AbilityValues"
+        {
+            "mana_regen_from_mana"          "1"
+            "bonus_intellect"               "45"
+            "bonus_mana"                    "750"
+        }
+    }
+    "item_recipe_mana_booster"
+    {
+        "BaseClass"              "item_datadriven"
+        "AbilityTextureName"        "item_recipe"
+        "ItemCost"                  "0"
+        "ItemRecipe"                "1"
+        "ItemResult"                "item_mana_booster"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "ItemRequirements"
+        {
+            "01"    "item_energy_booster;item_energy_booster;item_energy_booster"
+        }
+    }
+
+    "item_mana_booster"
+    {
+        "BaseClass"                 "item_lua"
+        "ScriptFile"                "items/booster"
+        "AbilityTextureName"        "items/mana_booster"
+        "AbilityBehavior"          "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "ItemCost"                  "2700"
+        "ItemDeclarations"          "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+
+        "AbilityValues"
+        {
+            "mana"              "750"
+        }
+    }
+    "item_recipe_ghoul"
+    {
+        "BaseClass"                     "item_datadriven"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "AbilityTextureName"            "item_recipe"
+        "ItemCost"                      "0"
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_ghoul"
+
+        "ItemRequirements"
+        {
+            "01"                        "item_armlet;item_mask_of_madness;item_voodoo_mask"
+        }
+    }
+
+    "item_ghoul"
+    {
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/ghoul"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_TOGGLE"
+        "Model"                         "models/props_gameplay/red_box.vmdl" 
+        "Effect"                        "particles/generic_gameplay/dropped_item.vpcf"
+        "AbilityTextureName"            "items/ghoul"
+        "ItemCost"                      "4950"
+        "AbilityCooldown"               "0"
+        "ItemInitialCharges"            "0"
+        "ItemDisplayCharges"            "1"
+        "ItemSellable"                  "1"
+
+        "AbilityValues"
+        {
+            "bonus_damage"          "30"
+            "bonus_attack_speed"    "30"
+            "bonus_armor"           "0"
+            "bonus_hp_regen"        "8"
+            "lifesteal"             "15"
+            "bonus_damage_active"           "40"
+            "movespeed_active"          "30"
+            "cast_point_active"     "15"
+            "bonus_str_active"              "30"
+            "lifesteal_active"  "15"
+            "magic_lifesteal_active"            "20"
+            "armor_active"      "-20"
+            "damage_per_second_active"              "150"
+            "bonus_attack_speed_active"             "80"
+            "damage_per_charge"         "1"
+            "lifesteal_per_charge"          "0.5"
+            "spell_lifesteal_per_charge"            "0.5"
+        }
+    }
+    "item_recipe_magical_rapier"
+    {
+        "BaseClass"                     "item_datadriven"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "AbilityTextureName"            "item_recipe"
+        "ItemCost"                      "2400"
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_magical_rapier"
+        "ItemRequirements"
+        {
+            "01"                        "item_relic"
+        }
+    }
+    
+    "item_magical_rapier"
+    {
+        "BaseClass"                             "item_lua"
+        "ScriptFile"                            "items/magical_rapier"
+        "AbilityBehavior"                       "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                    "items/magical_rapier"
+        "ItemShareability"                      "ITEM_NOT_SHAREABLE"
+        "ItemDisassembleRule"                   "DOTA_ITEM_DISASSEMBLE_NEVER"
+        "Model"                                 "models/magical_rapier.vmdl" 
+        "ItemShareability"                      "ITEM_NOT_SHAREABLE"
+        "ItemSellable"                          "0"
+        "ItemKillable"                          "0"
+        "ItemContributesToNetWorthWhenDropped"  "0"
+        "AllowedInBackpack"                     "0"
+        "IsTempestDoubleClonable"               "0"
+
+        "AbilityValues"
+        {
+            "spell_damage"                  "25"
+        }
+    }
+    "item_recipe_power_orb"
+    {
+        "BaseClass"                     "item_datadriven"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "AbilityTextureName"            "item_recipe"
+        "ItemCost"                      "0"
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_power_orb"
+        "ItemRequirements"
+        {
+            "01"                        "item_ultimate_orb;item_ultimate_orb;item_ultimate_orb;item_ultimate_orb;item_ultimate_orb"
+        }
+    }
+    
+    "item_power_orb"
+    {
+        "BaseClass"                         "item_lua"
+        "ScriptFile"                        "items/power_orb"
+        "AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "Model"                             "models/props_gameplay/red_box.vmdl" 
+        "Effect"                            "particles/generic_gameplay/dropped_item.vpcf"
+        "AbilityTextureName"                "items/power_orb"
+        "AbilityCooldown"                   "1"
+
+        "AbilityValues"
+        {
+            "bonus_attributes"              "65"
+            "unselect_attribute_pct"        "6"
+            "select_attribute_pct"          "10"
+        }
+    }
+    "item_recipe_banner_crusader"
+    {
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "ItemCost"                      "0"
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_banner_crusader"
+        "ItemRequirements"
+        {
+            "01"                        "item_crimson_guard;item_sphere"
+        }
+    }
+
+    "item_banner_crusader"
+    {
+        "BaseClass" "item_lua"
+        "AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "ScriptFile" "items/banner_crusader"
+        "AbilityTextureName"    "items/banner_crusader"
+        "AbilityCooldown" "40"
+        "AbilityCastRange"  "1200"
+        "AbilityValues"
+        {
+            "bonus_armor"           "6"
+            "bonus_stats"           "16"
+            "bonus_hp_regen"        "19"
+            "bonus_health"          "250"
+            "bonus_mana_regen"      "5"
+            "damage_block"          "125"
+            "damage_block_chance"   "60"
+            "bonus_armor_active"    "12"
+            "bonus_attack_speed"    "0"
+            "bonus_movespeed"       "0"
+            "radius"                "1200"
+        }
+    }
+    "item_recipe_aether_lupa"
+    {
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "ItemCost"                      "0"
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_aether_lupa"
+        "ItemRequirements"
+        {
+            "01"                        "item_aether_lens;item_null_talisman;item_null_talisman;item_bottle"
+        }
+    }
+    
+    "item_aether_lupa"
+    {
+        "BaseClass"                 "item_lua"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "ScriptFile"                "items/aether_lupa"
+        "AbilityTextureName"        "items/AetherLupa"
+        "ItemDisassembleRule"       "DOTA_ITEM_DISASSEMBLE_NEVER"
+        "AbilityCooldown"           "90"
+        "AbilityManaCost"           "0"
+        "ItemCost"                  "1000"
+        "ItemShopTags"              "regen;movespeed;magic"
+        "ItemQuality"               "rare"
+
+        "AbilityValues"
+        {
+            "bonus_int"                     "10"
+            "bonus_str"                     "4"
+            "bonus_agi"                     "4"
+            "bonus_mana_regen"              "2.5"
+            "bonus_mana"                    "6"
+            "castrange"                     "225"
+            "lupa_damage"                   "10"
+
+            "duration"                      "15"
+            "cd"                            "15"
+            "mana_spent"                    "30"
+        }
+    }
+    "item_recipe_stun_gun"
+    {
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+
+        "ItemCost"                      "1500"
+
+
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_stun_gun"
+        "ItemRequirements"
+        {
+            "01"                        "item_lesser_crit;item_echo_sabre;item_maelstrom"
+        }
+    }
+
+    "item_stun_gun"
+    {
+        "BaseClass"                     "item_lua"
+        "AbilityTextureName"            "items/stun_gun"
+        "AbilityCooldown"               "7"
+        "ScriptFile"                    "items/stun_gun.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus_damage"              "74"
+            "bonus_attack_speed"        "10"
+            "bonus_strength"            "15"
+            "bonus_int"                 "10"
+            "bonus_mana_regen"          "1.5"
+            "chance"                    "25"
+            "crit"                      "160"
+            "damage"                    "200"
+            "duration"                  "0.8"
+            "radius"                    "650"
+            "enemy_slow"                "-100"
+            "maximum_chance_tooltip"    "100"
+            "attribute_mult"            "0.5"   
+        }
+    }
+    "item_recipe_overheal_trank"
+    {
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "ItemCost"                      "0"
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_overheal_trank"
+        "ItemRequirements"
+        {
+            "01"                        "item_tranquil_boots;item_ring_of_regen;item_bottle;item_fluffy_hat"
+        }
+    }
+    
+    "item_overheal_trank"
+    {
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/tranquil"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityCastRange"              "550"
+        "AbilityTextureName"            "items/TrainquilHeal"
+        "ItemDisassembleRule"           "DOTA_ITEM_DISASSEMBLE_NEVER"
+        "AbilityCooldown"               "75"
+        "AbilityManaCost"               "60"
+        "ItemCost"                      "1000"
+        "ItemShopTags"                  "regen;movespeed;magic"
+        "ItemQuality"                   "rare"
+        "ItemAliases"                   "overheal;trank;"
+        "AbilitySharedCooldown"         "tranquil"
+
+        "AbilityValues"
+        {
+            "bonus_movement_speed"  "50"
+            "bonus_regen"       "7"
+            "duration"          "10"
+            "bonus_health"      "250"
+        }
+    }
+    "item_recipe_brain_burner"
+    {
+        "BaseClass"                     "item_datadriven"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "AbilityTextureName"            "item_recipe"
+        "ItemCost"                      "1000"
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_brain_burner"
+        "ItemRequirements"
+        {
+            "01"                        "item_diffusal_blade;item_hyperstone"
+        }
+    }
+    
+    "item_brain_burner"
+    {
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/brain_burner"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "Model"                         "models/props_gameplay/red_box.vmdl" 
+        "Effect"                        "particles/generic_gameplay/dropped_item.vpcf"
+        "AbilityTextureName"            "items/brain_burner"
+        "ItemCost"                      "6200"
+        "AbilityCooldown"               "50"
+        "AbilityManaCost"               "75"
+        "ItemQuality"                   "component"
+
+        "AbilityValues"
+        {
+            "bonus_attack_speed"    "80"
+            "bonus_agility"         "25"
+            "bonus_intellect"       "15"
+            "mana_burn"             "1.5"
+            "mana_burn_illusion"    "0.75"
+            "radius"                "750"
+            "mana_burn_active"      "20"
+            "active_damage"         "0.75"
+        }
+    }
+    "item_gamble_gold_ring"
+    {
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/gamble_gold_ring"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "Model"                         "models/props_gameplay/red_box.vmdl" 
+        "Effect"                        "particles/generic_gameplay/dropped_item.vpcf"
+        "AbilityTextureName"            "items/gamble_gold_ring"
+        "ItemCost"                      "2500"
+        "AbilityCooldown"               "50"
+        "AbilityManaCost"               "77"
+        "ItemQuality"                   "component"
+        "ItemIsNeutralActiveDrop"       "0"
+        "ItemKillable"                  "0"
+        "ItemPermanent"                 "1"
+        "ItemDroppable"                 "0"
+
+        "AbilityValues"
+        {
+            "int_min"               "-12"
+            "int_max"               "16"
+            "str_min"               "-12"
+            "str_max"               "16"
+            "agi_min"               "-12"
+            "agi_max"               "16"
+            "dmg_min"               "-30"
+            "dmg_max"               "40"
+            "attack_speed_min"      "-30"
+            "attack_speed_max"      "40"
+            "movespeed_min"         "-30"
+            "movespeed_max"         "40"
+            "armor_min"             "-3"
+            "armor_max"             "4"
+            "magresist_min"         "-6"
+            "magresist_max"         "8"
+            "health_min"            "-200"
+            "health_max"            "200"
+            "mana_min"              "-300"
+            "mana_max"              "300"
+            "hpregen_min"           "-9"
+            "hpregen_max"           "12"
+            "manaregen_min"         "-6"
+            "manaregen_max"         "8"
+            "magdmg_min"            "-6"
+            "magdmg_max"            "8"
+            "lifesteal"             "15"
+            "cooldown"              "5"
+            "evasion"               "15"
+            "all_stats"             "20"
+            "resist"                "15"
+            "incoming"              "10"
+            "cast_for_max"          "30"
+        }
+    }
+    "item_recipe_gamble_gold_ring_2"
+    {
+        "BaseClass"                     "item_datadriven"
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "AbilityTextureName"            "item_recipe"
+        "ItemCost"                      "2000"
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_gamble_gold_ring_2"
+        "ItemRequirements"
+        {
+            "01"                        "item_gamble_gold_ring"
+        }
+    }
+    "item_gamble_gold_ring_2"
+    {
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/gamble_gold_ring"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "Model"                         "models/props_gameplay/red_box.vmdl" 
+        "Effect"                        "particles/generic_gameplay/dropped_item.vpcf"
+        "AbilityTextureName"            "items/gamble_gold_ring_2"
+        "ItemCost"                      "6200"
+        "AbilityCooldown"               "50"
+        "AbilityManaCost"               "77"
+        "ItemQuality"                   "component"
+        "ItemIsNeutralActiveDrop"       "0"
+        "ItemKillable"                  "0"
+        "ItemPermanent"                 "1"
+        "ItemDroppable"                 "0"
+
+        "AbilityValues"
+        {
+            "int_min"               "-80"
+            "int_max"               "50"
+            "str_min"               "-80"
+            "str_max"               "50"
+            "agi_min"               "-80"
+            "agi_max"               "50"
+            "dmg_min"               "-160"
+            "dmg_max"               "80"
+            "attack_speed_min"      "-190"
+            "attack_speed_max"      "90"
+            "movespeed_min"         "-110"
+            "movespeed_max"         "90"
+            "armor_min"             "-18"
+            "armor_max"             "12"
+            "magresist_min"         "-40"
+            "magresist_max"         "25"
+            "health_min"            "-1600"
+            "health_max"            "600"
+            "mana_min"              "-1900"
+            "mana_max"              "900"
+            "hpregen_min"           "-50"
+            "hpregen_max"           "32"
+            "manaregen_min"         "-12"
+            "manaregen_max"         "16"
+            "magdmg_min"            "-50"
+            "magdmg_max"            "20"
+            "lifesteal"             "30"
+            "cooldown"              "10"
+            "evasion"               "30"
+            "all_stats"             "40"
+            "resist"                "30"
+            "incoming"              "20"
+            "cast_for_max"          "30"
+        }
+    }
+    "item_recipe_hand_of_midas_custom"
+    {
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "BaseClass"                  "item_datadriven"
+        "ItemCost"                      "550"
+        "ItemRecipe"                    "1"
+        "AbilityTextureName"            "item_recipe_hand_of_midas"
+        "ItemResult"                    "item_hand_of_midas_custom"
+        "ItemRequirements"
+        {
+            "01"                        "item_gloves"
+        }
+    }
+
+    "item_hand_of_midas_custom"
+    {
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_roscommidas"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "item_hand_of_midas"
+        "ItemShopTags"                  "stats;stat;shard"
+        "ItemQuality"                   "uncommon"
+        "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_TO_SPECTATORS"
+
+        "AbilityValues"
+        {
+            "passive_bonus"             "40"
+            "bonus_attackspeed"         "30"
+        }
+    }
+
+    "item_recipe_roscom_midas"
+    {
+        "Model"                         "models/props_gameplay/recipe.vmdl"
+        "BaseClass"                  "item_datadriven"
+        "AbilityTextureName"            "recipe"
+        "ItemCost"                      "0"
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_roscom_midas"
+        "ItemRequirements"
+        {
+            "01"                        "item_hand_of_midas_custom;item_crown"
+        }
+    }
+    
+    "item_roscom_midas"
+    {
+        "BaseClass"                     "item_lua"
+        "ScriptFile"                    "items/item_roscommidas"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityTextureName"            "Items/roscommidas"
+        "ItemShopTags"                  "stats;stat;shard"
+        "ItemQuality"                   "uncommon"
+        "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_TO_SPECTATORS"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NOT_ILLUSIONS | DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityCooldown"               "60"
+        "AbilityCastRange"              "600"
+
+        "AbilityValues"
+        {
+            "gold"                  "10"
+            "Attackspeed"           "40"
+            "atribute"              "4"
+            "gold_b"                "40"
+            "passive_bonus"         "60"
+        }
+    }
+}

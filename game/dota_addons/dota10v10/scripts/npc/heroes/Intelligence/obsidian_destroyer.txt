@@ -1,0 +1,92 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ability: Obsidian Destroyer
+    //=================================================================================================================
+    "obsidian_destroyer_arcane_orb"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "4 3 2 1 0"
+        "AbilityValues"
+        {
+            "mana_pool_damage_pct"
+            {
+                "value"                                      "9 10 11 12 13"
+            }
+            "mana_cost_percentage"                          "30"
+        }
+    }
+    "obsidian_destroyer_astral_imprisonment"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"             "20 18 16 14 12"
+            }
+            "prison_duration"
+            {
+                "value"             "2 2.5 3  3.5 4"
+            }
+            "damage"
+            {
+                "value"             "90 180 270 360 450"
+            }
+            "mana_capacity_steal"
+            {
+                "value"                                      "11 16 19 22 25"
+                "special_bonus_unique_outworld_devourer_2"  "+5"
+            }
+        }
+    }
+    "obsidian_destroyer_equilibrium"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "proc_chance"   "30"
+
+            "mana_restore"
+            {
+                "value"     "40"
+                "hero_levelup"  "+5"
+                "levelup_interval" "5"
+                "special_bonus_unique_outworld_devourer_flux_restore" "+5"
+            }
+
+            "mana_restore_attack"
+            {
+                "value"     "25"
+                "hero_levelup"  "+5"
+                "levelup_interval" "5"
+                "special_bonus_unique_outworld_devourer_flux_restore" "+5"
+            }
+        
+            "mana_as_ms"
+            {
+                "special_bonus_unique_outworld_devourer_3"  "=0.8"
+            }
+        }
+    }
+    "obsidian_destroyer_sanity_eclipse"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"                "150 140 130 120"
+        "AbilityManaCost"               "200 300 400 500"
+        "AbilityValues"
+        {
+            "base_damage"               "200 300 400 500"
+            "damage_multiplier"
+            {
+                "value"                 "0.85"
+                "special_bonus_unique_outworld_devourer_4" "+0.15"
+            }
+            "radius"
+            {
+                "value"         "450 525 600 675"
+                "affected_by_aoe_increase"  "1"
+            }
+        }
+    }
+}

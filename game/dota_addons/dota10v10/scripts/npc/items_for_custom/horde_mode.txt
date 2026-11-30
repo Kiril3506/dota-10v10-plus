@@ -1,0 +1,552 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Recipe: Astral Phylactery
+    //=================================================================================================================
+    "item_recipe_astral_phylactery"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20148"
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "item_recipe_aether_lens"
+        "Model"                         "models/props_gameplay/recipe.vmdl" 
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1225"  
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_astral_phylactery"
+        "ItemRequirements"
+        {
+            "01"                        "item_aether_lens;item_phylactery"
+        }
+    }
+    //=================================================================================================================
+    // Astral Phylactery
+    //=================================================================================================================
+    "item_astral_phylactery"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                                "20149"
+        "BaseClass"                         "item_lua"
+        "ScriptFile"                        "items/item_astral_phylactery"
+        "AbilityTextureName"                "item_astral_phylactery"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "ItemPermanent"                 "1"
+        "FightRecapLevel"               "1"
+
+        // Stats        
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "1.5"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "5900"
+        "ItemShopTags"                  "str;agi;int;mana_pool;health_pool;regen_mana;hard_to_tag"
+        "ItemQuality"                   "epic"
+        "ItemAliases"                   "astral phylactery;astral philactery"
+        "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_TO_SPECTATORS"
+        "ShouldBeSuggested"             "1"
+
+        // Special  
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_all_stats"       "8"
+            "bonus_health"          "200"
+            "bonus_mana"            "500"           
+            "bonus_mana_regen"      "3" 
+            "bonus_spell_damage"    "150"
+            "int_damage"            "75"
+            "root_duration"         "0.9"
+            "radius"                "325"
+            "cast_range_bonus"      "225"
+            "debuff_amp"            "0"
+        }
+    }
+    //=================================================================================================================
+    // Recipe: Ichor Blade
+    //=================================================================================================================
+    "item_recipe_ichor_blade"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20141"
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "item_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl" 
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "1150"  
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_ichor_blade"
+        "ItemRequirements"
+        {
+            "01"                        "item_demon_edge;item_hyperstone;item_javelin"
+        }
+    }
+
+    //=================================================================================================================
+    // Ichor Blade
+    //=================================================================================================================
+    "item_ichor_blade"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                                "20142"
+        "BaseClass"                         "item_lua"
+        "ScriptFile"                        "items/item_ichor_blade.lua"
+        "AbilityTextureName"                "item_ichor_blade"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "6450"
+        "ItemShopTags"                  "damage;attack_speed;hard_to_tag"
+        "ItemQuality"                   "epic"
+        "ItemAliases"                   "ichor blade"
+        "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+        "ShouldBeSuggested"             "1"
+        
+        // Special  
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_damage"          "45"
+            "bonus_attack_speed"    "60"
+            "proc_chance"           "30"
+            "damage_pct"            "35"
+        }
+    }
+    //=================================================================================================================
+    // Recipe: Celestial Slayer
+    //=================================================================================================================
+    "item_recipe_celestial_slayer"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20133"
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "item_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl" 
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "975"   
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_celestial_slayer"
+        "ItemRequirements"
+        {
+            "01"                        "item_nullifier;item_mage_slayer"
+        }
+    }
+
+    //=================================================================================================================
+    // Clestial Slayer -- Nullifier 2.0
+    //=================================================================================================================
+    "item_celestial_slayer"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                                "20132"
+        "BaseClass"                         "item_lua"
+        "ScriptFile"                        "items/item_celestial_slayer.lua"
+        "AbilityTextureName"                "item_celestial_slayer"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+        "FightRecapLevel"               "1"
+        
+        "AbilityCooldown"               "12.0"
+        "AbilityCastRange"              "900"
+        "AbilityManaCost"               "75"
+        
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "4725"
+        "ItemQuality"                   "epic"
+        "ItemAliases"                   "celestial slayer;clst;clstial"
+        "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+        "ShouldBeSuggested"             "1"
+        
+        // Special  
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_magical_armor"       "25"
+            "bonus_damage"              "95"
+            "bonus_attack_speed"        "25"
+            "bonus_intelligence"        "15"
+            "bonus_armor"               "12"
+            "bonus_regen"               "10"
+            "bonus_mana_regen"          "2"
+            "active_duration"           "6.0"
+            "projectile_speed"          "1100"
+            "active_return_pct"         "150"
+            "slow_pct"                  "80"
+            "slow_interval_duration"    "0.5"
+            "radius"                    "325"
+            "spell_amp_debuff"          "35"
+            "attack_dmg_debuff_pct"     "15"
+            "passive_duration"          "3"
+        }
+    }
+    //=================================================================================================================
+    // Recipe: Glimmerdark Shield
+    //=================================================================================================================
+    "item_recipe_glimmerdark_shield"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20040"
+        "BaseClass"                     "item_datadriven"
+        "AbilityTextureName"            "item_recipe"
+        "Model"                         "models/props_gameplay/recipe.vmdl" 
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                      "650"   
+        "ItemShopTags"                  ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                    "1"
+        "ItemResult"                    "item_glimmerdark_shield"
+        "ItemRequirements"
+        {
+            "01"                        "item_aeon_disk;item_platemail;item_cloak"
+        }
+    }
+
+    //=================================================================================================================
+    // Glimmerdark Shield
+    //=================================================================================================================
+    "item_glimmerdark_shield"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                                "20039"
+        "BaseClass"                         "item_lua"
+        "ScriptFile"                        "items/item_glimmerdark_shield.lua"
+        "AbilityTextureName"                "item_glimmerdark_shield"
+
+        "AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"             "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"             "DOTA_UNIT_TARGET_HERO"
+        "SpellDispellableType"              "SPELL_DISPELLABLE_YES"
+
+
+        // Stats        
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"                   "40"
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                          "5550"
+        "ItemShopTags"                      "hard_to_tag"
+        "ItemQuality"                       "epic"
+        "ItemAliases"                       "glimmerdark shield;gds;gs"
+        "ShouldBeInitiallySuggested"        "1"
+
+        // Special  
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_armor" "16"
+            "bonus_health" "375"
+            "bonus_mana" "425"
+            "bonus_magic_res" "20"
+            "health_threshold_pct" "70"
+            "status_resistance" "75"
+            "buff_duration" "3.5"
+            "damage_received" "-100"
+            "damage_reduction" "-60"
+            "hecatomb_duration" "10"
+            "hecatomb_sacrifice" "30"
+            "hecatomb_value" "200"
+        }
+    }
+    //=================================================================================================================
+    // Recipe: Boots of Intellect
+    //=================================================================================================================
+    "item_recipe_boots_of_intellect"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20059"
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"                "item_recipe"
+        "Model"                             "models/props_gameplay/recipe.vmdl" 
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                          "900"   
+        "ItemShopTags"                      ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                        "1"
+        "ItemResult"                        "item_boots_of_intellect"
+        "ItemRequirements"
+        {
+            "01"                            "item_boots_of_power;item_mystic_staff;item_null_talisman"
+        }
+    }
+
+    //=================================================================================================================
+    // Boots of Intellect
+    //=================================================================================================================
+    "item_boots_of_intellect"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20060"
+        "BaseClass"                         "item_lua"
+        "ScriptFile"                        "items/item_boots_of_intellect.lua"
+        "AbilityTextureName"                "intellect_boots"
+        "AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                          "6320"
+        "ItemShopTags"                      "attack_speed;move_speed;intellect"
+        "ItemQuality"                       "epic"
+        "ItemAliases"                       "boots of intelligence"
+        "ItemDeclarations"                  "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+
+        "AbilityCooldown"                   "40.0"
+        "AbilityManaCost"                   "80"
+
+        // Special  
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_movement_speed"      "65"
+            "bonus_agility"             "15"
+            "bonus_strength"            "15"
+            "bonus_intellect"           "60"
+            "bonus_attack_speed"        "25"
+            "bonus_mana_regen"          "4"
+            "active_radius"             "1200"
+            "active_magic_resistance"   "15"
+            "active_stat_resist"        "10"
+            "active_max_mana_regen"     "2"
+            "active_duration"           "6"
+        }
+    }
+
+    //=================================================================================================================
+    // Recipe: Boots of Strength
+    //=================================================================================================================
+    "item_recipe_boots_of_strength"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20061"
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"                "item_recipe"
+        "Model"                             "models/props_gameplay/recipe.vmdl" 
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                          "900"   
+        "ItemShopTags"                      ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                        "1"
+        "ItemResult"                        "item_boots_of_strength"
+        "ItemRequirements"
+        {
+            "01"                            "item_boots_of_power;item_reaver;item_bracer"
+        }
+    }
+
+    //=================================================================================================================
+    // Boots of Strength
+    //=================================================================================================================
+    "item_boots_of_strength"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20062"
+        "BaseClass"                         "item_lua"
+        "ScriptFile"                        "items/item_boots_of_strength.lua"
+        "AbilityTextureName"                "strength_boots"
+        "AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                          "6320"
+        "ItemShopTags"                      "attack_speed;move_speed;strength"
+        "ItemQuality"                       "epic"
+        "ItemAliases"                       "boots of strength"
+        "ItemDeclarations"                  "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+
+        "AbilityCooldown"                   "40.0"
+        "AbilityManaCost"                   "80"
+
+        // Special  
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_movement_speed"      "65"
+            "bonus_agility"             "15"
+            "bonus_strength"            "60"
+            "bonus_intellect"           "15"
+            "bonus_attack_speed"        "25"
+            "bonus_hp_regen"            "10"
+            "active_strength"           "25"
+            "active_regen"              "3"
+            "active_stat_resist"        "20"
+            "active_duration"           "6"
+        }
+    }
+
+    //=================================================================================================================
+    // Recipe: Boots of Agility
+    //=================================================================================================================
+    "item_recipe_boots_of_agility"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20063"
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"                "item_recipe"
+        "Model"                             "models/props_gameplay/recipe.vmdl" 
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                          "900"   
+        "ItemShopTags"                      ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                        "1"
+        "ItemResult"                        "item_boots_of_agility"
+        "ItemRequirements"
+        {
+            "01"                            "item_boots_of_power;item_eagle;item_wraith_band"
+        }
+    }
+
+    //=================================================================================================================
+    // Boots of Agility
+    //=================================================================================================================
+    "item_boots_of_agility"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20064"
+        "BaseClass"                         "item_lua"
+        "ScriptFile"                        "items/item_boots_of_agility.lua"
+        "AbilityTextureName"                "agility_boots"
+        "AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                          "6320"
+        "ItemShopTags"                      "attack_speed;move_speed;agility;armor"
+        "ItemQuality"                       "epic"
+        "ItemAliases"                       "boots of agility"
+        "ItemDeclarations"                  "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+
+        "AbilityCooldown"                   "40.0"
+        "AbilityManaCost"                   "80"
+
+        // Special  
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_movement_speed"      "65"
+            "bonus_agility"             "60"
+            "bonus_strength"            "15"
+            "bonus_intellect"           "15"
+            "bonus_attack_speed"        "50"
+            "bonus_armor"               "10"
+            "active_armor"              "15"
+            "active_evasion"            "25"
+            "active_move_speed"         "25"
+            "active_duration"           "6"
+        }
+    }
+
+    //=================================================================================================================
+    // Recipe: Boots of Power
+    //=================================================================================================================
+    "item_recipe_boots_of_power"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20065"
+        "BaseClass"                         "item_datadriven"
+        "AbilityTextureName"                "item_recipe"
+        "Model"                             "models/props_gameplay/recipe.vmdl" 
+
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                          "0" 
+        "ItemShopTags"                      ""
+
+        // Recipe
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemRecipe"                        "1"
+        "ItemResult"                        "item_boots_of_power"
+        "ItemRequirements"
+        {
+            "01"                            "item_power_treads;item_crown;item_crown"
+        }
+    }
+
+    //=================================================================================================================
+    // Boots of Power
+    //=================================================================================================================
+    "item_boots_of_power"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20066"
+        "BaseClass"                         "item_lua"
+        "ScriptFile"                        "items/item_boots_of_power.lua"
+        "AbilityTextureName"                "power_boots"
+        "AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        
+        // Item Info
+        //-------------------------------------------------------------------------------------------------------------
+        "ItemCost"                          "2300"
+        "ItemShopTags"                      "attack_speed;move_speed;int;agi;str"
+        "ItemQuality"                       "rare"
+        "ItemAliases"                       "boots of power"
+        "ItemDeclarations"                  "DECLARE_PURCHASES_TO_SPECTATORS"
+
+        // Special  
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_movement_speed" "60"
+            "bonus_all_stats" "12"
+            "bonus_attack_speed" "25"
+        }
+    }
+}

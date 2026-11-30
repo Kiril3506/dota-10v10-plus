@@ -1,0 +1,108 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Ursa
+    //=================================================================================================================
+    "ursa_earthshock"
+    {
+        "MaxLevel" "5"
+        "AbilityDamage"                 "75 125 175 225 275"
+        "AbilityValues"
+        {
+            "movement_slow"             "-22 -28 -34 -40 -50"
+            "shard_enrage_duration"
+            {
+                "special_bonus_shard"               "1.2"
+            }
+            "fury_swipe_stacks_on_hit"
+            {
+                "special_bonus_unique_ursa_earthshock_furyswipes"           "+4"
+            }
+            "AbilityCooldown"
+            {
+                "value"             "13 12 11 10 9"
+                "special_bonus_unique_ursa_3"   "=0.25"
+            }
+            "AbilityCharges"
+            {
+                "value" "0"
+                "special_bonus_unique_ursa_3"   "+2"
+            }
+            "AbilityChargeRestoreTime"
+            {
+                "value"             "13 12 11 10 9"
+            }
+        }
+    }
+    "ursa_overpower"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "12 11 10 9 8"
+        "AbilityManaCost"               "20 30 40 50 60"
+        "AbilityValues"
+        {
+            "max_attacks"
+            {
+                "value"         "3 5 7 9 11"
+                "special_bonus_unique_ursa_7" "+6"
+            }
+        }
+    }
+    "ursa_fury_swipes"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "bonus_reset_time"
+            {
+                "value"                     "8 12 16 20 24"
+            }
+            "damage_per_stack"
+            {
+                "value"                 "13 21 29 37 45"
+                "special_bonus_unique_ursa" "+15"
+            }
+        }
+    }
+    "ursa_enrage"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "60 50 40 30"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"                  "60 50 40 30"
+                "special_bonus_scepter" "=30 =26 =22 =18"
+            }
+            "damage_reduction"          "55"
+            "status_resistance"
+            {
+                "value"                         "60"
+                "special_bonus_unique_ursa_8"           "+35"
+            }
+            "duration"
+            {
+                "value"                         "4.25 4.5 4.75 5.0"
+            }
+            "damage_increase"
+            {
+                "value"                                 "0"
+                "special_bonus_facet_ursa_grudge_bearer"    "=1"
+            }
+            "damage_increase_duration"
+            {
+                "value"                                 "0"
+                "special_bonus_facet_ursa_grudge_bearer"    "=1"
+            }
+        }
+    }
+    "ursa_bear_down"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "debuff_amp"                 "20 25 30 35 40"
+        }
+    }
+}

@@ -1,0 +1,98 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ability: Oracle
+    //=================================================================================================================
+    "oracle_fortunes_end"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "14 12 10 8 6"
+        "AbilityManaCost"               "100 110 120 130 140"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value" "100 160 220 280 340"
+            }
+        }
+    }
+    "oracle_fates_edict"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "18 16 14 12 10"
+        "AbilityManaCost"               "80 90 100 110 120"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value" "3.5 4.0 4.5 5.0 5.5"
+            }
+        }
+    }
+    "oracle_purifying_flames"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "damage" "90 180 270 360 450"
+            "heal_per_second" "15 25 35 45 55"
+            "total_heal_tooltip" "150 250 350 450 550"
+        }
+    }
+    "oracle_false_promise"
+    {
+        "MaxLevel" "4"
+        "AbilityCastRange" "700  800 900 1000"
+        "AbilityManaCost" "100 150 200 250"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value" "7 8 9 10"
+                "special_bonus_unique_oracle" "+1.5"
+            }
+            "AbilityCooldown"
+            {
+                "value" "90 80 70 60"
+            }
+            "bonus_armor"
+            {
+                "special_bonus_unique_oracle_9" "+30"
+            }
+            "heal_amp_pct"
+            {
+                "value" "100 125 150 175"
+            }
+        }
+    }
+    "oracle_rain_of_destiny"
+    {
+        "AbilityCooldown" "30"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value" "1050"
+            }
+            "damage"
+            {
+                "value" "120"
+            }
+            "heal_amp" "50"
+        }
+    }
+    "oracle_clairvoyant_curse"
+    {
+        "AbilityValues"
+        {
+            "spell_amplification" "2.0"
+        }
+    }
+    "oracle_clairvoyant_cure"
+    {
+        "AbilityValues"
+        {
+            "heal_amplification" "1.5"
+        }
+    }
+}

@@ -1,0 +1,248 @@
+"DOTAAbilities"
+{   
+    //=================================================================================================================
+    // Феликс
+    //=================================================================================================================
+
+    "Felix_WaterStream"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/felix.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES" 
+        "AbilityTextureName"            "felix/WaterStream"
+        "AbilityCastRange"              "700"
+        "AbilityCooldown"               "12 11 10 9"
+        "AbilityManaCost"               "100 125 150 175"
+        "HasScepterUpgrade"             "1"
+
+        "AbilityValues"
+        {
+            "heal"                  
+            {
+                "value"                             "125 225 325 425"
+                "special_bonus_unique_felix_4"      "+320"
+            }
+            "damage"                
+            {
+                "value"                             "120 165 210 255"
+                "special_bonus_unique_felix_4"      "+170"
+            }
+            "radius"                "700"
+            "intellect_perc"        "50%"
+            "scepter_cooldown"      "5"
+        }
+    }
+
+    "Felix_ItsATrap"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/felix.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES_STRONG"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES" 
+        "AbilityTextureName"            "felix/ItsATrap"
+        "HasShardUpgrade"               "1"
+        "AbilityCastRange"              "500"
+        "AbilityCooldown"               "22 20 18 16"
+        "AbilityManaCost"               "100 140 180 220"
+
+        "AbilityValues"
+        {
+            "stun_duration"                            
+            {
+                "value"                             "2 2.4 2.8 3.2"
+                "special_bonus_unique_felix_3"      "+0.5"
+            }
+            "resist_minus"                            
+            {
+                "value"                             "-10 -15 -20 -25"
+                "special_bonus_unique_felix_1"      "-10"
+            }
+            "radius"                    "200"
+            "scepter_cd"                "22 20 18 16"
+            "stun_duration_scepter"     "1.8 1.95 2.1 2.25"
+        }
+    }
+
+    "Felix_NyashaCat"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/felix.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES" 
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "felix/NyashaCat"
+        "AbilityCooldown"               "30"
+
+        "AbilityValues"
+        {
+            "bonus_attribute"       "4 6 8 10"
+            "base_attribute"        "3 4 5 6"
+            "intellect_math"        "40"
+
+            "heal_lose"            
+            {
+                "value"                             "-8 -12 -16 -20"
+                "special_bonus_unique_felix_6"      "-10"
+            }
+            "intellect_math_2"      "25"
+
+
+            "heal_regeneration"     "4 8 12 16"
+            "mana_regeneration"     "2.5 5 7.5 10"
+
+            "duration"              "10"
+
+            "bonus_heal"            "6 12 18 24"
+            "intellect_math_3"      "15"
+
+            "mana"                  "5 10 15 20"
+        }
+    }
+
+    "Felix_WaterShield"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/felix.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityTextureName"            "felix/WaterShield"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityCooldown"               "70"
+        "AbilityManaCost"               "200 175 150"
+
+        "AbilityValues"
+        {
+            "resistance"                "85"
+            "duration"                  "5 6.5 8"
+            "radius"                    "400"
+        }
+    }
+
+    "Felix_water_block"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/felix.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES" 
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "AbilityTextureName"            "felix/WaterBlock"
+        "AbilityCooldown"               "20"
+        "AbilityManaCost"               "75"
+        "MaxLevel"                      "1"
+
+        "AbilityValues"
+        {
+            "radius"                "1100"
+            "duration"              "7"
+            "base_dmg"              "100"
+            "perc_dmg"              "3.5"
+        }
+    }
+
+    "special_bonus_birzha_felix_1"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-10"   
+        }
+    }
+
+    "special_bonus_birzha_felix_2"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-4"        
+        }
+    }   
+    "special_bonus_birzha_felix_3"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0.5"   
+        }
+    }
+    "special_bonus_birzha_felix_4"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "75"
+        }
+    }
+    "special_bonus_birzha_felix_5"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0"
+        }
+    }
+    "special_bonus_birzha_felix_6"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-10"               
+        }
+    }
+    "special_bonus_birzha_felix_7"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0"         
+        }
+    }
+    "special_bonus_birzha_felix_8"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0" 
+        }
+    }
+}

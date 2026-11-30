@@ -1,0 +1,108 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Grimstroke
+    //=================================================================================================================
+    "grimstroke_dark_artistry"
+    {
+        "MaxLevel"                      "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCooldown"               "13 11 9 7 5"
+        "AbilityManaCost"               "100 110 120 130 140"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"     "100 180 260 340 420"
+            }
+            "bonus_damage_per_hero"
+            {
+                "value"     "20 40 60 80 100"
+            }
+            "bonus_damage_per_creep"
+            {
+                "value"     "10 20 30 40 50"
+            }
+            "movement_slow_pct"     "50 60 70 80 90"
+            "AbilityCastRange"
+            {
+                "value"                                 "1800"
+            }
+            "projectile_speed"
+            {
+                "value"                     "2400"
+            }
+        }
+    }
+    "grimstroke_ink_creature"
+    {
+        "MaxLevel"                        "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCooldown"               "36 30 24 18 12"
+        "AbilityManaCost"               "80 100 120 140 160"
+        "AbilityValues"
+        {
+            "destroy_attacks"
+            {
+                "value"         "6 6 9 9 12"
+            }
+            "damage_per_second"
+            {
+                "value"          "10 20 30 40 50"
+            }
+            "pop_damage"                "120 200 280 360 440"
+        }
+    }
+    "grimstroke_spirit_walk"
+    {
+        "MaxLevel"                        "5"
+        "AbilityCooldown"               "27 24 21 18 15"
+        "AbilityCastRange"              "500 600 700 800 900"
+        "AbilityManaCost"               "120 130 140 150 160"
+        "AbilityValues"
+        {
+                "max_damage"
+                {
+                    "value"     "180 270 360 450 540"
+                }
+                "max_stun"              "1.6 2.0 2.4 2.8 3.2"
+                "damage_per_tick"       "12 18 24 30 36"
+                "tick_dps_tooltip"      "60 90 120 150 180"
+        }
+    }
+    "grimstroke_dark_portrait"
+    {
+        "AbilityCooldown"               "60"
+        "AbilityValues"
+        {
+            "images_take_damage_percent"
+            {
+                "value" "200"
+            }
+            "images_take_damage_percent_tooltip"
+            {
+                "value" "300"
+            }
+            "images_movespeed_bonus"
+            {
+                "value" "50"
+            }
+        }
+    }
+    "grimstroke_soul_chain"
+    {
+        "MaxLevel"                      "4"
+        "AbilityCooldown"                "70 65 60 55"
+        "AbilityCastRange"              "700 800 900 1000"
+        "AbilityManaCost"               "150 200 250 300"
+        "AbilityValues"
+        {
+            "chain_duration"        "6.0 8.0 10.0  12.0"
+            "bonus_reflected_spell_damage"
+            {
+                "value"                         "0"
+                "special_bonus_unique_grimstroke_soul_chain_reflect_damage"     "+50.0"
+            }
+        }
+    }
+}

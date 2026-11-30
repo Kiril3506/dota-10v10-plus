@@ -1,0 +1,33 @@
+"invoker_power_word_lua"
+{
+    // General
+    "BaseClass"              "ability_lua"
+    "ScriptFile"             "abilities/invoker/invoker_power_word_lua/invoker_power_word_lua.lua"
+    "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+    "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_BOTH"
+    "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    "AbilityUnitTargetFlags" "DOTA_UNIT_TARGET_FLAG_NOT_SELF"
+    "SpellImmunityType"      "SPELL_IMMUNITY_ENEMIES_NO"
+    "SpellDispellableType"   "SPELL_DISPELLABLE_YES"
+    "MaxLevel"               "1"
+    "AbilityUnitDamageType"  "DAMAGE_TYPE_NONE"
+    "AbilityCastRange"       "600"
+    "AbilityCastPoint"       "0.3"
+    "AbilityCooldown"        "30"
+    "AbilityManaCost"        "200"
+    "AbilityTextureName"     "witch_doctor_maledict"
+    "AbilityValues"
+    {
+        "armor_bonus"
+        {
+            "value"     "5 6 7 8 9 10 11 12"
+            "levelkey"  "quaslevel"
+        }
+        "magresist_bonus_pct"
+        {
+            "value" "8 9 10 11 12 13 14 15"
+            "levelkey" "quaslevel"
+        }
+        "duration"         "25"
+    }
+}

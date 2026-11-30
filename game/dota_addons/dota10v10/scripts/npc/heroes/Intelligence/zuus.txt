@@ -1,0 +1,80 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ability: Zuus
+    //=================================================================================================================
+    "zuus_heavenly_jump"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"                   "50 60 70 80 90"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                 "50 100 150 200 250" 
+                "CalculateSpellDamageTooltip"   "1"
+            }
+            "hop_distance"              "375 450 525 600 675"
+            "range"
+            {
+                "value"     "700 800 900 1000 1100"
+                "affected_by_aoe_increase"  "1"
+            }
+            "AbilityCooldown"
+            {
+                "value"             "20 18 16 14 12"
+                "special_bonus_unique_zeus_jump_cooldown"   "-4"
+            }
+        }
+    }
+    "zuus_arc_lightning"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "75 80 85 90 95"
+        "AbilityValues"
+        {
+            "arc_damage"
+            {
+                "value"         "110 150 190 230 270"
+                "special_bonus_unique_zeus_2"   "+90"   
+            }
+            "jump_count"            "5 7 9 11 13"
+        }
+    }
+    "zuus_lightning_bolt"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCastRange"              "700 750 800 850 900"
+        "AbilityManaCost"               "120 125 130 135 140"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"             "150 225 300 375 450"
+            }
+            "sight_duration"        "4" // 5
+        }
+    }
+    "zuus_thundergods_wrath"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "120 110 100 90"
+        "AbilityManaCost"               "300 400 500 600"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                         "300 475 650 825"
+                "special_bonus_unique_zeus_4"       "+175"  
+            }
+            "grow_kill_amp"
+            {
+                "value"                     "25" 
+            }
+        }
+    }
+    "zuus_static_field"
+    {
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI"
+    }
+}

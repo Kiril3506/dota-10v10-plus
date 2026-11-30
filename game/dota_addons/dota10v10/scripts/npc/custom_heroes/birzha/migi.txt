@@ -1,0 +1,274 @@
+"DOTAAbilities"
+{   
+    //=================================================================================================================
+    // Миги
+    //=================================================================================================================
+
+    "migi_inside"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/migi/migi_inside"
+        "AbilityTextureName"            "migi/inside"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityCooldown"               "20 18 16 14"
+        "AbilityManaCost"               "40"
+        "AbilityCastRange"              "800"
+        "HasShardUpgrade"               "1"
+
+        "AbilityValues"
+        {
+            "bonus_damage"              "20 25 30 35"
+            "bonus_magic_amplify"       "30 45 60 75"
+            "armor_percent"             "50"
+
+            "enemy_move_slow"           "-5 -7.5 -10 -12.5"
+        }
+    }
+
+    "migi_consume"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/migi/migi_inside"
+        "AbilityTextureName"            "migi/inside"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+        "MaxLevel"                      "4"
+
+        "AbilityValues"
+        {
+            "bonus_damage"              "20 25 30 35"
+            "bonus_magic_amplify"       "30 45 60 75"
+            "armor_percent"             "50"
+
+            "enemy_move_slow"           "-5 -7.5 -10 -12.5"
+        }
+    }
+
+    "migi_bubble"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/migi/migi_bubble"
+        "AbilityTextureName"            "migi/bubble"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityCooldown"               "20 18 16 14"
+    }
+
+    "migi_speed"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/migi/migi_speed"
+        "AbilityTextureName"            "migi/speed"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityCooldown"               "30"
+
+        "AbilityValues"
+        {
+            "movespeed"                 "5 7.5 10 12.5"
+            "evasion"       
+            {
+                "value"                 "5 7.5 10 12.5"
+                "LinkedSpecialBonus"    "special_bonus_birzha_migi_1"
+            }
+            "push_duration"             "4.0"  // Сколько времени Миги будет толкать союзника
+            "push_speed"                "800"  // Скорость перемещения (как при ходьбе)
+        }
+    }
+
+    "migi_mutation"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/migi/migi_mutation"
+        "AbilityTextureName"            "migi/mutation"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+
+        "AbilityValues"
+        {
+            "bonus_health"              "250 500 750"
+            "bonus_damage"              "50 75 100"
+            "bonus_hp_regen"            "10 20 30"
+            "bonus_amplify"             "10 17.5 25"
+        }
+    }
+
+    "migi_death"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/migi/migi_death"
+        "AbilityTextureName"            "migi/death"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "MaxLevel"                      "1"
+
+        "AbilityValues"
+        {
+            "effect_resistance"         "300"
+        }
+    }
+
+    "migi_aghanim_ability"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/migi/migi_aghanim_ability"
+        "AbilityTextureName"            "migi/aghanim"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "MaxLevel"                      "1"
+        "IsGrantedByScepter"            "1"
+        "HasScepterUpgrade"             "1"
+
+        "AbilityValues"
+        {
+            "base_damage"               "5"
+            "perc_damage"               "10"
+        }
+    }
+
+    "migi_exit"
+    {
+        // Общие настройки
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/migi/migi_inside" // Убедитесь, что путь верный
+        "AbilityTextureName"            "life_stealer_consume"      // Иконка (можно сменить на свою)
+        "MaxLevel"                      "1"
+        
+        // Поведение: Мгновенное использование, скрыта по умолчанию
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+        
+        // Манакост и Кулдаун (обычно 0 для выхода)
+        "AbilityCastPoint"              "0.0"
+        "AbilityCooldown"               "1.0"
+        "AbilityManaCost"               "0"
+
+        // Описание для всплывающей подсказки
+        "AbilityValues"
+        {
+            "dummy" "0"
+        }
+    }
+    "parasite"
+    {
+        // Общие настройки
+        "BaseClass"                     "ability_lua"
+        "AbilityTextureName"            "life_stealer_consume"      // Иконка (можно сменить на свою)
+        "MaxLevel"                      "1"
+
+        // Описание для всплывающей подсказки
+        "AbilityValues"
+        {
+            "dummy" "0"
+        }
+    }
+
+    "control"
+    {
+        // Общие настройки
+        "BaseClass"                     "ability_lua"
+        "MaxLevel"                      "1"
+
+        // Описание для всплывающей подсказки
+        "AbilityValues"
+        {
+            "dummy" "0"
+        }
+    }
+
+    "special_bonus_birzha_migi_1"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "7.5"           
+        }
+    }
+    "special_bonus_birzha_migi_2"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-2"            
+        }
+    }
+    "special_bonus_birzha_migi_3"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0"         
+        }
+    }
+    "special_bonus_birzha_migi_4"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "75"            
+        }
+    }
+    "special_bonus_birzha_migi_5"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "30"            
+        }
+    }
+    "special_bonus_birzha_migi_6"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "25"            
+        }
+    }
+    "special_bonus_birzha_migi_7"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0"         
+        }
+    }
+    "special_bonus_birzha_migi_8"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "20"            
+        }
+    }
+}

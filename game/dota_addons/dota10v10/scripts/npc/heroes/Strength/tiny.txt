@@ -1,0 +1,124 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Tiny
+    //=================================================================================================================
+    "tiny_avalanche"
+    {
+        "AbilityValues"
+        {
+                "AbilityCastRange"
+                {
+                    "special_bonus_unique_tiny_4" "+400"
+                }
+                "avalanche_damage"
+                {
+                    "value"             "120 240 360 480"
+                    "special_bonus_unique_tiny"         "+220" 
+                }
+        }
+    }
+    "tiny_toss"
+    {
+        "MaxLevel" "5"
+        "AbilityCastRange"              "800 900 1000 1100 1200"
+        "AbilityCooldown"               "18 16 14 12 10"
+        "AbilityManaCost"               "110 125 140 155 170"
+        "AbilityValues"
+        {
+            "duration"              "0.8"
+            "toss_damage"
+            {
+                "value"             "90 120 180 220 280"
+            }
+            "radius"
+            {
+                "value"     "275"
+                "special_bonus_facet_tiny_crash_landing"                "=700" 
+            }
+            "land_movement_slow"
+            {
+                "value"                     "0"
+                "special_bonus_facet_tiny_crash_landing"                "40 50 60 70 80"
+            }
+            "land_attack_slow"
+            {
+                "value"                     "0"
+                "special_bonus_facet_tiny_crash_landing"                "30 50 70 90 110"
+            }
+            "bonus_land_damage_pct"
+            {
+                "value"                     "0"
+                "special_bonus_facet_tiny_crash_landing"                "40"
+            }
+        }
+    }
+    "tiny_tree_grab"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "16 15 14 13 12"
+        "AbilityValues"
+        {
+            "attack_count"
+            {
+                "value"                 "10 15 20 25 30"
+            }
+            "bonus_damage"
+            {
+                "value"                         "10 20 30 40 50"
+            }
+            "bonus_damage_buildings"
+            {
+                "value"                         "20 30 40 50 60"
+            }
+            "splash_pct"                "60 70 80 90 100"
+        }
+    }
+    "tiny_tree_channel"
+    {
+        "AbilityCastRange"              "1500"
+        "AbilityValues"
+        {
+            "speed"     "1200.0"    
+            "range"     "1500"
+        }
+    }
+    "tiny_grow"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+                "bonus_armor"               "10 20 30 40"
+                "bonus_damage"
+                {
+                    "value"                 "110 220 330 440"
+                }
+                "attack_speed_reduction"
+                {
+                    "value"     "-20"
+                    "special_bonus_unique_tiny_6" "+10"
+                }
+                "toss_bonus_damage"
+                {
+                    "value"                 "100 200 300 350"
+                }
+                "move_speed"        "30 60 90 120"
+        }
+    }
+    "tiny_craggy_exterior"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "damage_reduction_per_stack"                    "2 3 4 5 6"
+        }
+    }
+    "tiny_insurmountable"
+    {
+        "AbilityValues"
+        {
+            "str_to_slow_resist_pct"            "12"
+            "str_to_status_resist_pct"          "8"
+        }
+    }
+}

@@ -1,0 +1,84 @@
+"DOTAAbilities"
+{  
+    "lion_impale"
+    {
+        "MaxLevel"                      "5"
+        "AbilityManaCost"               "90 110 130 150 170"
+        "AbilityValues"
+        {
+            "AbilityCooldown"   "14 13 12 11 10"
+            "AbilityCastRange"
+            {
+                "value"         "750"
+                "special_bonus_unique_lion_2"   "+600"
+            }
+            "damage"
+            {
+                "value"         "105 170 235 300 365"
+                "special_bonus_unique_lion_3"   "+130"
+            }
+            "duration"          "1.3 1.6 1.9 2.2 2.5"
+        }
+    }
+    "lion_voodoo"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCastRange"              "750" 
+        "AbilityManaCost"               "100 125 150 175 200"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"             "20 18 16 14 12"
+                "special_bonus_unique_lion_5"   "-4"
+            }
+            "duration"                  "2 2.4 2.8 3.2 3.6"
+        }
+    }
+    "lion_mana_drain"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCooldown"               "14 12 8 6 4"
+        "AbilityValues"
+        {
+                "mana_per_second"
+                {
+                    "value"     "20 30 40 50 70"
+                }
+                "movespeed"
+                {
+                    "value"             "15 20 25 30 35"
+                    "special_bonus_unique_lion_6"   "+15"
+                }
+        }
+    }
+    "lion_finger_of_death"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "100.0 80.0 60.0 40.0"
+        "AbilityManaCost"               "200 400 600 800"
+
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"     "700 900 1000 1100"
+                "special_bonus_scepter"     "+200"
+            }
+            "grace_period"              "5"
+            "cooldown_scepter"
+            {
+                "special_bonus_scepter" "50.0 40.0 30.0 20.0"
+            }
+        }
+    }
+    "lion_to_hell_and_back"
+    {
+        "AbilityValues"
+        {
+            "duration"                  "150" 
+            "spell_amp"                 "40"   
+            "debuff_amp"                "30"   
+        }
+    }
+}

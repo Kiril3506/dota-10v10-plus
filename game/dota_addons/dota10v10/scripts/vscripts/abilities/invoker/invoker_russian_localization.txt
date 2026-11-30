@@ -1,0 +1,192 @@
+"lang"
+{
+    "Language" "Russian"
+    "Tokens"
+    {
+        // Quas
+        "DOTA_Tooltip_ability_invoker_quas_lua" "Quas"
+        "DOTA_Tooltip_ability_invoker_quas_lua_Description" "Позволяет управлять стихией льда. Каждая сфера Quas дарует постоянный бонус к восстановлению здоровья."
+        "DOTA_Tooltip_ability_invoker_quas_lua_health_regen_per_instance" "РЕГЕНЕРАЦИЯ ЗДОРОВЬЯ ЗА СФЕРУ:"
+
+        // Wex
+        "DOTA_Tooltip_ability_invoker_wex_lua" "Wex"
+        "DOTA_Tooltip_ability_invoker_wex_lua_Description" "Позволяет управлять стихией молнии. Каждая сфера Wex дарует постоянный бонус к скорости атаки и передвижения."
+        "DOTA_Tooltip_ability_invoker_wex_lua_attack_speed_per_instance" "СКОРОСТЬ АТАКИ ЗА СФЕРУ:"
+        "DOTA_Tooltip_ability_invoker_wex_lua_move_speed_per_instance" "СКОРОСТЬ ПЕРЕДВИЖЕНИЯ ЗА СФЕРУ (%):"
+
+        // Exort
+        "DOTA_Tooltip_ability_invoker_exort_lua" "Exort"
+        "DOTA_Tooltip_ability_invoker_exort_lua_Description" "Позволяет управлять стихией огня. Каждая сфера Exort дарует постоянный бонус к урону от атак."
+        "DOTA_Tooltip_ability_invoker_exort_lua_bonus_damage_per_instance" "УРОН ЗА СФЕРУ:"
+
+        // Invoke
+        "DOTA_Tooltip_ability_invoker_invoke_lua" "Invoke"
+        "DOTA_Tooltip_ability_invoker_invoke_lua_Description" "Комбинирует сущности стихий, чтобы сотворить новое заклинание. Тип заклинания зависит от сущностей, которые были скомбинированы."
+        "DOTA_Tooltip_ability_invoker_invoke_lua_cooldown_scepter" "ПЕРЕЗАРЯДКА С AGHANIM'S SCEPTER:"
+        "DOTA_Tooltip_ability_invoker_invoke_lua_max_invoked_spells" "МАКСИМУМ ЗАКЛИНАНИЙ:"
+
+        // Cold Snap
+        "DOTA_Tooltip_ability_invoker_cold_snap_lua" "Cold Snap"
+        "DOTA_Tooltip_ability_invoker_cold_snap_lua_Description" "Invoker забирает тепло у врага, нанося ему урон и ненадолго замораживая. Любой последующий урон в этом состоянии заморозит врага снова, нанося дополнительный урон."
+        "DOTA_Tooltip_ability_invoker_cold_snap_lua_duration" "ДЛИТЕЛЬНОСТЬ:"
+        "DOTA_Tooltip_ability_invoker_cold_snap_lua_freeze_duration" "ДЛИТЕЛЬНОСТЬ ЗАМОРОЗКИ:"
+        "DOTA_Tooltip_ability_invoker_cold_snap_lua_freeze_cooldown" "ПЕРЕЗАРЯДКА ЗАМОРОЗКИ:"
+        "DOTA_Tooltip_ability_invoker_cold_snap_lua_freeze_damage" "УРОН ОТ ЗАМОРОЗКИ:"
+        "DOTA_Tooltip_ability_invoker_cold_snap_lua_damage_trigger" "ПОРОГ УРОНА ДЛЯ СРАБАТЫВАНИЯ:"
+
+        // Ghost Walk
+        "DOTA_Tooltip_ability_invoker_ghost_walk_lua" "Ghost Walk"
+        "DOTA_Tooltip_ability_invoker_ghost_walk_lua_Description" "Invoker манипулирует стихиями льда и молнии, чтобы стать невидимым. Элементальный дисбаланс замедляет врагов поблизости, а также самого Invoker."
+        "DOTA_Tooltip_ability_invoker_ghost_walk_lua_duration" "ДЛИТЕЛЬНОСТЬ:"
+        "DOTA_Tooltip_ability_invoker_ghost_walk_lua_area_of_effect" "РАДИУС ЗАМЕДЛЕНИЯ:"
+        "DOTA_Tooltip_ability_invoker_ghost_walk_lua_enemy_slow" "ЗАМЕДЛЕНИЕ ВРАГОВ:"
+        "DOTA_Tooltip_ability_invoker_ghost_walk_lua_self_slow" "ИЗМЕНЕНИЕ СКОРОСТИ СЕБЯ:"
+        
+        // Ice Wall
+        "DOTA_Tooltip_ability_invoker_ice_wall_lua" "Ice Wall"
+        "DOTA_Tooltip_ability_invoker_ice_wall_lua_Description" "Создает стену из прочного льда прямо перед Invoker. При контакте враги сильно замедляются и получают урон каждую секунду."
+        "DOTA_Tooltip_ability_invoker_ice_wall_lua_duration" "ДЛИТЕЛЬНОСТЬ СТЕНЫ:"
+        "DOTA_Tooltip_ability_invoker_ice_wall_lua_slow" "ЗАМЕДЛЕНИЕ:"
+        "DOTA_Tooltip_ability_invoker_ice_wall_lua_damage_per_second" "УРОН В СЕКУНДУ:"
+        "DOTA_Tooltip_ability_invoker_ice_wall_lua_wall_total_length" "ДЛИНА СТЕНЫ:"
+
+        // E.M.P.
+        "DOTA_Tooltip_ability_invoker_emp_lua" "E.M.P."
+        "DOTA_Tooltip_ability_invoker_emp_lua_Description" "Invoker накапливает заряд электромагнитной энергии в указанной области, который взрывается через некоторое время. Взрыв выжигает ману у всех врагов в области действия и наносит им урон, равный доле от сожжённой маны. Invoker восстанавливает часть сожжённой маны."
+        "DOTA_Tooltip_ability_invoker_emp_lua_delay" "ЗАДЕРЖКА ПЕРЕД ВЗРЫВОМ:"
+        "DOTA_Tooltip_ability_invoker_emp_lua_area_of_effect" "РАДИУС:"
+        "DOTA_Tooltip_ability_invoker_emp_lua_mana_burned" "СЖИГАЕМАЯ МАНА:"
+        "DOTA_Tooltip_ability_invoker_emp_lua_damage_per_mana_pct" "УРОН ЗА ЕД. МАНЫ (%):"
+        "DOTA_Tooltip_ability_invoker_emp_lua_restore_per_mana_pct" "ВОССТАНОВЛЕНИЕ МАНЫ (%):"
+
+        // Tornado
+        "DOTA_Tooltip_ability_invoker_tornado_lua" "Tornado"
+        "DOTA_Tooltip_ability_invoker_tornado_lua_Description" "Выпускает стремительный торнадо, который поднимает в воздух врагов на своём пути, после чего бросает их на землю. Враги беспомощно кружатся в воздухе, а при падении получают урон."
+        "DOTA_Tooltip_ability_invoker_tornado_lua_travel_distance" "ДИСТАНЦИЯ:"
+        "DOTA_Tooltip_ability_invoker_tornado_lua_lift_duration" "ДЛИТЕЛЬНОСТЬ В ВОЗДУХЕ:"
+        "DOTA_Tooltip_ability_invoker_tornado_lua_base_damage" "БАЗОВЫЙ УРОН:"
+        "DOTA_Tooltip_ability_invoker_tornado_lua_wex_damage" "ДОП. УРОН ОТ WEX:"
+
+        // Alacrity
+        "DOTA_Tooltip_ability_invoker_alacrity_lua" "Alacrity"
+        "DOTA_Tooltip_ability_invoker_alacrity_lua_Description" "Invoker наделяет союзника огромной скоростью, увеличивая его скорость атаки и урон."
+        "DOTA_Tooltip_ability_invoker_alacrity_lua_bonus_attack_speed" "ДОП. СКОРОСТЬ АТАКИ:"
+        "DOTA_Tooltip_ability_invoker_alacrity_lua_bonus_damage" "ДОП. УРОН:"
+        "DOTA_Tooltip_ability_invoker_alacrity_lua_duration" "ДЛИТЕЛЬНОСТЬ:"
+
+        // Sun Strike
+        "DOTA_Tooltip_ability_invoker_sun_strike_lua" "Sun Strike"
+        "DOTA_Tooltip_ability_invoker_sun_strike_lua_Description" "Посылает в любую точку карты катастрофический луч обжигающей энергии солнца. Пораженные им враги получают чистый урон, который распределяется поровну между всеми задетыми."
+        "DOTA_Tooltip_ability_invoker_sun_strike_lua_delay" "ЗАДЕРЖКА:"
+        "DOTA_Tooltip_ability_invoker_sun_strike_lua_area_of_effect" "РАДИУС:"
+        "DOTA_Tooltip_ability_invoker_sun_strike_lua_damage" "УРОН:"
+
+        // Forge Spirit
+        "DOTA_Tooltip_ability_invoker_forge_spirit_lua" "Forge Spirit"
+        "DOTA_Tooltip_ability_invoker_forge_spirit_lua_Description" "Invoker кует духа, состоящего из силы огня и прочности льда. Атаки огненного духа снижают броню вражеских героев."
+        "DOTA_Tooltip_ability_invoker_forge_spirit_lua_spirit_damage" "УРОН ДУХА:"
+        "DOTA_Tooltip_ability_invoker_forge_spirit_lua_spirit_hp" "ЗДОРОВЬЕ ДУХА:"
+        "DOTA_Tooltip_ability_invoker_forge_spirit_lua_spirit_duration" "ДЛИТЕЛЬНОСТЬ ЖИЗНИ ДУХА:"
+        "DOTA_Tooltip_ability_invoker_forge_spirit_lua_spirit_armor" "БРОНЯ ДУХА:"
+        "DOTA_Tooltip_ability_invoker_forge_spirit_lua_extra_spirit_count_quas" "КОЛ-ВО ДУХОВ (QUAS):"
+        "DOTA_Tooltip_ability_invoker_forge_spirit_lua_extra_spirit_count_exort" "КОЛ-ВО ДУХОВ (EXORT):"
+        "DOTA_Tooltip_ability_invoker_forge_spirit_lua_armor_per_attack" "СНИЖЕНИЕ БРОНИ ЗА УДАР:"
+
+        // Forged Spirit Burn
+        "DOTA_Tooltip_ability_forged_spirit_burn_lua" "Melting Strike"
+        "DOTA_Tooltip_ability_forged_spirit_burn_lua_Description" "Атаки духа снижают броню вражеского героя."
+        "DOTA_Tooltip_ability_forged_spirit_burn_lua_armor_removed" "СНИЖЕНИЕ БРОНИ:"
+        "DOTA_Tooltip_ability_forged_spirit_burn_lua_max_armor_removed" "МАКС. СНИЖЕНИЕ БРОНИ:"
+        "DOTA_Tooltip_ability_forged_spirit_burn_lua_duration" "ДЛИТЕЛЬНОСТЬ:"
+
+        // Chaos Meteor
+        "DOTA_Tooltip_ability_invoker_chaos_meteor_lua" "Chaos Meteor"
+        "DOTA_Tooltip_ability_invoker_chaos_meteor_lua_Description" "Invoker притягивает с небес пылающий метеор. После приземления метеор катится вперёд, постоянно нанося урон всем на своём пути. Враги, задетые метеором, также некоторое время получают периодический урон."
+        "DOTA_Tooltip_ability_invoker_chaos_meteor_lua_land_time" "ВРЕМЯ ДО ПРИЗЕМЛЕНИЯ:"
+        "DOTA_Tooltip_ability_invoker_chaos_meteor_lua_travel_distance" "ДИСТАНЦИЯ ПРОКАТА:"
+        "DOTA_Tooltip_ability_invoker_chaos_meteor_lua_main_damage" "ОСНОВНОЙ УРОН:"
+        "DOTA_Tooltip_ability_invoker_chaos_meteor_lua_burn_dps" "УРОН ОТ ГОРЕНИЯ В СЕК:"
+        "DOTA_Tooltip_ability_invoker_chaos_meteor_lua_burn_duration" "ДЛИТЕЛЬНОСТЬ ГОРЕНИЯ:"
+        "DOTA_Tooltip_ability_invoker_chaos_meteor_lua_area_of_effect" "РАДИУС:"
+
+        // Deafening Blast
+        "DOTA_Tooltip_ability_invoker_deafening_blast_lua" "Deafening Blast"
+        "DOTA_Tooltip_ability_invoker_deafening_blast_lua_Description" "Invoker выпускает перед собой мощную звуковую волну, которая наносит урон всем врагам на пути и отталкивает их. Также они на некоторое время лишаются возможности атаковать и применять способности."
+        "DOTA_Tooltip_ability_invoker_deafening_blast_lua_damage" "УРОН:"
+        "DOTA_Tooltip_ability_invoker_deafening_blast_lua_knockback_duration" "ДЛИТЕЛЬНОСТЬ ОТТАЛКИВАНИЯ:"
+        "DOTA_Tooltip_ability_invoker_deafening_blast_lua_stun_duration" "ДЛИТЕЛЬНОСТЬ ОГЛУШЕНИЯ:"
+        "DOTA_Tooltip_ability_invoker_deafening_blast_lua_radial_count" "КОЛИЧЕСТВО ВОЛН:"
+
+        // Betrayal
+        "DOTA_Tooltip_ability_invoker_betrayal_lua" "Betrayal"
+        "DOTA_Tooltip_ability_invoker_betrayal_lua_Description" "Заставляет вражеского юнита атаковать своих союзников."
+        "DOTA_Tooltip_ability_invoker_betrayal_lua_duration" "ДЛИТЕЛЬНОСТЬ:"
+        
+        // Tornado Blast
+        "DOTA_Tooltip_ability_invoker_tornado_blast_lua" "Tornado Blast"
+        "DOTA_Tooltip_ability_invoker_tornado_blast_lua_Description" "Выпускает вперед небольшой торнадо, нанося урон и отталкивая врагов."
+        "DOTA_Tooltip_ability_invoker_tornado_blast_lua_travel_distance" "ДИСТАНЦИЯ:"
+        "DOTA_Tooltip_ability_invoker_tornado_blast_lua_damage" "УРОН:"
+        "DOTA_Tooltip_ability_invoker_tornado_blast_lua_cast_range" "ДАЛЬНОСТЬ ПРИМЕНЕНИЯ:"
+
+        // Power Word
+        "DOTA_Tooltip_ability_invoker_power_word_lua" "Power Word"
+        "DOTA_Tooltip_ability_invoker_power_word_lua_Description" "Увеличивает броню и сопротивление магии союзника или уменьшает их у врага."
+        "DOTA_Tooltip_ability_invoker_power_word_lua_armor_bonus" "БОНУС/СНИЖЕНИЕ БРОНИ:"
+        "DOTA_Tooltip_ability_invoker_power_word_lua_magresist_bonus_pct" "БОНУС/СНИЖЕНИЕ СОПР. МАГИИ (%):"
+        "DOTA_Tooltip_ability_invoker_power_word_lua_duration" "ДЛИТЕЛЬНОСТЬ:"
+        
+        // Refresher
+        "DOTA_Tooltip_ability_invoker_refresher_lua" "Refresher"
+        "DOTA_Tooltip_ability_invoker_refresher_lua_Description" "Сбрасывает перезарядку всех способностей Invoker."
+        "DOTA_Tooltip_ability_invoker_refresher_lua_refresher_duration" "ДЛИТЕЛЬНОСТЬ ПРИМЕНЕНИЯ:"
+        
+        // Shroud of Flames
+        "DOTA_Tooltip_ability_invoker_shroud_of_flames_lua" "Shroud of Flames"
+        "DOTA_Tooltip_ability_invoker_shroud_of_flames_lua_Description" "Окутывает союзника огненным щитом, который поглощает урон и наносит урон атакующим врагам поблизости."
+        "DOTA_Tooltip_ability_invoker_shroud_of_flames_lua_duration" "ДЛИТЕЛЬНОСТЬ:"
+        "DOTA_Tooltip_ability_invoker_shroud_of_flames_lua_barrier" "ПОГЛОЩЕНИЕ УРОНА:"
+        "DOTA_Tooltip_ability_invoker_shroud_of_flames_lua_damage" "УРОН В ОТВЕТ:"
+        "DOTA_Tooltip_ability_invoker_shroud_of_flames_lua_damage_shield_radius" "РАДИУС УРОНА:"
+
+        // Mana Burn
+        "DOTA_Tooltip_ability_invoker_mana_burn_lua" "Mana Burn"
+        "DOTA_Tooltip_ability_invoker_mana_burn_lua_Description" "Выжигает ману у цели и наносит урон, равный проценту от сожженной маны."
+        "DOTA_Tooltip_ability_invoker_mana_burn_lua_mana_burn" "СЖИГАНИЕ МАНЫ:"
+        "DOTA_Tooltip_ability_invoker_mana_burn_lua_mana_burn_to_damage_ptc" "УРОН ОТ СОЖЖЕННОЙ МАНЫ (%):"
+
+        // Mana Burn AOE
+        "DOTA_Tooltip_ability_invoker_mana_burn_aoe_lua" "Mana Burn AOE"
+        "DOTA_Tooltip_ability_invoker_mana_burn_aoe_lua_Description" "Выжигает ману у врагов в указанной области и наносит урон, равный проценту от сожженной маны."
+        "DOTA_Tooltip_ability_invoker_mana_burn_aoe_lua_mana_burn" "СЖИГАНИЕ МАНЫ:"
+        "DOTA_Tooltip_ability_invoker_mana_burn_aoe_lua_mana_burn_to_damage_ptc" "УРОН ОТ СОЖЖЕННОЙ МАНЫ (%):"
+        "DOTA_Tooltip_ability_invoker_mana_burn_aoe_lua_radius" "РАДИУС:"
+
+        // Soul Blast
+        "DOTA_Tooltip_ability_invoker_soul_blast_lua" "Soul Blast"
+        "DOTA_Tooltip_ability_invoker_soul_blast_lua_Description" "Выпускает заряд энергии души, который наносит урон врагу или лечит союзника."
+        "DOTA_Tooltip_ability_invoker_soul_blast_lua_damage" "УРОН:"
+        "DOTA_Tooltip_ability_invoker_soul_blast_lua_heal" "ЛЕЧЕНИЕ:"
+        "DOTA_Tooltip_ability_invoker_soul_blast_lua_AbilityCastRange" "ДАЛЬНОСТЬ ПРИМЕНЕНИЯ:"
+
+        // Scout
+        "DOTA_Tooltip_ability_invoker_scout_lua" "Scout"
+        "DOTA_Tooltip_ability_invoker_scout_lua_Description" "Призывает сову, которая разведывает указанную область. Сова обладает истинным зрением."
+        "DOTA_Tooltip_ability_invoker_scout_lua_owl_duration" "ДЛИТЕЛЬНОСТЬ СОВЫ:"
+        "DOTA_Tooltip_ability_invoker_scout_lua_owl_vision" "ОБЗОР СОВЫ:"
+        "DOTA_Tooltip_ability_invoker_scout_lua_owl_speed" "СКОРОСТЬ СОВЫ:"
+        "DOTA_Tooltip_ability_invoker_scout_lua_owl_truesight" "РАДИУС ИСТИННОГО ЗРЕНИЯ:"
+
+        // Death
+        "DOTA_Tooltip_ability_invoker_death_lua" "Death"
+        "DOTA_Tooltip_ability_invoker_death_lua_Description" "Invoker на короткое время становится воплощением смерти, значительно усиливая свои заклинания."
+        "DOTA_Tooltip_ability_invoker_death_lua_duration" "ДЛИТЕЛЬНОСТЬ:"
+
+        // Lightning Shield
+        "DOTA_Tooltip_ability_invoker_lightning_shield_lua" "Lightning Shield"
+        "DOTA_Tooltip_ability_invoker_lightning_shield_lua_Description" "Создает щит из молний вокруг союзника, который наносит урон врагам поблизости."
+        "DOTA_Tooltip_ability_invoker_lightning_shield_lua_duration" "ДЛИТЕЛЬНОСТЬ:"
+        "DOTA_Tooltip_ability_invoker_lightning_shield_lua_damage_per_second" "УРОН В СЕКУНДУ:"
+        "DOTA_Tooltip_ability_invoker_lightning_shield_lua_radius" "РАДИУС:"
+    }
+}

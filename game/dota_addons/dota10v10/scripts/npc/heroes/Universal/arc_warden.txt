@@ -1,0 +1,100 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Arc Warden 
+    //=================================================================================================================
+    "arc_warden_flux"
+    {
+        "MaxLevel" "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityValues"
+        {
+                "search_radius"                 "75"
+                "damage_per_second"
+                {
+                    "value"     "30 50 70 90 110"
+                }
+                "move_speed_slow_pct"
+                {
+                    "value"                             "14 21 28 35 42"
+                }
+                "AbilityCastRange"
+                {
+                    "value"             "500 600 700 800 900"
+                }
+        }
+    }
+    "arc_warden_magnetic_field"
+    {
+        "MaxLevel" "5"
+        "AbilityCastRange"              "1200"
+        "AbilityManaCost"               "50 70 90 110 130"
+        "AbilityValues"
+        {
+            "knockback_enemies"
+            {
+                "value"                 "1"
+            }
+            "duration"
+            {
+                "value"                     "4 5 6 7 8"
+            }
+            "attack_speed_bonus"
+            {
+                "value"                 "30 60 90 120 150"
+            }
+            "AbilityCooldown"
+            {
+                "value"                     "20 19 18 17 16"
+            }
+
+        }
+    }
+    "arc_warden_spark_wraith"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "80 100 120 140 160"
+        "AbilityValues"
+        {
+            "spark_damage_base"
+            {
+                "value"                                 "100 180 260 340 420"
+            }
+            "ministun_duration"
+            {
+                "value"                                 "0.6 0.8 1.0 1.2 1.4"
+            }
+        }
+    }
+    "arc_warden_tempest_double"
+    {
+        "AbilityCastRange"              "2100"
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"         "60 50 40 30"
+            }
+            "bounty"                "180 240 300 360"
+            "duration"              "18 21 24 27"
+            "rune_duration"
+            {
+                "value"                                         "0"
+                "special_bonus_facet_arc_warden_runed_replica"  "=30"
+            }
+        }
+    }
+    "arc_warden_runic_infusion"
+    {
+        "AbilityValues"
+        {
+            "regeneration_effect"       "1"     
+            "duration"                  "9.0"  
+            "all_attribute_bonus_per_stack"
+            {
+                "value"                                         "10"  
+            }
+        }
+    }
+}

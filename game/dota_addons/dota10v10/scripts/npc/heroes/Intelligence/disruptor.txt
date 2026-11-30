@@ -1,0 +1,71 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Disruptor
+    //=================================================================================================================
+    "disruptor_thunder_strike"
+    {
+        "MaxLevel"                      "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"    // SPELL_IMMUNITY_ENEMIES_NO
+        "AbilityCooldown"               "16 14 12 10 8" // 18 15 12 9
+        "AbilityManaCost"               "120 130 140 150 160"   // 125 130 135 140
+        "AbilityValues"
+        {
+            "strike_damage"                 "125 255 355 415 545"   // 30 60 90 120
+        }
+    }
+    "disruptor_glimpse"
+    {
+        "MaxLevel"                      "5"
+        "AbilityManaCost"               "70 85 100 115 130" // 70 85 100 115
+        "AbilityCastRange"              "600 1000 1400 1800 2000"   // 600 1000 1400 1800
+        "AbilityValues"
+        {
+            "cast_range"                "600 1000 1400 1800 2000"   // 600 1000 1400 1800
+            "AbilityCooldown"
+            {
+                "value"                                 "24 22 20 18 16"    // 24 22 20 18
+                "special_bonus_unique_disruptor_4"      "-12"   // +2 本图绑冷却
+            }
+            "max_damage"
+            {
+                "value"                                         "100 160 220 280 340"   // 100 160 220 280
+            }
+            "damage_to_distance_pct"
+            {
+                "value"                 "20 25 30 35 40"    // 20 25 30 35
+            }
+        }
+    }
+    "disruptor_kinetic_field"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"                 "22 20 18 16 14"
+                "special_bonus_unique_disruptor_2"              "-1"    // -3 削弱防止无限框
+            }
+            "duration"
+            {
+                "value"                 "2.6 3.2 3.8 4.4 5.0"
+                "special_bonus_unique_disruptor_5"  "+1"                // 削弱防止无限框
+            }
+        }
+    }
+    "disruptor_kinetic_fence"
+    {
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"    // SPELL_IMMUNITY_ENEMIES_NO
+    }
+    "disruptor_static_storm"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "90 80 70 60"   // 100 85 70
+        "AbilityManaCost"               "100 200 300 400"   // 125 175 225
+        "AbilityValues"
+        {
+                "damage_max"                "300 475 750 1025"  // 200 275 350
+        }
+    }
+}

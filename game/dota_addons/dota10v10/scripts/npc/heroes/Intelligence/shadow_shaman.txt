@@ -1,0 +1,135 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ability: Shadow Shaman
+    //=================================================================================================================
+    "shadow_shaman_ether_shock"
+    {
+        "MaxLevel" "5"
+        "AbilityCastRange" "800"
+        "AbilityCooldown" "14 12 10 8 6"
+        "AbilityManaCost" "90 105 120 135 155"
+        "AbilityValues"
+        {
+            "targets"
+            {
+                "value" "3 5 7 9 11"
+            }
+            "damage"
+            {
+                "value" "160 220 280 340 400"
+            }
+        }
+    }
+    "shadow_shaman_voodoo"
+    {
+        "MaxLevel" "5"
+        "AbilityCastRange" "750"
+        "AbilityCooldown" "20 18 16 14 12"
+        "AbilityManaCost" "130 150 170 190 210"
+        "AbilityValues"
+        {
+            "duration" "2 2.3 2.6 2.9 3.2"
+        }
+    }
+    "shadow_shaman_shackles"
+    {
+        "MaxLevel" "5"
+        "AbilityChannelTime" "2.4 3.0 3.6 4.2 4.8"
+        "AbilityCooldown" "14 13 12 11 10"
+        "AbilityManaCost" "125 140 155 170 185"
+        "AbilityValues"
+        {
+            "AbilityCastRange"
+            {
+                "value" "600"
+                "special_bonus_scepter" "+200"
+            }
+            "total_damage"
+            {
+                "value" "70 140 210 280 350"
+                "special_bonus_unique_shadow_shaman_6" "+170"
+            }
+            "channel_time"
+            {
+                "value" "2.4 3.0 3.6 4.2 4.8"
+                "special_bonus_unique_shadow_shaman_2" "+1.0"
+            }
+            "scepter_shock_interval"
+            {
+                "special_bonus_scepter" "0.6"
+            }
+        }
+    }
+    "shadow_shaman_mass_serpent_ward"
+    {
+        "MaxLevel" "3"
+        "AbilityCooldown" "120"
+        "AbilityValues"
+        {
+            "ward_count"
+            {
+                "value" "4"
+            }
+            "bonus_damage"
+            {
+                "value" "0"
+                "special_bonus_unique_shadow_shaman_mass_serpent_ward_bonus_damage" "50"
+            }
+            "hits_to_destroy_tooltip"
+            {
+                "value" "4"
+                "special_bonus_facet_shadow_shaman_massive_serpent_ward" "=0"
+            }
+            "hits_to_destroy_mega_ward_tooltip"
+            {
+                "value" "0"
+                "special_bonus_facet_shadow_shaman_massive_serpent_ward" "=40"
+                "special_bonus_unique_shadow_shaman_1" "50%"
+            }
+            "ward_health"
+            {
+                "value" "8"
+                "special_bonus_unique_shadow_shaman_1" "+4"
+            }
+            "mega_ward_multiplier_damage"
+            {
+                "value" "0"
+                "special_bonus_facet_shadow_shaman_massive_serpent_ward" "=4"
+            }
+            "mega_ward_multiplier_health"
+            {
+                "value" "0"
+                "special_bonus_facet_shadow_shaman_massive_serpent_ward" "=4"
+            }
+            "ward_damage_tooltip"
+            {
+                "value" "100 200 300"
+                "special_bonus_facet_shadow_shaman_massive_serpent_ward" "x4"
+                "CalculateSpellDamageTooltip" "0"
+            }
+        }
+    }
+    "special_bonus_unique_shadow_shaman_mass_serpent_ward_bonus_damage"
+    {
+        "AbilityType" "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "BaseClass" "special_bonus_base"
+    }
+    "shadow_shaman_fowl_play"
+    {
+        "AbilityCooldown" "60"
+        "AbilityValues"
+        {
+            "damage_reduction_duration"
+            {
+                "value" "1"
+                "special_bonus_shard" "+1"
+            }
+            "invuln_duration"
+            {
+                "special_bonus_shard" "1"
+            }
+        }
+    }
+}

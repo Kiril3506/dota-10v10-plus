@@ -1,0 +1,208 @@
+"DOTAAbilities"
+{   
+    //=================================================================================================================
+    // Vengeful Spirit | Широ | Shiro
+    //=================================================================================================================
+    
+    "Shiro_NamelessWorm"
+    {
+        "BaseClass"                 "ability_lua"
+        "ScriptFile"                "abilities/heroes/shiro.lua"
+        "AbilityTextureName"        "Shiro/NamelessWorm"
+        "AbilityBehavior"          "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_ENEMY | DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "SpellDispellableType"      "SPELL_DISPELLABLE_YES"
+        "SpellImmunityType"         "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityUnitTargetFlags"    "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityCooldown"          "15"
+        "AbilityCastRange"        "400"
+        "AbilityManaCost"           "50"
+        "HasShardUpgrade"           "1"
+
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                                 "20 30 40 50"
+                "LinkedSpecialBonus"                    "special_bonus_birzha_shiro_1"
+            }
+            "duration"          "3 4 5 6"
+            "range"             "150 200 250 300"
+            "damage_forcaster"      "2"
+            "health_bonus_pct"      "25"
+        }
+    }
+
+    "Shiro_Punch"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/shiro.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "Shiro/Punch"
+        "AbilityCastRange"              "600"
+        "AbilityCastPoint"              "0.3"
+        "AbilityCooldown"               "16 15 14 13"
+        "AbilityManaCost"               "75"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_2"
+        "HasScepterUpgrade"             "1"
+        
+        "AbilityValues"
+        {
+            "damage"                "125 250 375 500"
+            "duration"              "1.5"
+            "distance"              "200"
+        }
+    }
+
+    "Shiro_Shield"
+    {
+        "BaseClass"                 "ability_lua"
+        "ScriptFile"                "abilities/heroes/shiro.lua"
+        "AbilityTextureName"        "Shiro/Shield"
+        "AbilityBehavior"          "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO"
+        "SpellDispellableType"      "SPELL_DISPELLABLE_NO"
+        "AbilityCooldown"          "8"
+        "AbilityManaCost"          "90 110 130 150"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_3"
+
+        "AbilityValues"
+        {
+            "chance"                "15"
+            "duration"              "15"
+            "damage_absorb"
+            {
+                "value"                                 "100 225 350 475"
+                "LinkedSpecialBonus"                    "special_bonus_birzha_shiro_2"
+            }
+        }
+    }
+
+    "Shiro_WretchedEggAwakeness"
+    {
+        "BaseClass"                 "ability_lua"
+        "ScriptFile"                "abilities/heroes/shiro.lua"
+        "AbilityTextureName"        "Shiro/WretchedEggAwakeness"
+        "AbilityType"               "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"          "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "SpellImmunityType"         "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"      "SPELL_DISPELLABLE_NO"
+        "AbilityUnitTargetFlags"    "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES" 
+        "AbilityCooldown"          "70"
+        "AbilityManaCost"          "150"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_4"
+
+        "AbilityValues"
+        {
+            "movespeedcaster"          "15 20 25"
+            "duration"
+            {
+                "value"                                 "10"
+                "LinkedSpecialBonus"                    "special_bonus_birzha_shiro_7"
+            }
+            "movespeedtarget"       "-10 -15 -20"
+            "crit"                      "150 175 200"
+        }
+    }
+
+    "special_bonus_birzha_shiro_1"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "10"    
+        }
+    }
+
+    "special_bonus_birzha_shiro_2"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "100"       
+        }
+    }   
+    "special_bonus_birzha_shiro_3"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-3"    
+        }
+    }
+    "special_bonus_birzha_shiro_4"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "50"    
+        }
+    }
+    "special_bonus_birzha_shiro_5"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "0" 
+        }
+    }
+    "special_bonus_birzha_shiro_6"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "50"
+            "value2"                    "400"               
+        }
+    }
+    "special_bonus_birzha_shiro_7"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "10"            
+        }
+    }
+    "special_bonus_birzha_shiro_8"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "2" 
+        }
+    }
+}

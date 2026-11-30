@@ -1,0 +1,123 @@
+"DOTAAbilities"
+{   
+    //=================================================================================================================
+    // Ability: Clinkz
+    //=================================================================================================================
+    "clinkz_strafe"
+    {
+        "MaxLevel"                      "5"
+        "AbilityManaCost"               "60 70 80 90 100"
+        "AbilityValues"
+        {
+            "attack_speed_bonus"
+            {
+                "value"                                 "100 140 180 220 260"
+            }
+            "duration"
+            {
+                "value"                                 "6.5"
+                "special_bonus_unique_clinkz_1"         "+2.5"
+            }
+            "AbilityCooldown"
+            {
+                "value"                             "30 25 20 15 10"
+                "special_bonus_unique_clinkz_4"     "-5"
+            }
+        }
+    }
+    "clinkz_searing_arrows"
+    {
+        "MaxLevel"                      "5"
+
+        "AbilityValues"
+        {
+            "damage_bonus"
+            {
+                "value" "20 35 50 65 80"
+            }
+        }
+    }
+    "clinkz_death_pact"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCastRange"              "900"
+        "AbilityValues"
+        {
+            "AbilityCharges"
+            {
+                "value"             "2 3 4 5 6"
+            }
+            "health_gain"
+            {
+                "value"             "200 300 400 500 600"
+                "special_bonus_unique_clinkz_8"     "+400"
+            }
+            "AbilityChargeRestoreTime"
+            {
+                "value"             "30"
+                "special_bonus_facet_clinkz_engulfing_step"             "-15"
+            }
+            "skeletons_spawned"
+            {
+                "value"             "0"
+            }
+            "spawn_skeleton_on_origin"
+            {
+                "value"             "0"
+                "special_bonus_facet_clinkz_engulfing_step"             "0"
+            }
+            "creep_level"           "6 6 6 6 6"
+        }
+    }
+    "clinkz_wind_walk"
+    {
+        "HasScepterUpgrade"         "0"
+        "AbilityValues"
+        {
+            // 去掉骷髅兵
+            "skeleton_count"
+            {
+                "value"                 "2 3 4"
+            }
+            "skeleton_duration"
+            {
+                "value"                     "20 25 30"
+            }
+            "skeleton_health"
+            {
+                "value"                 "2"
+            }
+            "skeleton_health_tooltip"
+            {
+                "value"                 "2"
+            }
+            "attack_rate"           "1.4"
+            "damage_percent"
+            {
+                "value"                 "35"
+            }
+        }
+    }
+    "clinkz_burning_barrage"
+    {
+        "AbilityCooldown"               "6"
+        "AbilityManaCost"               "90"
+        "AbilityValues"
+        {
+            "wave_count"        "9"
+            "damage_pct"            "90"
+        }
+    }
+    "clinkz_infernal_shred"
+    {
+        "HasScepterUpgrade"         "1"
+        "AbilityValues"
+        {
+            "max_armor_piercing_pct"
+            {
+                "value"                 "20"
+                "special_bonus_scepter"         "+30"
+            }
+        }
+    }
+}

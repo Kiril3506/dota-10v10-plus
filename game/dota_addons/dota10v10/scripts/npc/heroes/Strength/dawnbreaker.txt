@@ -1,0 +1,115 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+    // Ability: Dawnbreaker
+    //=================================================================================================================
+    "dawnbreaker_fire_wreath"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"                 "15 14 13 12 11"   
+            }
+            "swipe_radius"
+            {
+                "value"     "450"  
+            }
+            "swipe_damage"
+            {
+                "value"                                         "50 80 110 140 170"
+            }
+            "smash_radius"
+            {
+                "value"     "450" 
+            }
+            "smash_damage"
+            {
+                "value"             "50 80 110 140 170"
+            }
+            "movement_speed"                "600"
+            "smash_stun_duration"
+            {
+                "value"                 "0.6 0.8 1 1.2 1.4"
+            }
+        }
+    }
+    "dawnbreaker_celestial_hammer"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCooldown"               "18 16 14 12 10"
+        "AbilityManaCost"               "100 110 120 130 140"
+        "AbilityValues"
+        {
+            "hammer_damage"
+            {
+                "value"             "100 160 220 280 340" 
+            }
+            "move_slow"
+            {
+                "value"                         "24 28 32 36 40"
+            }
+            "burn_damage"
+            {
+                "value"                     "40 60 80 100 120" 
+            }
+            "range"
+            {
+                "value"                             "700 900 1100 1300 1500"
+            }
+        }
+    }
+    "dawnbreaker_luminosity"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "attack_count"
+            {
+                "value"     "2"
+            }
+            "heal_pct"                  "35 40 45 50 55"
+            "bonus_damage"
+            {
+                "value"     "125 150 175 200 225"
+            }
+        }
+    }
+    "dawnbreaker_break_of_dawn"
+    {
+        "AbilityValues"
+        {
+            "max_dmg_pct"
+            {
+                "value"                     "40" 
+            }
+            "max_vision_pct"                "40"    
+        }
+    }
+    "dawnbreaker_solar_guardian"
+    {
+        "MaxLevel"                      "4"
+        "AbilityManaCost"               "150 200 250 300"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"             "90 80 70 60"  
+            }
+            "base_damage"
+            {
+                "value"         "60 100 140 180" 
+            }
+            "base_heal"
+            {
+                "value"             "90 140 190 240"
+            }
+            "land_damage"
+            {
+                "value"         "260 320 380 440"
+            }
+            "land_stun_duration"            "1.4 1.6 1.8 2.0"
+        }
+    }
+}

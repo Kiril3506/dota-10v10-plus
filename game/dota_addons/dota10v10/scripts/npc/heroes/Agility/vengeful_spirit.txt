@@ -1,0 +1,65 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Vengeful Spirit
+    //=================================================================================================================
+    "vengefulspirit_magic_missile"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "18 16 14 12 10"
+        "AbilityManaCost"               "90 95 100 105 110"
+        "AbilityValues"
+        {
+            "magic_missile_stun"
+            {
+                "value"         "1.2 1.4 1.6 1.8 2.0"
+            }
+            "magic_missile_damage"
+            {
+                "value" "85 170 255 340 425"
+            }
+        }
+    }
+    "vengefulspirit_command_aura"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "bonus_base_damage"
+            {
+                "value" "10 15 20 25 30"
+            }
+        }
+    }
+    "vengefulspirit_wave_of_terror"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "18 16 14 12 10"
+        "AbilityValues"
+        {
+            "damage"            "60 80 100 120 140"
+            "armor_reduction"
+            {
+                "value"         "-4 -6 -7 -8 -9"
+            }
+            "attack_reduction"
+            {
+                "value"         "10 15 20 25 30"
+            }
+        }
+    }
+    "vengefulspirit_nether_swap"
+    {
+        "MaxLevel" "4"
+        "AbilityCastRange"              "850 975 1100 1250"
+        "AbilityCooldown"               "54 46 38 30"
+        "AbilityManaCost"               "100 150 200 250"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                          "150 300 450 600"
+            }
+        }
+    }
+}

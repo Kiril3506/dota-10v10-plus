@@ -1,0 +1,396 @@
+"DOTAAbilities"
+{   
+   // Popipo
+    "miku_hadouken"
+    {
+        "MaxLevel"                      "5"
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_miku/miku_hadouken"
+        "AbilityTextureName"            "hatsune_1"
+        "FightRecapLevel"               "1"
+
+        "HasShardUpgrade"               "1"
+
+        "precache"
+        {
+            "particle"                  "particles/miku_hadouken_calne.vpcf"
+            "particle"                  "particles/miku_hadouken.vpcf"
+            "particle"                  "particles/hadouken1.vpcf"
+            "particle"                  "particles/hadouken2.vpcf"
+            "particle"                  "particles/hadouken3.vpcf"
+            "particle"                  "particles/hadouken4.vpcf"
+        }
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_POINT "
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "1075"
+        "AbilityCastPoint"              "0.2"
+        "AbilityDuration"               "0.6875 0.6875 0.6875 0.6875"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "60 70 80 90 100"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value" "15 14 13 12 11"
+                "special_bonus_unique_miku_101" "-3"
+            }
+            "dragon_slave_speed"        "1000"
+            "dragon_slave_width_initial"    "200"
+            "dragon_slave_width_end"        "150"
+            "dragon_slave_distance"         "1075"
+            "fixed_duration"            "1"
+            "damage"
+            {
+                "value"                 "120 180 240 300 360"
+                "CalculateSpellDamageTooltip"   "1"
+            }
+            "damage_calne"
+            {
+                "value"                 "180 270 360 450 540"
+                "CalculateSpellDamageTooltip"   "1"
+            }
+            "shard_stun"                "1.2"
+        }
+    }
+    "special_bonus_unique_miku_101"
+    {
+        "BaseClass"                     "special_bonus_undefined"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+    }
+    "pantsushot"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_miku/pantsushot"
+        "AbilityTextureName"            "hatsune_2"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "6"
+        "Innate"                        "1"
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "crit_chance"               "35"
+            "crit_bonus"
+            {
+                "value"                 "150 180 210 240 270 300"
+                "special_bonus_unique_miku_201" "+70"
+            }
+            "stun_duration"             "0.25"
+        }
+        "precache"
+        {
+            "particle"                  "particles/miku_huya_calne.vpcf"
+            "particle"                  "particles/miku_huya.vpcf"
+        }
+    }
+    "special_bonus_unique_miku_201"
+    {
+        "BaseClass"                     "special_bonus_undefined"
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+    }
+    "liu_kick"
+    {
+        "MaxLevel"                      "5"
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_miku/liu_kick"
+        "AbilityTextureName"            "hatsune_3"
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NOT_MAGIC_IMMUNE_ALLIES"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "HasScepterUpgrade"             "0"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.3"
+        "AbilityManaCost"               "80 90 100 110 120"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_3"
+
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value" "18 17 16 15 14"
+                "special_bonus_unique_miku_301" "-4"
+            }
+            "AbilityCastRange"
+            {
+                "value" "800"
+                "special_bonus_unique_miku_302" "+150"
+            }
+            "radius"
+            {
+                "value"                         "300"
+                "affected_by_aoe_increase"      "1"
+            }
+            "range_knockback"                   "300"
+            "speed"                             "1600"
+            "damage"
+            {
+                "value"                         "120 180 240 300 380"
+                "CalculateSpellDamageTooltip"   "1"
+            }
+            "stun_duration"                     "1 1.1 1.2 1.3 1.4"
+        }
+        "precache"
+        {
+            "particle"  "particles/calne_kick_trail.vpcf"
+            "particle"  "particles/miku_3_calne_exp.vpcf"
+            "particle"  "particles/miku_3_exp.vpcf"
+        }
+    }
+    "special_bonus_unique_miku_301"
+    {
+        "BaseClass"                 "special_bonus_undefined"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"               "ABILITY_TYPE_ATTRIBUTES"
+    }
+    "special_bonus_unique_miku_302"
+    {
+        "BaseClass"                 "special_bonus_undefined"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"               "ABILITY_TYPE_ATTRIBUTES"
+    }
+    "miku_dance"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_miku/miku_dance"
+        "AbilityTextureName"            "hatsune_4"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "1"
+        "RequiredLevel"                 "8"
+
+        "precache"
+        {
+            "particle"  "particles/naga_siren_song_aura1.vpcf"
+            "particle"  "particles/miku_song_aura_calne.vpcf"
+            "particle"  "particles/miku_song_aura.vpcf"
+        }
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "700"
+        "AbilityCastPoint"              "0.3"
+        "AbilityChannelTime"            "15"
+        "AbilityCastAnimation"          "ACT_DOTA_CHANNEL_ABILITY_4"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "60"
+        "AbilityManaCost"               "200"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "attack_interval"       "2"
+            "dance_radius"
+            {
+                "value"                     "550"
+                "affected_by_aoe_increase"  "1"
+            }
+            "ability_duration"          "15"
+            "dance_damage"
+            {
+                "value"                         "180"
+                "CalculateSpellDamageTooltip"   "1"
+            }
+            "stun_duration"             "1.0"
+            "damage_reduction"          "-50"
+        }
+    }
+    "get_down"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_miku/get_down"
+        "AbilityTextureName"            "hatsune_6"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "4"
+        "LevelsBetweenUpgrades"         "99"
+        "HasScepterUpgrade"             "1"
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "700"
+        "AbilityCastPoint"              "0"
+        "AbilityChannelTime"            "10"
+        "AbilityCastAnimation"          "ACT_DOTA_CHANNEL_ABILITY_5"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "60"
+        "AbilityManaCost"               "200 300 400 500"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "attack_interval"           "1.4 1.3 1.2 1.0"
+            "dance_radius"
+            {
+                "value"                     "500"
+                "affected_by_aoe_increase"  "1"
+            }
+            "ability_duration"          "10"
+            "dance_damage"
+            {
+                "value"                         "50 70 90 135"
+                "CalculateSpellDamageTooltip"   "1"
+            }
+        }
+        "precache"
+        {
+            "particle"                  "particles/naga_siren_song_aura1.vpcf"
+            "particle"                  "particles/get_down_calne.vpcf"
+            "particle"                  "particles/get_down.vpcf"
+        }
+    }
+    "chibi_monster"
+    {
+        "BaseClass"                             "ability_lua"
+        "ScriptFile"                            "heroes/hero_miku/chibi_monster"
+        "AbilityTextureName"                    "hatsune_5"
+        "AbilityType"                           "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"                       "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityUnitTargetTeam"                 "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"                 "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"                "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+        //"AbilityUnitDamageType"                   "DAMAGE_TYPE_MAGICAL"
+
+        "SpellImmunityType"                     "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"                  "SPELL_DISPELLABLE_NO"
+
+        "AbilityCastPoint"                      "0.3"
+        "AbilityCooldown"                       "30"
+        "AbilityManaCost"                       "150 225 300 375"
+
+        "HasScepterUpgrade"                     "0"
+
+        "MaxLevel"                              "4"
+        "RequiredLevel"                         "8"
+        "LevelsBetweenUpgrades"                 "8"
+
+
+        "AbilityCastAnimation"          "ACT_DOTA_IDLE"
+        "AbilityValues"
+        {
+            "hp"                        "300 400 500 600"
+            "damage"                    "60 90 120 150"
+            "agility"                   "15 20 40 55"
+            "fixed_duration"            "20"
+        }
+        "precache"
+        {
+            "model"                     "models/hatsune_miku/chibi2.vmdl"
+            "particle"                  "particles/calne_miku_activation_flash.vpcf"
+            "particle"                  "particles/chibi_monster_calne.vpcf"
+            "particle"                  "particles/chibi_monster.vpcf"
+        }
+    }
+    "chibi_hit"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_miku/chibi_hit"
+        "AbilityTextureName"            "hatsune_5_5"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "4"
+        "LevelsBetweenUpgrades"         "99"
+
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES_STRONG"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "400"
+        "AbilityCastPoint"              "0.2"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "15"
+        "AbilityManaCost"               "100 175 250 325"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_5"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityDamage"                 "300 500 700 900"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+                "stun_duration"         "1.4 1.6 1.8 2.0"
+                "dragon_cast_range"     "400"
+                "projectile_speed"      "1600"
+        }
+        "precache"
+        {
+            "particle"  "particles/chibi_hit_calne.vpcf"
+            "particle"  "particles/chibi_hit.vpcf"
+            "particle"  "particles/units/heroes/hero_dragon_knight/dragon_knight_dragon_tail_dragonform_proj.vpcf"
+        }
+    }
+ 
+}

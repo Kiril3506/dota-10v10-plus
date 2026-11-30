@@ -1,0 +1,39 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+    // Dark Seer
+    //=================================================================================================================
+    "dark_seer_ion_shell"
+    {
+        "MaxLevel"                      "5"
+        "AbilityManaCost"               "100 110 120 130 140"
+        "AbilityValues"
+        {
+            "damage_per_second"
+            {
+                "value"                                     "30 50 70 90 110"
+            }
+            "duration"
+            {
+                "value"                                     "21 24 27 30 33"
+            }
+        }
+    }
+    "dark_seer_vacuum"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCastRange"              "500 550 600 650 700"
+        "AbilityCooldown"               "30"
+        "AbilityManaCost"               "60 90 120 150 180"
+
+        "AbilityValues"
+        {
+                "radius"
+                {
+                    "value"     "325 400 475 550 625"
+                }
+                "duration"              "0.3 0.4 0.5 0.6 0.7"
+                "damage"                "70 130 190 250 310"
+        }
+    }
+}

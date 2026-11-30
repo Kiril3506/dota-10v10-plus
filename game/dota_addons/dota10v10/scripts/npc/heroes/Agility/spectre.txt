@@ -1,0 +1,81 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Spectre
+    //=================================================================================================================
+    "spectre_spectral_dagger"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "20 19 18 17 16"
+        "AbilityManaCost"                "110 120 130 140 150"
+        "AbilityValues"
+        {
+                "damage"
+                {
+                    "value"         "80 140 200 260 320" 
+                }
+                "bonus_movespeed"
+                {
+                    "value"         "14 16 18 20 22"
+                }
+        }
+    }
+    "spectre_desolate"
+    {
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"             "0"                     // 350 触发范围
+            }
+        }
+    }
+    "spectre_dispersion"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "damage_reflection_pct"
+            {
+                "value"     "7 10 13 16 19"
+                "special_bonus_unique_spectre_5"        "+3"
+            }
+            "min_radius"
+            {
+                "value"     "100"
+            }
+            "activation_cooldown"
+            {
+                "value"             "0"
+                "special_bonus_shard"               "+50"
+            }
+            "activation_bonus_pct"
+            {
+                "value"             "0"
+                "special_bonus_shard"               "+30" 
+            }
+        }
+    }
+    "spectre_haunt"
+    {
+        "AbilityCooldown"               "180"
+        "AbilityManaCost"               "600"
+        "AbilityValues"
+        {
+                "duration"                  "4.0"
+        }
+    }
+    "spectre_haunt_single"
+    {
+        "MaxLevel"                       "4"
+        "AbilityCooldown"               "60 50 40 30"
+        "AbilityManaCost"               "150 250 350 450"
+        "AbilityValues"
+        {
+                "duration"                   "5.0"
+                "illusion_damage_outgoing"  "-60 -40 -20 0"
+                "tooltip_outgoing"  "60 80 100 120"
+        }
+    }
+}

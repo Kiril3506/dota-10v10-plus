@@ -1,0 +1,189 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Morphling
+    //=================================================================================================================
+    "morphling_waveform"
+    {
+        "MaxLevel" "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityDamage"                 "75 150 225 300 375"
+        "AbilityValues"
+        {
+            "AbilityCastRange"
+            {
+                "value"             "700 800 900 1000 1100"
+                "special_bonus_unique_morphling_1"  "+400"
+            }
+            "AbilityCooldown"
+            {
+                "value"                                 "20 18 16 14 12"
+                "special_bonus_unique_morphling_waveform_cooldown"          "-60%"
+            }
+            "pct_damage"
+            {
+                "special_bonus_facet_morphling_agi"         "+100"
+            }
+        }
+    }
+    "morphling_adaptive_strike_agi"
+    {
+        "MaxLevel" "5"
+        "AbilityCastRange"                "600 700 800 900 1000"
+        "AbilityManaCost"               "40 60 80 100 120"
+        "AbilityValues"
+        {
+                "AbilityCooldown"
+                {
+                    "value"                                 "18 16 14 12 10"
+                }
+                "damage_base"
+                {
+                    "value"                 "55 65 75 85 95"
+                }
+                "damage_min"
+                {
+                    "value"                  "1.0"
+                    "CalculateSpellDamageTooltip"   "0"
+                }
+                "damage_max"
+                {
+                    "value"             "1.0 1.5 2.0 2.5 3.0"
+                }
+                "stun_min"
+                {
+                    "value"                              "0"
+                    "special_bonus_facet_morphling_str" "0.5"
+                }
+                "stun_max"
+                {
+                    "value"                             "0"
+                    "special_bonus_facet_morphling_str" "3.5"
+                }
+                "extra_targets"
+                {
+                    "value"                             "1"
+                }
+        }
+    }
+    "morphling_morph_agi"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "morph_cooldown"        "0.2 0.1 0.07 0.04 0.01"
+            "morph_rate_tooltip"    "5 10 15 25 100"
+            "mana_cost"
+            {
+                "value"                     "5 10 15 20 25"
+            }
+        }
+    }
+    "morphling_morph_str"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "morph_cooldown"        "0.2 0.1 0.07 0.04 0.01"
+            "morph_rate_tooltip"    "5 10 15 25 100"
+            "mana_cost"
+            {
+                "value"                      "5 10 15 20 25"
+            }
+        }
+    }
+    "morphling_flow"
+    {
+        "AbilityValues"
+        {
+            "agi_per_one_spell_amp"         "5"
+        }
+    }
+    "morphling_replicate"
+    {
+        "MaxLevel" "4"
+        "AbilityCastRange"              "600 1000 1400 1800"
+        "AbilityCooldown"               "120 100 80 60"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"                             "45"
+                "special_bonus_unique_morphling_8" "+15"
+            }
+            "scepter_stat_steal"
+            {
+                "value"                     "40"
+            }
+            "scepter_spell_amplify"
+            {
+                "value"                     "50"
+                "RequiresScepter"           "1"
+            }
+            "scepter_attack_speed"
+            {
+                "value"                     "140"
+                "RequiresScepter"           "1"
+            }
+            "scepter_status_resist"
+            {
+                "value"                     "60"
+                "RequiresScepter"           "1"
+            }
+            "scepter_additional_stats"
+            {
+                "value"                     "40"
+                "RequiresScepter"           "1"
+            }
+            "scepter_illusion_incoming"
+            {
+                "value"                     "50"
+                "RequiresScepter"           "1"
+            }
+        }
+    }
+    "morphling_hybrid"
+    {
+        "MaxLevel" "4"
+        "AbilityCastRange"              "700 800 900 1000"
+        "AbilityCooldown"               "120 100 80 60"
+        "AbilityValues"
+        {
+            "illusion_damage_out_pct"
+            {
+                "value" "0"
+                "CalculateSpellDamageTooltip" "0"
+            }
+            "tooltip_illusion_damage_out_pct"
+            {
+                "value" "100"
+                "CalculateSpellDamageTooltip" "0"
+            }
+            "illusion_incoming_dmg_pct_tooltip"
+            {
+                "value" "50"
+            }
+            "illusion_damage_in_pct"
+            {
+                "value" "-50"
+                "CalculateSpellDamageTooltip" "0"
+            }
+            "illusion_damage_out_pct_scepter"
+            {
+                "value" "-0"
+                "CalculateSpellDamageTooltip" "0"
+            }
+            "duration"
+            {
+                "value" "45"
+            }
+        }
+    }
+    "morphling_accumulation"
+    {
+        "AbilityValues"
+        {
+            "bonus_primary_stat_per_level_of_attributes"    "10"
+        }
+    }
+}

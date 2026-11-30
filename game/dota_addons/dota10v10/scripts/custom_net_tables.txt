@@ -1,0 +1,52 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+  custom_net_tables =
+  [
+    // Lua tables
+    "player_tome_table",
+    "disable_help",
+    "difficulty_choice",
+
+    // Lua/TS tables
+    "game_options",
+    "game_difficulty",
+    "game_preset",
+
+    // Panorama/TS tables
+    "player_stats",
+    // TS tables
+    "loading_status",
+    "launcher_room",
+    "server_env",
+    "ending_status",
+    "player_table",
+    "point_info",
+    "ranking_table",
+    // Lottery
+    "lottery_active_abilities",
+    "lottery_passive_abilities",
+    "lottery_passive_abilities_2",
+    "lottery_status",
+    "lottery_item",
+    "lottery_passive_tome",
+    "player_virtual_gold",
+    "bot_passive_abilities",
+    "alipay_order",
+    "awaken_random",
+    "daily_task",
+    "daily_task_progress",
+
+    // Birzha & Blessings tables
+    "talents",
+    "vector_targeting",
+    "stage_info",
+    "leaders_ids",
+    "teams_resouces",
+    "buildings_state",
+    "rubick_spell_steal",
+    "rubick_stolen_spells",
+    "buildings_created",
+    "blessings",
+    "tessera_state",
+  ]
+}

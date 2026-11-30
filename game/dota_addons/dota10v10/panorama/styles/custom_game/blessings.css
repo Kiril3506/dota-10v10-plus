@@ -1,0 +1,1193 @@
+/* =========================================================================
+   CUSTOM HERO CLASH INNATES & BLESSINGS SYSTEM - CSS
+   ========================================================================= */
+
+.BlessingsRoot {
+    width: 100%;
+    height: 100%;
+    z-index: 99999;
+}
+
+.Hidden {
+    visibility: collapse;
+}
+
+#InnatesPreloader {
+    visibility: collapse;
+    width: 0px;
+    height: 0px;
+}
+
+/* =========================================================================
+   1. ТОП-КНОПКА В МЕНЮ ИГРЫ (ПРЯМО ПОД ЧАСАМИ)
+   ========================================================================= */
+
+#CustomBlessingsButton {
+    horizontal-align: center;
+    vertical-align: top;
+    margin-top: 66px;
+    height: 32px;
+    flow-children: right;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #2b2316 ), to( #13110d ) );
+    border: 1px solid #c99326;
+    border-radius: 4px;
+    padding: 2px 14px;
+    box-shadow: fill #000000cc 0px 3px 8px 0px, #ffd70033 0px 0px 8px 0px;
+    transition-property: background-color, border, box-shadow, transform;
+    transition-duration: 0.15s;
+    z-index: 100000;
+}
+
+#CustomBlessingsButton:hover {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #473a21 ), to( #1f1b14 ) );
+    border: 1px solid #ffd700;
+    box-shadow: fill #000000ee 0px 4px 12px 0px, #ffd70077 0px 0px 14px 0px;
+    transform: translateY(-1px);
+}
+
+#CustomBlessingsButton:active {
+    transform: translateY(1px);
+    background-color: #0e0c0a;
+}
+
+#CustomBlessingsButton.PendingChoice {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #193822 ), to( #0b1a0f ) );
+    border: 1px solid #00ff88;
+    box-shadow: fill #000000ee 0px 4px 12px 0px, #00ff8899 0px 0px 16px 0px;
+}
+
+#BlessingsIcon {
+    width: 18px;
+    height: 18px;
+    vertical-align: center;
+    margin-right: 8px;
+    
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    wash-color: none;
+    transition-property: wash-color, transform;
+    transition-duration: 0.15s;
+}
+
+#CustomBlessingsButton:hover #BlessingsIcon {
+    wash-color: #ffffff;
+    transform: scale3d(1.15, 1.15, 1.0);
+}
+
+#CustomBlessingsButton.PendingChoice #BlessingsIcon {
+    wash-color: #00ff88;
+}
+
+#BlessingsButtonText {
+    vertical-align: center;
+    color: #ffd700;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-shadow: 0px 1px 3px #000000;
+}
+
+#CustomBlessingsButton.PendingChoice #BlessingsButtonText {
+    color: #00ff88;
+}
+
+#BlessingStatusBadge {
+    vertical-align: center;
+    margin-left: 8px;
+    background-color: #ffd700;
+    color: #111111;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 1px 7px;
+    border-radius: 3px;
+    visibility: collapse;
+}
+
+#BlessingStatusBadge.Visible {
+    visibility: visible;
+}
+
+#CustomBlessingsButton.PendingChoice #BlessingStatusBadge {
+    background-color: #00ff88;
+    color: #000000;
+}
+
+/* =========================================================================
+   2. МОДАЛЬНОЕ ОКНО ВЫБОРА НАВЫКА БИТВЫ
+   ========================================================================= */
+
+#BlessingSelectionModal {
+    width: 100%;
+    height: 100%;
+    background-color: gradient( radial, 50% 50%, 0% 0%, 75% 75%, from( #0d1219ee ), to( #040608fa ) );
+    opacity: 0.0;
+    visibility: collapse;
+    transition-property: opacity;
+    transition-duration: 0.25s;
+    z-index: 100001;
+}
+
+#BlessingSelectionModal:not(.Hidden) {
+    opacity: 1.0;
+    visibility: visible;
+}
+
+#BlessingSelectionModal.Hidden {
+    opacity: 0.0;
+    visibility: collapse;
+}
+
+#SelectionContent {
+    align: center center;
+    flow-children: down;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1a222c ), color-stop(0.4, #12171e), to( #0a0d11 ) );
+    border: 2px solid #c99326;
+    border-radius: 8px;
+    box-shadow: fill #000000f0 0px 18px 60px 0px, #ffd70033 0px 0px 45px 0px;
+    padding: 24px 34px 26px 34px;
+    min-width: 1000px;
+    max-width: 1520px;
+}
+
+#SelectionCloseBtn {
+    horizontal-align: right;
+    vertical-align: top;
+    width: 32px;
+    height: 32px;
+    margin-top: -12px;
+    margin-right: -18px;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #3a1515 ), to( #1f0a0a ) );
+    border: 1px solid #8e2b2b;
+    border-radius: 50%;
+    box-shadow: fill #000000aa 0px 2px 6px 0px;
+    transition-property: background-color, border, transform, box-shadow;
+    transition-duration: 0.15s;
+}
+
+#SelectionCloseBtn:hover {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #7d1c1c ), to( #3d0e0e ) );
+    border: 1px solid #ff4444;
+    box-shadow: fill #000000cc 0px 3px 10px 0px, #ff333366 0px 0px 10px 0px;
+    transform: scale3d(1.1, 1.1, 1.0);
+}
+
+#SelectionCloseBtn #CloseBtnLabel,
+#SelectionCloseBtn Label {
+    align: center center;
+    color: #ffb4b4;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#SelectionHeader {
+    flow-children: down;
+    horizontal-align: center;
+    margin-bottom: 20px;
+}
+
+#SelectionStageBadge {
+    horizontal-align: center;
+    background-color: gradient( linear, 0% 0%, 100% 0%, from( #7a540e ), color-stop(0.5, #c99326), to( #7a540e ) );
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+    padding: 3px 18px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #ffd70088;
+    box-shadow: #ffd70044 0px 0px 12px 0px;
+    text-shadow: 0px 1px 3px #000000;
+}
+
+#SelectionTitle {
+    horizontal-align: center;
+    color: #ffd700;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0px 2px 10px #000000, 0px 0px 14px #ffd70044;
+}
+
+#SelectionSubtitle {
+    horizontal-align: center;
+    color: #a4b9cb;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 4px;
+}
+
+#HeaderOrnament {
+    horizontal-align: center;
+    width: 450px;
+    height: 2px;
+    margin-top: 10px;
+    background-color: gradient( linear, 0% 0%, 100% 0%, from( #c9932600 ), color-stop(0.2, #c9932688), color-stop(0.5, #ffd700), color-stop(0.8, #c9932688), to( #c9932600 ) );
+}
+
+/* Карточки выбора (Tier 1 & Tier 2) */
+.SelectionCardsRow {
+    flow-children: right;
+    horizontal-align: center;
+}
+
+.SelectionCard {
+    width: 290px;
+    min-height: 530px;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1e2631 ), color-stop(0.3, #151b22), to( #0b0f13 ) );
+    border: 2px solid #3c4959;
+    border-radius: 8px;
+    margin: 0px 10px;
+    padding: 16px 14px 14px 14px;
+    flow-children: down;
+    box-shadow: fill #000000cc 0px 6px 20px 0px;
+    transition-property: border, box-shadow, transform, background-color;
+    transition-duration: 0.18s;
+}
+
+.SelectionCard:hover {
+    border: 2px solid #ffd700;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #273342 ), color-stop(0.3, #1b232d), to( #0e1318 ) );
+    box-shadow: fill #000000ee 0px 12px 32px 0px, #ffd70055 0px 0px 22px 0px;
+    transform: translateY(-8px);
+}
+
+.CardChoiceBadge {
+    horizontal-align: center;
+    background-color: gradient( linear, 0% 0%, 100% 0%, from( #47320a ), color-stop(0.5, #8a6416), to( #47320a ) );
+    border: 1px solid #ffd70077;
+    color: #ffe082;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 2px 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: fill #00000088 0px 1px 4px 0px;
+}
+
+.CardIconWrapper {
+    horizontal-align: center;
+    width: 86px;
+    height: 86px;
+    border: 2px solid #c99326;
+    border-radius: 8px;
+    box-shadow: fill #000000bb 0px 4px 12px 0px, #ffd70022 0px 0px 10px 0px;
+    margin-bottom: 10px;
+    background-color: #0c0f13;
+}
+
+.SelectionCard:hover .CardIconWrapper {
+    border: 2px solid #ffd700;
+    box-shadow: fill #000000ee 0px 5px 14px 0px, #ffd70066 0px 0px 16px 0px;
+}
+
+.CardIcon {
+    width: 82px;
+    height: 82px;
+    align: center center;
+    border-radius: 6px;
+}
+
+.CardTag {
+    horizontal-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    padding: 2px 10px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+    color: #ffffff;
+    text-shadow: 0px 1px 2px #000000;
+}
+
+.CardTitle {
+    horizontal-align: center;
+    text-align: center;
+    color: #ffd700;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 0px 2px 6px #000000;
+    height: 42px;
+    margin-bottom: 4px;
+}
+
+.CardDivider {
+    width: 85%;
+    height: 1px;
+    horizontal-align: center;
+    background-color: gradient( linear, 0% 0%, 100% 0%, from( #c9932600 ), color-stop(0.5, #c99326aa), to( #c9932600 ) );
+    margin-bottom: 8px;
+}
+
+.CardDescBox {
+    width: 100%;
+    height: 190px;
+    background-color: #07090cee;
+    border: 1px solid #202731;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    overflow: squish scroll;
+    box-shadow: fill #00000088 0px 2px 6px 0px;
+}
+
+.CardDesc {
+    color: #d6e2ee;
+    font-size: 12px;
+    line-height: 17px;
+}
+
+.CardSelectBtn {
+    width: 100%;
+    height: 42px;
+    vertical-align: bottom;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #c99326 ), to( #77520b ) );
+    border: 1px solid #ffd700;
+    border-radius: 4px;
+    box-shadow: fill #00000099 0px 3px 8px 0px, #ffd70033 0px 0px 12px 0px;
+    transition-property: background-color, border, box-shadow, transform;
+    transition-duration: 0.12s;
+}
+
+.CardSelectBtn:hover {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #e8b038 ), to( #996c12 ) );
+    border: 1px solid #ffffff;
+    box-shadow: fill #000000bb 0px 4px 14px 0px, #ffd70077 0px 0px 18px 0px;
+    transform: translateY(-2px);
+}
+
+.CardSelectBtn:active {
+    transform: translateY(1px);
+    background-color: #593e08;
+}
+
+.CardSelectBtnLabel {
+    align: center center;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0px 1px 3px #000000;
+}
+
+/* =========================================================================
+   3. УЛУЧШЕНИЯ (40-Я МИНУТА) - CYAN / MYSTIC AESTHETICS
+   ========================================================================= */
+
+#UpgradeContainer {
+    horizontal-align: center;
+    flow-children: down;
+}
+
+#UpgradeContainer.Hidden {
+    visibility: collapse;
+}
+
+.UpgradeCurrentBlessingBanner {
+    flow-children: right;
+    horizontal-align: center;
+    background-color: gradient( linear, 0% 0%, 100% 0%, from( #00e5ff00 ), color-stop(0.2, #0c2633ee), color-stop(0.8, #0c2633ee), to( #00e5ff00 ) );
+    border-top: 1px solid #00e5ff55;
+    border-bottom: 1px solid #00e5ff55;
+    padding: 8px 24px;
+    margin-bottom: 16px;
+    border-radius: 4px;
+}
+
+.UpgradeCurrentIcon {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #00e5ff;
+    border-radius: 6px;
+    margin-right: 14px;
+    vertical-align: center;
+}
+
+.UpgradeCurrentInfoCol {
+    flow-children: down;
+    vertical-align: center;
+}
+
+.UpgradeCurrentTitle {
+    color: #00e5ff;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-shadow: 0px 0px 8px #00e5ff55;
+}
+
+.UpgradeCurrentDesc {
+    color: #b0d8e8;
+    font-size: 12px;
+}
+
+/* Карточки улучшения */
+.SelectionCard.UpgradeCard {
+    width: 330px;
+    min-height: 520px;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #14252e ), color-stop(0.3, #0f1c24), to( #080f13 ) );
+    border: 2px solid #0099b8;
+    box-shadow: fill #000000cc 0px 6px 20px 0px, #00e5ff22 0px 0px 16px 0px;
+}
+
+.SelectionCard.UpgradeCard:hover {
+    border: 2px solid #00f0ff;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #19323f ), color-stop(0.3, #12242e), to( #0b151b ) );
+    box-shadow: fill #000000ee 0px 12px 32px 0px, #00f0ff66 0px 0px 24px 0px;
+    transform: translateY(-8px);
+}
+
+.UpgradeNumBadge {
+    horizontal-align: center;
+    background-color: gradient( linear, 0% 0%, 100% 0%, from( #004d61 ), color-stop(0.5, #008fa3), to( #004d61 ) );
+    border: 1px solid #00e5ff88;
+    color: #e0f9ff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 2px 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: fill #00000088 0px 1px 4px 0px;
+}
+
+.UpgradeIconWrapper {
+    border: 2px solid #00b4d8;
+    box-shadow: fill #000000bb 0px 4px 12px 0px, #00e5ff33 0px 0px 12px 0px;
+}
+
+.SelectionCard.UpgradeCard:hover .UpgradeIconWrapper {
+    border: 2px solid #00f0ff;
+    box-shadow: fill #000000ee 0px 5px 14px 0px, #00f0ff77 0px 0px 18px 0px;
+}
+
+.CardTitle.UpgradeTitle {
+    color: #00f0ff;
+    text-shadow: 0px 2px 6px #000000, 0px 0px 12px #00e5ff44;
+}
+
+.CardDivider.UpgradeDivider {
+    background-color: gradient( linear, 0% 0%, 100% 0%, from( #00e5ff00 ), color-stop(0.5, #00e5ff88), to( #00e5ff00 ) );
+}
+
+.CardDescBox.UpgradeDescBox {
+    background-color: #061217ee;
+    border: 1px solid #0f3b48;
+}
+
+.CardDesc.UpgradeDesc {
+    color: #d1f4ff;
+}
+
+.CardSelectBtn.UpgradeSelectBtn {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #00a4c5 ), to( #005668 ) );
+    border: 1px solid #00e5ff;
+    box-shadow: fill #00000099 0px 3px 8px 0px, #00e5ff33 0px 0px 12px 0px;
+}
+
+.CardSelectBtn.UpgradeSelectBtn:hover {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #00c8f0 ), to( #00738a ) );
+    border: 1px solid #ffffff;
+    box-shadow: fill #000000bb 0px 4px 14px 0px, #00e5ff77 0px 0px 18px 0px;
+}
+
+.CardSelectBtn.UpgradeSelectBtn:active {
+    background-color: #003e4b;
+}
+
+/* =========================================================================
+   4. СПРАВОЧНИК / КОМПЕНДИУМ ВСЕХ 47 НАВЫКОВ БИТВЫ
+   ========================================================================= */
+
+#BlessingsCompendiumWindow {
+    align: center center;
+    width: 1320px;
+    height: 820px;
+    opacity: 0.0;
+    visibility: collapse;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1a2027 ), to( #0f1317 ) );
+    border: 2px solid #5a461b;
+    border-radius: 8px;
+    box-shadow: fill #000000dd 0px 16px 50px 0px, #ffd70022 0px 0px 24px 0px;
+    flow-children: down;
+    opacity: 1.0;
+    transition-property: opacity;
+    transition-duration: 0.2s;
+    z-index: 100002;
+}
+
+#BlessingsCompendiumWindow:not(.Hidden) {
+    visibility: visible;
+    opacity: 1.0;
+}
+
+#BlessingsCompendiumWindow.Hidden {
+    visibility: collapse;
+    opacity: 0.0;
+}
+
+#CompendiumHeader {
+    width: 100%;
+    height: 64px;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #262e38 ), to( #1c2229 ) );
+    border-bottom: 1px solid #3d4650;
+    padding: 0px 20px;
+    flow-children: right;
+}
+
+#CompendiumHeaderLeft {
+    flow-children: right;
+    vertical-align: center;
+    width: 70%;
+}
+
+#CompendiumLogo {
+    font-size: 28px;
+    color: #ffd700;
+    margin-right: 14px;
+    vertical-align: center;
+    text-shadow: 0px 0px 10px #ffb300cc;
+}
+
+#CompendiumHeaderTitles {
+    flow-children: down;
+    vertical-align: center;
+}
+
+#CompendiumTitle {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#CompendiumSubtitle {
+    color: #8da2b5;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+#CompendiumHeaderRight {
+    flow-children: right;
+    horizontal-align: right;
+    vertical-align: center;
+}
+
+#CompendiumCloseBtn {
+    width: 32px;
+    height: 32px;
+    background-color: #202730;
+    border: 1px solid #3c4856;
+    border-radius: 4px;
+    margin-left: 14px;
+}
+
+#CompendiumCloseBtn:hover {
+    background-color: #c0392b;
+    border: 1px solid #e74c3c;
+}
+
+#CloseIcon {
+    width: 16px;
+    height: 16px;
+    align: center center;
+    background-image: url("s2r://panorama/images/control_icons/x_close_png.vtex");
+    background-size: contain;
+    background-repeat: no-repeat;
+    wash-color: #ffffff;
+}
+
+/* Фильтр-бар */
+#CompendiumFilterBar {
+    width: 100%;
+    height: 44px;
+    background-color: #14181e;
+    border-bottom: 1px solid #27303a;
+    padding: 0px 20px;
+    flow-children: right;
+}
+
+.FilterBtn {
+    vertical-align: center;
+    padding: 5px 12px;
+    border-radius: 4px;
+    margin-right: 6px;
+    background-color: #1e242d;
+    border: 1px solid #333d49;
+    transition-property: background-color, border;
+    transition-duration: 0.12s;
+}
+
+.FilterBtn:hover {
+    background-color: #2b3440;
+    border: 1px solid #4f5f70;
+}
+
+.FilterBtn.Active {
+    background-color: #ffd700;
+    border: 1px solid #ffffff;
+}
+
+.FilterBtn Label {
+    color: #9cb1c2;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.FilterBtn:hover Label {
+    color: #ffffff;
+}
+
+.FilterBtn.Active Label {
+    color: #111111;
+}
+
+/* Сетка карточек Компендиума */
+#CompendiumGridContainer {
+    width: 100%;
+    height: fill-parent-flow(1.0);
+    overflow: squish scroll;
+    padding: 16px 20px 20px 20px;
+}
+
+#CompendiumGrid {
+    width: 100%;
+    flow-children: right-wrap;
+}
+
+.CompItem {
+    width: 406px;
+    min-height: 340px;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1e252e ), to( #12161b ) );
+    border: 1px solid #333d49;
+    border-radius: 6px;
+    margin: 6px;
+    padding: 12px;
+    flow-children: down;
+    box-shadow: fill #00000077 0px 4px 10px 0px;
+    transition-property: border, box-shadow, transform;
+    transition-duration: 0.15s;
+}
+
+.CompItem:hover {
+    border: 1px solid #ffd70088;
+    box-shadow: fill #00000099 0px 6px 16px 0px, #ffd70022 0px 0px 10px 0px;
+    transform: translateY(-2px);
+}
+
+.CompItem.MyActiveBlessing {
+    border: 2px solid #ffd700;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #2d2a1c ), to( #161511 ) );
+    box-shadow: fill #00000099 0px 6px 16px 0px, #ffd70044 0px 0px 16px 0px;
+}
+
+.CompItemTopRow {
+    width: 100%;
+    flow-children: right;
+    margin-bottom: 8px;
+}
+
+.CompItemIcon {
+    width: 48px;
+    height: 48px;
+    border: 1px solid #4a5665;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.CompItemNameCol {
+    flow-children: down;
+    vertical-align: center;
+    width: fill-parent-flow(1.0);
+}
+
+.CompItemName {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.CompItemTag {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 1px 6px;
+    border-radius: 3px;
+    color: #ffffff;
+    margin-top: 3px;
+    horizontal-align: left;
+}
+
+.CompMyBadge {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 1px 6px;
+    border-radius: 3px;
+    background-color: #ffd700;
+    color: #111111;
+    margin-top: 3px;
+    horizontal-align: left;
+}
+
+.CompItemDescBox {
+    width: 100%;
+    background-color: #0c0f13aa;
+    border-left: 2px solid #00d2ff;
+    padding: 6px 8px;
+    margin-bottom: 6px;
+    flow-children: down;
+}
+
+.CompItemDescHead {
+    color: #00d2ff;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.CompItemDescText {
+    color: #d1dde6;
+    font-size: 11px;
+    line-height: 15px;
+}
+
+.CompItemUpBox {
+    width: 100%;
+    background-color: #17140faa;
+    border-left: 2px solid #ff9d00;
+    padding: 6px 8px;
+    flow-children: down;
+}
+
+.CompItemUpHead {
+    color: #ff9d00;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.CompItemUpLine {
+    flow-children: down;
+    margin-bottom: 4px;
+    padding-left: 4px;
+}
+
+.CompItemUpLine.ActiveUpgradeLine {
+    background-color: #00ff8822;
+    border-left: 2px solid #00ff88;
+}
+
+.CompItemUpName {
+    color: #ffd700;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.CompItemUpLine.ActiveUpgradeLine .CompItemUpName {
+    color: #00ff88;
+}
+
+.CompItemUpDesc {
+    color: #eedcc5;
+    font-size: 11px;
+    line-height: 14px;
+}
+
+
+/* =========================================================================
+   COMPENDIUM INTERACTIVE BUTTONS & UPGRADES (TEST SYSTEM)
+   ========================================================================= */
+
+.CompItemTopRow {
+    cursor: pointer;
+}
+
+.CompItemDescBox {
+    cursor: pointer;
+}
+
+.CompItemActionBtn {
+    width: 100%;
+    height: 28px;
+    margin-top: 8px;
+    border-radius: 4px;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #2b3542 ), to( #182029 ) );
+    border: 1px solid #4a596b;
+    box-shadow: fill #00000066 0px 2px 4px 0px;
+    transition-property: background-color, border, box-shadow, transform;
+    transition-duration: 0.15s;
+}
+
+.CompItemActionBtn:hover {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #d49a24 ), to( #8a6414 ) );
+    border: 1px solid #ffd700;
+    box-shadow: #ffd70044 0px 0px 10px 0px;
+    transform: translateY(-1px);
+}
+
+.CompItemActionBtn:active {
+    transform: translateY(1px);
+    background-color: #63470d;
+}
+
+.CompItemActionBtn Label {
+    align: center center;
+    color: #e4edf5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-shadow: 0px 1px 2px #000000;
+}
+
+.CompItemActionBtn:hover Label {
+    color: #ffffff;
+}
+
+.CompItemActionBtn.ActiveUpgradeBtn {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1b5e20 ), to( #0e3813 ) );
+    border: 1px solid #00ff88;
+    box-shadow: #00ff8844 0px 0px 8px 0px;
+}
+
+.CompItemActionBtn.ActiveUpgradeBtn:hover {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #2e7d32 ), to( #16531d ) );
+    border: 1px solid #69f0ae;
+    box-shadow: #00ff8877 0px 0px 14px 0px;
+}
+
+.CompItemActionBtn.ActiveUpgradeBtn Label {
+    color: #00ff88;
+}
+
+.CompItemActionBtn.ActiveUpgradeBtn:hover Label {
+    color: #ffffff;
+}
+
+.CompItemUpLine
+
+.CompItemUpLine
+
+.CompItemUpLine
+
+.FilterBtn.TabWorking {
+    background-color: #17331b;
+    border: 1px solid #2e7d32;
+}
+
+.FilterBtn.TabWorking Label {
+    color: #81c784;
+}
+
+.FilterBtn.TabWorking.Active {
+    background-color: #2e7d32;
+    border: 1px solid #a5d6a7;
+    box-shadow: 0px 0px 8px #2e7d32;
+}
+
+.FilterBtn.TabWorking.Active Label {
+    color: #ffffff;
+}
+
+.FilterBtn.TabTesting {
+    background-color: #381f18;
+    border: 1px solid #d84315;
+}
+
+.FilterBtn.TabTesting Label {
+    color: #ff8a65;
+}
+
+.FilterBtn.TabTesting.Active {
+    background-color: #d84315;
+    border: 1px solid #ffab91;
+    box-shadow: 0px 0px 8px #d84315;
+}
+
+.FilterBtn.TabTesting.Active Label {
+    color: #ffffff;
+}
+
+.BadgeWorking {
+    font-size: 10px;
+    font-weight: bold;
+    color: #81c784;
+    background-color: rgba(46, 125, 50, 0.35);
+    border: 1px solid #2e7d32;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 6px;
+}
+
+.BadgeTesting {
+    font-size: 10px;
+    font-weight: bold;
+    color: #ffb74d;
+    background-color: rgba(230, 81, 0, 0.25);
+    border: 1px solid #ef6c00;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 6px;
+}
+
+
+/* Зеленая кнопка полностью готовой категории ПРИЗЫВ */
+#FilterBtn_ПРИЗЫВ,
+.FilterBtn.TabSummonReady {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1b4d24 ), to( #102d15 ) );
+    border: 1px solid #43a047;
+    box-shadow: 0px 0px 6px #2e7d3266;
+}
+
+#FilterBtn_ПРИЗЫВ:hover,
+.FilterBtn.TabSummonReady:hover {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #2e7d32 ), to( #1b4d24 ) );
+    border: 1px solid #81c784;
+}
+
+#FilterBtn_ПРИЗЫВ Label,
+.FilterBtn.TabSummonReady Label {
+    color: #a5d6a7;
+    font-weight: bold;
+}
+
+#FilterBtn_ПРИЗЫВ:hover Label,
+.FilterBtn.TabSummonReady:hover Label {
+    color: #ffffff;
+}
+
+#FilterBtn_ПРИЗЫВ.Active,
+.FilterBtn.TabSummonReady.Active {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #43a047 ), to( #2e7d32 ) );
+    border: 1px solid #c8e6c9;
+    box-shadow: 0px 0px 10px #43a047aa;
+}
+
+#FilterBtn_ПРИЗЫВ.Active Label,
+.FilterBtn.TabSummonReady.Active Label {
+    color: #ffffff;
+}
+
+
+/* Выделение готовой категории СТИХИИ */
+#FilterBtn_СТИХИИ,
+.FilterBtn.TabElementsReady {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1b4d24 ), to( #102d15 ) );
+    border: 1px solid #43a047;
+    box-shadow: 0px 0px 6px #2e7d3266;
+}
+
+#FilterBtn_СТИХИИ:hover,
+.FilterBtn.TabElementsReady:hover {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #2e7d32 ), to( #1b4d24 ) );
+    border: 1px solid #81c784;
+}
+
+#FilterBtn_СТИХИИ Label,
+.FilterBtn.TabElementsReady Label {
+    color: #a5d6a7;
+    font-weight: bold;
+}
+
+#FilterBtn_СТИХИИ:hover Label,
+.FilterBtn.TabElementsReady:hover Label {
+    color: #ffffff;
+}
+
+#FilterBtn_СТИХИИ.Active,
+.FilterBtn.TabElementsReady.Active {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #43a047 ), to( #2e7d32 ) );
+    border: 1px solid #c8e6c9;
+    box-shadow: 0px 0px 10px #43a047aa;
+}
+
+#FilterBtn_СТИХИИ.Active Label,
+.FilterBtn.TabElementsReady.Active Label {
+    color: #ffffff;
+}
+
+
+/* =========================================================================
+   HUD-СЛОТ БЛАГОСЛОВЕНИЯ (ПОЗИЦИЯ В КРАСНОЙ ЗОНЕ РЯДОМ СО СВИТКОМ ТП)
+   ========================================================================= */
+
+
+
+#BlessingHudSlot:hover {
+    transform: translateY(-2px);
+    box-shadow: fill #000000ee 0px 4px 14px 0px, #ffd70088 0px 0px 14px 0px;
+    border: 1px solid #ffd700;
+}
+
+#BlessingHudSlot:active {
+    transform: translateY(1px);
+}
+
+/* Звезда и способность внутри слота */
+
+
+
+
+/* Ожидание выбора (20-я минута): золотая пульсация */
+#BlessingHudSlot.PendingChoice {
+    border: 2px solid #ffd700;
+    box-shadow: fill #000000ee 0px 2px 14px 0px, #ffd700ee 0px 0px 16px 2px;
+}
+
+/* Выбран Тир 1 */
+#BlessingHudSlot.Tier1Active {
+    border: 1px solid #ffd700;
+    box-shadow: fill #000000ee 0px 2px 8px 0px, #ffd70044 0px 0px 8px 0px;
+}
+
+/* Ожидание улучшения (40-я минута): бирюзово-зеленая пульсация */
+#BlessingHudSlot.PendingUpgrade {
+    border: 2px solid #00ff88;
+    box-shadow: fill #000000ee 0px 2px 14px 0px, #00ff88ee 0px 0px 16px 2px;
+}
+
+/* Выбран Тир 2 */
+#BlessingHudSlot.Tier2Active {
+    border: 2px solid #00e5ff;
+    box-shadow: fill #000000ee 0px 2px 10px 0px, #00e5ff55 0px 0px 12px 0px;
+}
+
+#BlessingHudSlotBadge {
+    horizontal-align: right;
+    vertical-align: top;
+    margin-top: -5px;
+    margin-right: -5px;
+    font-size: 10px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #ff7700 ), to( #d50000 ) );
+    border: 1px solid #ffffffbb;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    text-align: center;
+    box-shadow: 0px 0px 8px #ff1744;
+    visibility: collapse;
+}
+
+#BlessingHudSlotBadge.Visible {
+    visibility: visible;
+}
+
+#BlessingHudSlotBadge.BadgeTier1 {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #c99326 ), to( #61440d ) );
+    box-shadow: 0px 0px 6px #ffd700aa;
+    border-color: #ffd700;
+}
+
+#BlessingHudSlotBadge.BadgeTier2 {
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #00b0ff ), to( #004d80 ) );
+    box-shadow: 0px 0px 8px #00e5ffbb;
+    border-color: #00e5ff;
+}
+
+/* Поддержка контейнера карточек */
+#CompendiumListContainer,
+#CompendiumGridContainer {
+    width: 100%;
+    height: fill-parent-flow(1.0);
+    overflow: squish scroll;
+    padding: 16px 20px 20px 20px;
+}
+
+#CompendiumGrid {
+    width: 100%;
+    flow-children: right-wrap;
+}
+
+.CompendiumItem,
+.CompItem {
+    width: 406px;
+    min-height: 340px;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #1e252e ), to( #12161b ) );
+    border: 1px solid #333d49;
+    border-radius: 6px;
+    margin: 6px;
+    padding: 12px;
+    flow-children: down;
+    box-shadow: fill #00000077 0px 4px 10px 0px;
+    transition-property: border, box-shadow, transform;
+    transition-duration: 0.15s;
+}
+
+/* Просмотр вражеского героя */
+#BlessingHudSlot.EnemyActive {
+    border: 1px solid #ff4444;
+    box-shadow: fill #000000ee 0px 2px 10px 0px, #ff174488 0px 0px 10px 0px;
+}
+
+#SelectionCloseBtn {
+    horizontal-align: right;
+    vertical-align: top;
+    width: 32px;
+    height: 32px;
+    margin-top: 14px;
+    margin-right: 14px;
+    background-color: #2b3440;
+    border-radius: 4px;
+    z-index: 10;
+    transition-property: background-color, transform;
+    transition-duration: 0.15s;
+}
+
+#SelectionCloseBtn:hover {
+    background-color: #d32f2f;
+    transform: scale3d(1.1, 1.1, 1.0);
+}
+
+#SelectionCloseBtn #CloseIcon {
+    width: 14px;
+    height: 14px;
+    align: center center;
+    background-image: url("s2r://panorama/images/control_icons/x_close_png.vtex");
+    background-size: contain;
+    background-repeat: no-repeat;
+    wash-color: #ffffff;
+}
+
+
+#BlessingHudSlot {
+    width: 42px;
+    height: 42px;
+    horizontal-align: center;
+    vertical-align: bottom;
+    margin-left: 965px;
+    margin-bottom: 48px;
+    border-radius: 4px;
+    background-color: gradient( linear, 0% 0%, 0% 100%, from( #202630 ), to( #0e1217 ) );
+    border: 1px solid #c99326;
+    box-shadow: fill #000000ee 0px 2px 8px 0px, #c9932633 0px 0px 6px 0px;
+    transition-property: transform, box-shadow, border;
+    transition-duration: 0.15s;
+    z-index: 1000;
+}
+
+#lower_hud #BlessingHudSlot {
+    horizontal-align: center;
+    vertical-align: bottom;
+    margin-left: 248px;
+    margin-bottom: 48px;
+}
+
+#BlessingHudSlotIcon {
+    width: 28px;
+    height: 28px;
+    horizontal-align: center;
+    vertical-align: center;
+    border-radius: 3px;
+}
+
+#BlessingHudSlot.Tier1Active #BlessingHudSlotIcon,
+#BlessingHudSlot.Tier2Active #BlessingHudSlotIcon,
+#BlessingHudSlot.EnemyActive #BlessingHudSlotIcon {
+    width: 100%;
+    height: 100%;
+}

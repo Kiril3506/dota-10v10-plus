@@ -1,0 +1,1459 @@
+"DOTAAbilities"
+{ 
+    "invoker_alacrity_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_alacrity_lua/invoker_alacrity_lua"
+        "AbilityTextureName"            "invoker_alacrity"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "1"
+        "precache"
+        {
+            "soundfile" "soundevents/game_sounds_heroes/game_sounds_invoker.vsndevts"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_alacrity.vpcf"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_alacrity_buff.vpcf"
+        }
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ALLIES_YES"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "650"
+        "AbilityCastPoint"              "0.05"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "17"
+        "AbilityManaCost"               "60"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_attack_speed"
+            {
+                "value" "10 25 40 55 70 85 100 115"
+            }
+            "bonus_damage" 
+            {
+                "value" "10 25 40 55 70 85 100 115"
+            }
+            "duration"                  "9"
+        }
+    }
+    "invoker_chaos_meteor_lua"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_chaos_meteor_lua/invoker_chaos_meteor_lua"
+        "AbilityTextureName"            "invoker_chaos_meteor"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "1"
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "700"
+        "AbilityCastPoint"              "0.05"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "55"
+        "AbilityManaCost"               "200"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+                "land_time"             "1.3"
+                "area_of_effect"        "275"
+                "travel_distance"
+                {
+                    "value"     "465 615 780 930 1095 1245 1410 1575"
+                    "levelkey"              "wexlevel"
+                }   
+                "travel_speed"          "300"
+                "damage_interval"       "0.5"
+                "vision_distance"       "500"
+                "end_vision_duration"   "3.0"
+                "main_damage"
+                {
+                    "value" "57.5 75 92.5 110 127.5 145 162.5 180"  
+                    "levelkey"              "exortlevel"
+                }
+                "burn_duration"         "3.0"
+                "burn_dps"
+                {
+                    "value"     "11.5 15 18.5 22 25.5 29 32.5 36"
+                    "levelkey"              "exortlevel"
+                }
+                "meteor_count"
+                {
+                    "value"                 "1"
+                    "special_bonus_unique_invoker_additional_chaos_meteors" "+2"
+                }
+        }
+    }
+        "invoker_cold_snap_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_cold_snap_lua/invoker_cold_snap_lua"
+        "AbilityTextureName"            "invoker_cold_snap"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "1"
+        "precache"
+        {
+            "soundfile" "soundevents/game_sounds_heroes/game_sounds_invoker.vsndevts"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_cold_snap.vpcf"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_cold_snap_status.vpcf"
+        }
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "1000"
+        "AbilityCastPoint"              "0.05"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "100"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+                "AbilityCooldown"
+                {
+                    "value"                 "18"
+                    "special_bonus_unique_invoker_9"    "-6"
+                }
+                "duration"              "3.0 3.5 4.0 4.5 5.0 5.5 6.0 6.5"
+                "freeze_duration"       "0.4"
+                "freeze_cooldown"       "0.77 0.74 0.71 0.69 0.66 0.63 0.60 0.57"
+                "freeze_damage"         "7 14 21 28 35 42 49 56"
+                "damage_trigger"        "10.0"
+        }
+    }
+        "invoker_emp_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_emp_lua/invoker_emp_lua"
+        "AbilityTextureName"            "invoker_emp"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "1"
+        "precache"
+        {
+            "soundfile" "soundevents/game_sounds_heroes/game_sounds_invoker.vsndevts"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_emp.vpcf"
+        }
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "950"
+        "AbilityCastPoint"              "0.05"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "30"
+        "AbilityManaCost"               "125"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+                "delay"                 "2.9"
+                "area_of_effect"        "675"
+                "mana_burned"           "100 175 250 325 400 475 550 625"
+                "damage_per_mana_pct"   "60"
+                "restore_per_mana_pct"  "50"
+        }
+    }
+        "invoker_exort_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_exort_lua/invoker_exort_lua"
+        "AbilityTextureName"            "invoker_exort"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "8"
+//      "precache"
+//      {
+//          "soundfile" "soundevents/game_sounds_heroes/game_sounds_<hero>.vsndevts"
+//          "particle"  "particles/units/heroes/hero_<hero>/<hero>_<ability>.vpcf"
+//      }
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_INVISIBLE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.0"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "0"
+        "AbilityManaCost"               "0"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_damage_per_instance" 
+            {
+                "value"                 "4 8 12 16 20 24 28 30"
+                "special_bonus_unique_invoker_13"   "x2"
+            }
+        }
+    }
+        "invoker_ghost_walk_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_ghost_walk_lua/invoker_ghost_walk_lua"
+        "AbilityTextureName"            "invoker_ghost_walk"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "1"
+        "precache"
+        {
+            "soundfile" "soundevents/game_sounds_heroes/game_sounds_invoker.vsndevts"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_ghost_walk.vpcf"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_ghost_walk_debuff.vpcf"
+        }
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.05"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "45"
+        "AbilityManaCost"               "200"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+                "duration"              "100.0"
+                "area_of_effect"        "400"
+                "enemy_slow"            "-20 -25 -30 -35 -40 -45 -50 -55"
+                "self_slow"             "-30 -20 -10 0 10 20 30 40"
+                "aura_fade_time"        "2.0"
+        }
+    }
+    "invoker_invoke_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_invoke_lua/invoker_invoke_lua"
+        "AbilityTextureName"            "invoker_invoke"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "1"
+        "HasScepterUpgrade"             "1"
+
+        "precache"
+        {
+            "soundfile" "soundevents/game_sounds_heroes/game_sounds_invoker.vsndevts"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_invoke.vpcf"
+        }
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "DOTA_ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_INVISIBLE"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "0"
+        //"AbilityCooldown"             "6"
+        "AbilityManaCost"               "0"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+                "max_invoked_spells"        "2"
+                "cooldown_scepter"          "0"
+                "mana_cost_scepter"         "0"
+        }
+    }
+
+    //=================================================================================================================
+    // Invoker: Empty 1 (Lua version)
+    //=================================================================================================================
+    "invoker_empty_1_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_invoke_lua/invoker_invoke_lua"
+        "AbilityTextureName"            "invoker_empty1"
+        "MaxLevel"                      "0"
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+    }
+
+    //=================================================================================================================
+    // Invoker: Empty 2 (Lua version)
+    //=================================================================================================================
+    "invoker_empty_2_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_invoke_lua/invoker_invoke_lua"
+        "AbilityTextureName"            "invoker_empty2"
+        "MaxLevel"                      "0"
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+    }
+        "invoker_quas_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_quas_lua/invoker_quas_lua"
+        "AbilityTextureName"            "invoker_quas"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "8"
+//      "precache"
+//      {
+//          "soundfile" "soundevents/game_sounds_heroes/game_sounds_<hero>.vsndevts"
+//          "particle"  "particles/units/heroes/hero_<hero>/<hero>_<ability>.vpcf"
+//      }
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_INVISIBLE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.0"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "0"
+        "AbilityManaCost"               "0"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "health_regen_per_instance"
+            {
+                "value"                 "1 3 5 7 9 11 13 15"
+                "special_bonus_unique_invoker_13"   "x2"
+            }
+        }
+    }
+    "invoker_sun_strike_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_sun_strike_lua/invoker_sun_strike_lua"
+        "AbilityTextureName"            "invoker_sun_strike"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "1"
+        "precache"
+        {
+            "soundfile" "soundevents/game_sounds_heroes/game_sounds_invoker.vsndevts"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_sun_strike.vpcf"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_sun_strike_team.vpcf"
+        }
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "0"
+        "AbilityCastPoint"              "0.05"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "25"
+        "AbilityManaCost"               "175"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+                "delay"                 "1.7"
+                "area_of_effect"        "175"
+                "damage"                "100 162.5 225 287.5 350 412.5 475 537.5"
+                "vision_distance"       "400"
+                "vision_duration"       "4.0"
+        }
+    }
+        "invoker_wex_lua"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_wex_lua/invoker_wex_lua"
+        "AbilityTextureName"            "invoker_wex"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "8"
+//      "precache"
+//      {
+//          "soundfile" "soundevents/game_sounds_heroes/game_sounds_<hero>.vsndevts"
+//          "particle"  "particles/units/heroes/hero_<hero>/<hero>_<ability>.vpcf"
+//      }
+        
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_INVISIBLE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.0"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "0"
+        "AbilityManaCost"               "0"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+                "attack_speed_per_instance" 
+                {
+                    "value"                 "2 4 6 8 10 12 14 16"
+                    "special_bonus_unique_invoker_13"   "x2"
+                }
+                "move_speed_per_instance"   
+                {
+                    "value"                 "1 2 3 4 5 6 7 8"
+                    "special_bonus_unique_invoker_13"   "x2"
+                }
+        }
+    }
+    "invoker_deafening_blast_lua"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_deafening_blast_lua/invoker_deafening_blast.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "MaxLevel"                      "1"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "FightRecapLevel"               "1"
+        "AbilitySound"                  "Hero_Invoker.DeafeningBlast"
+        "AbilityTextureName"            "invoker_deafening_blast"
+
+        // Stats
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "1000"
+        "AbilityCastPoint"              "0.05"
+        "AbilityCastAnimation"          "ACT_INVALID"
+
+        "AbilityCooldown"               "36"
+        "AbilityManaCost"               "250"
+        "AbilityModifierSupportValue"   "0.5"   // Applies 2 modifiers
+
+        
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "travel_distance"           
+            {
+                "value"         "1000"
+                "affected_by_aoe_increase"  "1"
+            }
+            "travel_speed"              "1000"
+            "radius_start"              
+            {
+                "value"             "175"
+                "affected_by_aoe_increase"  "1"
+            }
+            "radius_end"                
+            {
+                "value"         "225"
+                "affected_by_aoe_increase"  "1"
+            }
+            "end_vision_duration"       "1.75"
+            "damage"
+            {
+                "value"                 "150 190 230 270 310 350 390 430"
+                "levelkey"              "exortlevel"
+            }
+            "knockback_duration"
+            {
+                "value"                 "1.3 1.4 1.5 1.6 1.7 1.8 1.9 2.0"
+                "levelkey"              "quaslevel"
+            }
+            "stun_duration"
+            {
+                "value"                 "0.5 0.7 0.9 1.0 1.2 1.4 1.5 1.7"
+                "levelkey"              "wexlevel"
+            }
+            "radial_count"
+            {
+                "value"                 "1"
+                "special_bonus_unique_invoker_2"    "+11"
+            }
+        }
+    }
+    "invoker_forge_spirit_lua"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_forge_spirit_lua/invoker_forge_spirit.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES_STRONG"
+        "MaxLevel"                      "1"
+        "AbilitySound"                  "Hero_Invoker.ForgeSpirit"
+        "AbilityTextureName"            "invoker_forge_spirit"
+
+        // Stats
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "27"
+        "AbilityManaCost"               "75"
+        "AbilityCastPoint"              "0.05"
+        "AbilityCastAnimation"          "ACT_INVALID"
+        
+        // Special
+        "AbilityValues"
+        {
+            "spirit_damage"         
+            {
+                "value"         "30 35 40 50 60 70 80 90"
+                "levelkey"      "exortlevel"
+            }
+            "spirit_mana"           
+            {   
+                "value"         "250 300 350 400 450 500 550"
+                "levelkey"      "exortlevel"
+            }
+            "spirit_armor"
+            {
+                "value"         "2 3 4 5 6 7 8 9"
+                "levelkey"      "exortlevel"
+            }
+            "spirit_attack_range"   
+            {
+                "value"         "215 270 325 380 435 450 445 500"
+                "levelkey"      "quaslevel"
+            }
+            "spirit_hp"             
+            {   
+                "value"         "100 200 300 400 500 700 900 1200"
+                "levelkey"      "quaslevel"
+            }
+            "spirit_duration"
+            {
+                "value"         "11 12 15 17 20 22 23 25"
+                "levelkey"      "quaslevel"
+            }
+            "armor_per_attack"
+            {
+                "value"         "0.01 0.02 0.03 0.04 0.05 0.06 0.07 0.08"
+                "special_bonus_unique_invoker_forged_spirit_armor_reduction"    "+50%"
+                "levelkey"      "exortlevel"
+            }
+            "extra_spirit_count_quas"   
+            {
+                "value"                 "1 1 1 1 2 2 3 3"
+                "levelkey"      "quaslevel"
+            }
+            "extra_spirit_count_exort"
+            {
+                "value"                 "1 1 1 1 2 2 3 3"
+                "levelkey"      "exortlevel"
+            }
+        }
+    }
+    "forged_spirit_stats_lua"
+    {
+        // General
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_forge_spirit_lua/forged_spirit_stats_lua.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "MaxLevel"                      "1"
+        "AbilityTextureName"            "invoker_forge_spirit" // Можно заменить на любой, не отображается
+    }
+    "forged_spirit_burn_lua"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_forge_spirit_lua/forged_spirit_burn_lua.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES_STRONG"
+        "MaxLevel"                      "8"
+        "abilityTextureName"            "forged_spirit_melting_strike"
+        
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "armor_removed"         "0.01 0.02 0.03 0.04 0.05 0.06 0.07 0.08"
+            "max_armor_removed"     "40"
+            "duration"              "10"
+        }
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_1"
+    }
+    "invoker_tornado_lua"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_tornado_lua/invoker_tornado_lua.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES | DOTA_ABILITY_BEHAVIOR_OVERSHOOT"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "MaxLevel"                      "1"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "AbilitySound"                  "Hero_Invoker.Tornado"
+        "AbilityTextureName"            "invoker_tornado"
+
+
+        // Stats
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "2000"
+        "AbilityCastPoint"              "0.05"
+        "AbilityCastAnimation"          "ACT_INVALID"
+        "AbilityManaCost"               "140"
+            
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"                 "27"
+                "special_bonus_unique_invoker_3" "-4"
+            }
+            "travel_distance"
+            {
+                "value"                 "1500 1800 2100 2400 2700 3000 3300 3600 3900 4200"
+                "levelkey"              "wexlevel"
+            }
+            "travel_speed"          "1000"
+            "area_of_effect"        
+            {
+                "value"         "200"
+                "affected_by_aoe_increase"  "1"
+            }
+            "vision_distance"       
+            {
+                "value"     "200"
+                    "affected_by_aoe_increase"  "1"
+            }
+            "end_vision_duration"   "1.75"
+            "lift_duration"
+            {
+                "value"             "1.2 1.4 1.6 1.8 2 2.2 2.4 2.6 2.8 3.0"
+                "levelkey"          "quaslevel"
+            }
+            "base_damage"           
+            {
+                "value"                         "50"            
+                "CalculateSpellDamageTooltip"   "1"
+            }
+            "quas_damage"
+            {
+                "value"             "0 0 0 0 0 0 0 0 0"
+                "levelkey"          "quaslevel"
+            }
+            "wex_damage"
+            {
+                "value"             "45 90 135 180 225 270 315 360 405 450"
+                "levelkey"          "wexlevel"
+            }
+        }
+    }
+    "invoker_ice_wall_lua"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_ice_wall_lua/invoker_ice_wall_lua.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "MaxLevel"                      "1"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "FightRecapLevel"               "1"
+        "AbilitySound"                  "Hero_Invoker.IceWall.Cast"
+        "AbilityTextureName"            "invoker_ice_wall"
+
+        // Stats
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "23"
+        "AbilityManaCost"               "125"
+        "AbilityCastPoint"              "0.05"
+        "AbilityCastAnimation"          "ACT_INVALID"
+        
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"             "3.0 4.0 5.0 6.0 7.0 8.0 9.0 10.0 11.0 12.0"
+                "levelkey"          "quaslevel"
+            }
+            "slow"
+            {
+                "value"             "-20 -40 -60 -80 -100 -120 -140 -160 -180 -200"
+                "levelkey"          "quaslevel"
+            }
+            "slow_duration"         "2.0"
+            "damage_per_second"
+            {
+                "value"             "30 36 42 48 54 60 66 72 78 84"
+                "levelkey"          "exortlevel"
+                "special_bonus_unique_invoker_ice_wall_dps" "+50"
+            }
+            "tick_interval"         "0.5"
+            "wall_place_distance"   "200"
+            "wall_total_length" 
+            {
+                "value"                     "1200"
+                "affected_by_aoe_increase"  "1"     
+
+            }
+            "wall_width"
+            {
+                "value"                 "105"
+                "affected_by_aoe_increase"  "1"     
+
+            }
+            "glacier_formation_delay"           "1.3"
+            "glacier_formation_speed"           "600"
+        }
+    }
+     "invoker_betrayal_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_betrayal_lua/invoker_betrayal_lua.lua"
+        "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags" "DOTA_UNIT_TARGET_FLAG_NONE"
+        "SpellImmunityType"      "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"   "SPELL_DISPELLABLE_NO"
+        "MaxLevel"               "1"
+        "AbilityUnitDamageType"  "DAMAGE_TYPE_NONE"
+        "AbilityCastRange"       "800"
+        "AbilityCastPoint"       "0.3"
+        "AbilityCooldown"        "20"
+        "AbilityManaCost"        "200"
+        "AbilityTextureName"     "spectre_haunt"
+        "AbilitySound"           "Hero_Spectre.HauntCast"
+        "AbilityValues"
+        {
+             "duration"
+             {
+               "value" "1.5 3 4.5 6 7.5 9 10.5 12"
+                "levelkey"          "quaslevel"
+             }
+        }
+    }
+    "invoker_tornado_blast_lua"
+    {
+        // General
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_tornado_blast_lua/invoker_tornado_blast_lua.lua"
+        "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags" "DOTA_UNIT_TARGET_FLAG_NONE"
+        "SpellImmunityType"      "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"   "SPELL_DISPELLABLE_NO"
+        "MaxLevel"               "1"
+        "AbilityUnitDamageType"  "DAMAGE_TYPE_MAGICAL"
+        "AbilityCastPoint"       "0.3"
+        "AbilityCooldown"        "25"
+        "AbilityManaCost"        "250"
+        "AbilitySound"           "Hero_Invoker.Tornado.Cast"
+        "AbilityTextureName"     "tornado_blast"
+        "AbilityValues"
+        {
+            "cast_range"
+            {
+                "value"     "200 450 700 950 1200 1450 1700 1950"
+                "levelkey"  "quaslevel"
+            }
+            "travel_distance"
+            {
+                "value"     "250 500 750 1000 1250 1500 1750 2000"
+                "levelkey"  "quaslevel"
+            }
+            "damage"
+            {
+                "value"     "125 175 225 275 325 375 425 475"
+                "levelkey"  "quaslevel"
+            }
+            "start_radius"      "100"
+            "end_radius"        "300"
+            "speed"             "900"
+        }
+    }
+    "invoker_power_word_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_power_word_lua/invoker_power_word_lua.lua"
+        "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags" "DOTA_UNIT_TARGET_FLAG_NOT_SELF"
+        "SpellImmunityType"      "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"   "SPELL_DISPELLABLE_YES"
+        "MaxLevel"               "1"
+        "AbilityUnitDamageType"  "DAMAGE_TYPE_NONE"
+        "AbilityCastRange"       "800"
+        "AbilityCastPoint"       "0.3"
+        "AbilityCooldown"        "30"
+        "AbilityManaCost"        "200"
+        "AbilityTextureName"     "witch_doctor_maledict"
+        "AbilityValues"
+        {
+            "armor_bonus"
+            {
+                "value"     "5 6 7 8 9 10 11 12"
+                "levelkey"  "quaslevel"
+            }
+            "magresist_bonus_pct"
+            {
+                "value" "8 9 10 11 12 13 14 15"
+                "levelkey" "quaslevel"
+            }
+            "duration"         "15"
+        }
+    }
+    "invoker_refresher_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_refresher_lua/invoker_refresher_lua.lua"
+        "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "MaxLevel"               "1"
+        "AbilityManaCost"        "300"
+        "AbilityTextureName"     "invoker_refresher"
+        "AbilityValues"
+        {
+            "refresher_duration"
+            {
+                "value"     "0.01"
+            }
+            "AbilityCooldown"
+            {
+                "value"     "301 290 280 250 240 220 200 190"
+                "levelkey"  "wexlevel"
+            }
+        }
+    }
+    "invoker_shroud_of_flames_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_shroud_of_flames_lua/invoker_shroud_of_flames_lua.lua"
+        "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityCastPoint"       "0.3"
+        "AbilityCastRange"       "500"
+        "AbilityCooldown"        "30"
+        "AbilityManaCost"        "250"
+        "AbilityTextureName"     "invoker_shroud_of_flames"
+        "Maxlevel"               "1"
+
+        "AbilityValues" 
+        {
+            "duration"                "40"
+            "damage_trigger_radius"   "400"
+            "damage_start_radius"     "100"
+            "damage_travel_distance"
+            {
+                "value"   "200 230 260 290 320 350 380 410"
+                "levelkey" "exortlevel"
+            }
+            "damage_end_radius"       "125"
+            "damage"
+            {
+                "value"   "8 16 24 32 40 48 56 64"
+                "levelkey" "exortlevel"
+            }
+            "barrier"
+            {
+                "value"   "50 100 150 200 250 300 350 400"
+                "levelkey" "quaslevel"
+            }
+            "flame_speed"             "1050"
+            "damage_shield_radius"
+            {
+                "value"     "100 150 200 250 300 350 400 450"
+                "levelkey" "exortlevel"
+            }
+        }
+    }
+    "invoker_mana_burn_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_mana_burn_lua/invoker_mana_burn_lua.lua"
+        "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"  "DAMAGE_TYPE_PURE"
+        "SpellImmunityType"      "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"   "SPELL_DISPELLABLE_YES"
+        "AbilityCastPoint"       "0.3"
+        "AbilityCastRange"       "600"
+        "AbilityCooldown"        "15"
+        "AbilityManaCost"        "100"
+        "AbilityTextureName"     "nyx_assassin_mana_burn"
+        "maxlevel"               "1"
+
+        "AbilityValues"
+        {
+            "mana_burn"
+            {
+                "value"   "100 150 200 250 300 320 360 400"
+                "levelkey" "wexlevel"
+            }
+            "delay" "0.25"
+            "mana_burn_to_damage_ptc"
+            {
+                "value"  "10 20 30 40 50 60 70 80"
+                "levelkey" "quaslevel"
+            }
+        }
+    }
+    "invoker_mana_burn_aoe_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_mana_burn_lua/invoker_mana_burn_aoe_lua.lua"
+        "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitDamageType"  "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"      "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"   "SPELL_DISPELLABLE_YES"
+        "AbilityCastPoint"       "0.3"
+        "AbilityCastRange"       "600"
+        "AbilityCooldown"        "20"
+        "AbilityManaCost"        "200"
+        "AbilityTextureName"     "nyx_assassin_mana_burn"
+        "maxlevel"               "1"
+
+        "AbilityValues"
+        {
+            "mana_burn"
+            {
+                "value"   "40 80 120 160 200 240"
+                "levelkey" "wexlevel"
+            }
+            "delay" "0.25"
+            "mana_burn_to_damage_ptc"
+            {
+                "value"  "10 20 30 40 50 60 70 80"
+                "levelkey" "quaslevel"
+            }
+            "radius"
+            {
+                "value"         "350"
+                "affected_by_aoe_increase"  "1"
+            }
+        }
+    }
+    "invoker_soul_blast_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_soul_blast_lua/invoker_soul_blast_lua.lua"
+        "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_ENEMY | DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags" "DOTA_UNIT_TARGET_FLAG_NONE"
+        "AbilityUnitDamageType"  "DAMAGE_TYPE_PURE"
+        "SpellImmunityType"      "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"   "SPELL_DISPELLABLE_NO"
+        "AbilityCastPoint"       "0.3"
+        "AbilityCooldown"        "40"
+        "AbilityManaCost"        "300"
+        "AbilityTextureName"     "invoker_soul_blast"
+        "MaxLevel"               "1"
+
+        "AbilityValues"
+        {
+            "AbilityCastRange"
+            {
+                "value"    "400 448 496 544 592 640 688 736"
+                "levelkey" "wexlevel"
+            }
+            "damage"
+            {
+                "value"    "75 150 225 300 375 450 525 600"
+                "levelkey" "exortlevel"
+            }
+            "heal"
+            {
+                "value"    "62.5 125 187.5 250 312.5 375 437.5 500"
+                "levelkey" "quaslevel"
+            }
+        }
+    }
+    "invoker_scout_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_scout_lua/invoker_scout_lua.lua"
+        "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_NONE"
+        "AbilityCastPoint"       "0.3"
+        "AbilityCooldown"        "20"
+        "AbilityManaCost"        "150"
+        "AbilityTextureName"     "beastmaster_call_of_the_wild_hawk"
+        "AbilityCastAnimation"   "ACT_DOTA_CAST_ABILITY_2"
+        "maxlevel"               "1"
+
+        "AbilityValues"
+        {
+            "owl_vision"
+            {
+                "value"   "200 300 400 500 600 700 800 900"
+                "levelkey" "wexlevel"
+            }
+            "owl_speed"
+            {
+                "value"   "200 225 250 300 350 400 450 500"
+                "levelkey" "wexlevel"
+            }
+            "owl_duration"
+            {
+                "value"   "40 50 60 70 80 90 100 110"
+                "levelkey" "wexlevel"
+            }
+            "owl_truesight" "900"
+        }
+    }
+    "invoker_death_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_death_lua/invoker_death_lua.lua"
+        "AbilityBehavior"         "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_NONE"
+        "AbilityTextureName"      "invoker_death"
+        "AbilityCooldown"         "100"
+        "AbilityManaCost"         "150"
+        "AbilityCastAnimation"    "ACT_DOTA_CAST_ABILITY_1"
+        "maxlevel"                "1"
+
+        "AbilityValues"
+        {
+            "duration" 
+            {
+                "value"   "1 2 3 4 5 6 7 8"
+                "levelkey" "wexlevel"
+            }
+        }
+    }
+    "invoker_lightning_shield_lua"
+    {
+        "BaseClass"              "ability_lua"
+        "ScriptFile"             "abilities/invoker/invoker_lightning_shield_lua/invoker_lightning_shield_lua"
+        "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"
+        "AbilityUnitTargetFlags" "DOTA_UNIT_TARGET_FLAG_NOT_ANCIENTS | DOTA_UNIT_TARGET_FLAG_NOT_WARD"
+        "SpellImmunityType"      "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"   "SPELL_DISPELLABLE_YES"
+        "AbilityUnitDamageType"  "DAMAGE_TYPE_MAGICAL"
+        "AbilityCastRange"       "600"
+        "AbilityCastPoint"       "0.3"
+        "AbilityCooldown"        "15"
+        "AbilityManaCost"        "150"
+        "AbilityTextureName"     "item_veil_of_discord"
+        "AbilityCastAnimation"   "ACT_DOTA_CAST_ABILITY_2"
+        "maxlevel"               "1"
+
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"    "135 155 175 195 215 235 255 275"
+                "levelkey" "wexlevel"
+            }
+            "damage_per_second"
+            {
+                "value"    "35 55 65 75 85 95 110 125"
+                "levelkey" "wexlevel"
+            }
+            "duration"
+            {
+                "value"    "15 20 25 30 35 40 45 50"
+                "levelkey" "wexlevel"
+            }
+            "tick_interval" "0.2"
+        }
+    }
+    "invoker_boiling_vapor"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_boiling_vapor"
+        "AbilityTextureName"            "invoker_boiling_vapor"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        
+        "AbilityCastRange"              "800"
+        "AbilityCastPoint"              "0.15"
+        "AbilityCooldown"               "18.0"
+        "AbilityManaCost"               "125"
+        "MaxLevel"                      "1"
+
+        // Современный формат параметров
+        "AbilityValues"
+        {
+            "duration"                  "3.0"
+            "cone_width"                "350"
+            
+            // Скейлинг урона от уровня Exort (1-7)
+            "damage"
+            {
+                "value"    "50 100 150 200 250 300 350 400"
+                "levelkey" "exortlevel"
+            }
+            
+            // Скейлинг замедления от уровня Quas (1-7)
+            "slow_pct"                  
+            {
+                "value"    "10 15 20 25 30 35 40 45"
+                "levelkey" "quaslevel"
+            }
+            
+            // Скейлинг длительности стана от уровня Quas (1-8)
+            "stun_duration"             
+            {
+                "value"    "0.2 0.3 0.4 0.6 0.8 1.0 1.2 1.4"
+                "levelkey" "quaslevel"
+            }
+        }
+    }
+    "invoker_plasma_thrust"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_plasma_thrust"
+        "AbilityTextureName"            "invoker_plasma_thrust"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        
+        "AbilityCastRange"              "1300"
+        "AbilityCastPoint"              "0.1"
+        "AbilityCooldown"               "22.0"
+        "AbilityManaCost"               "150"
+        "MaxLevel"                      "1"
+
+        "AbilityValues"
+        {
+            "speed"                     "2000"
+            "width"                     "200"
+            
+            // Дальность рывка увеличивается от Wex (1-7)
+            "dash_range"
+            {
+                "value"    "600 700 800 900 1000 1100 1200 1300"
+                "levelkey" "wexlevel"
+            }
+            
+            // Длительность дизарма увеличивается от Wex (1-7)
+            "disarm_duration"
+            {
+                "value"    "1.3 1.5 1.8 2.1 2.4 2.7 3.0 3.3"
+                "levelkey" "wexlevel"
+            }
+            
+            // Магический урон увеличивается от Exort (1-7)
+            "damage"
+            {
+                "value"    "80 120 180 240 300 360 420 480"
+                "levelkey" "exortlevel"
+            }
+        }
+    }
+    "invoker_magnetic_flare"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_magnetic_flare"
+        "AbilityTextureName"            "invoker_magnetic_flare"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        
+        "AbilityCastRange"              "700"
+        "AbilityCastPoint"              "0.2"
+        "AbilityCooldown"               "25.0"
+        "AbilityManaCost"               "175"
+        "MaxLevel"                      "1"
+
+        "AbilityValues"
+        {
+            "radius"                    "375"
+            
+            // Магический урон зависит от Exort (1-7)
+            "damage"  
+            {
+                "value"    "80 130 180 230 280 300 330 380"
+                "levelkey" "exortlevel"
+            }
+            
+            // Количество сжигаемой маны зависит от Wex (1-7)
+            "mana_burn"
+            {
+                "value"    "50 80 110 140 170 200 230 250"
+                "levelkey" "wexlevel"
+            }
+            
+            // Замедление скорости атаки зависит от Quas (1-7)
+            "attack_slow"
+            {
+                "value"    "-20 -30 -40 -50 -60 -70 -80 -90"
+                "levelkey" "quaslevel"
+            }
+            
+            // Время жизни остаточной зоны замедления
+            "zone_duration"             "3.0"
+        }
+    }
+    "invoker_thermal_beam"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_thermal_beam"
+        "AbilityTextureName"            "invoker_thermal_beam"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        
+        "AbilityCastRange"              "1100"
+        "AbilityCastPoint"              "0.25"
+        "AbilityCooldown"               "20.0"
+        "AbilityManaCost"               "160"
+        "MaxLevel"                      "1"
+
+        "AbilityValues"
+        {
+            "beam_width"                "150"
+            "duration"                  "3.5"
+            
+            // Чистый урон зависит от Exort (1-7)
+            "damage"                    
+            {
+                "value"    "80 100 150 200 250 300 350 400"
+                "levelkey" "exortlevel"
+            }
+            
+            // Снижение сопротивления магии зависит от Exort (1-7)
+            "magic_reduce"              
+            {
+                "value"    "-5 -10 -15 -20 -25 -30 -35 -40"
+                "levelkey" "exortlevel"
+            }
+            
+            // Радиус финального теплового взрыва зависит от Wex (1-7)
+            "explosion_radius"          
+            {
+                "value"    "180 200 230 260 290 320 350 380"
+                "levelkey" "wexlevel"
+            }
+        }
+    }
+    "invoker_magma_fracture"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_magma_fracture"
+        "AbilityTextureName"            "invoker_magma_fracture"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        
+        "AbilityCastRange"              "1000"
+        "AbilityCastPoint"              "0.3"
+        "AbilityCooldown"               "24.0"
+        "AbilityManaCost"               "175"
+        "MaxLevel"                      "1"
+
+        "precache"
+        {
+            "particle"  "particles/units/heroes/hero_elder_titan/elder_titan_earth_splitter_b.vpcf"
+            "particle"  "particles/units/heroes/hero_invoker/invoker_chaos_meteor_burn.vpcf"
+            "particle"  "particles/units/heroes/hero_ember_spirit/ember_spirit_hit.vpcf"
+            "particle"  "particles/generic_gameplay/generic_stunned.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "width"                     "200"
+            "duration"                  "3.0"
+            
+            "damage"
+            {
+                "value"                 "50 100 150 200 250 300 350 400"
+                "levelkey"              "exortlevel"
+            }
+            
+            "slow_pct"
+            {
+                "value"                 "15 20 25 30 35 40 45 50"
+                "levelkey"              "quaslevel"
+            }
+            
+            "stun_duration"
+            {
+                "value"                 "0.4 0.6 0.8 1.0 1.2 1.4 1.5 1.6"
+                "levelkey"              "quaslevel"
+            }
+        }
+    }
+    "invoker_magnetic_singularity_custom"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/invoker/invoker_magnetic_singularity_custom"
+        "AbilityTextureName"            "enigma_black_hole"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        "AbilityCastRange"              "850"
+        "AbilityCastPoint"              "0.2"
+        "AbilityCooldown"               "22.0"
+        "AbilityManaCost"               "175"
+        "MaxLevel"                      "1"
+
+        "AbilityValues"
+        {
+            "radius"                    "375"
+            "pull_duration"
+            {
+                "value"    "1.5 1.8 2.1 2.4 2.7 3.0 3.3 3.6"
+                "levelkey" "wexlevel"
+            }
+            "explosion_damage"
+            {
+                "value"    "120 180 240 300 360 420 480 540"
+                "levelkey" "exortlevel"
+            }
+        }
+    }
+}

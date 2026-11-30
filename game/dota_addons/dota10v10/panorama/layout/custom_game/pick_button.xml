@@ -1,0 +1,3538 @@
+<root>
+
+    <styles>
+
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+
+        <include src="file://{resources}/styles/custom_game/pick_menu.css" /> 
+
+    </styles>
+
+    <scripts>
+
+        <include src="file://{resources}/scripts/custom_game/pick_menu.js" />
+
+    </scripts>
+
+
+
+    <Panel class="MainContainer" hittest="false">
+
+        <Button id="CustomPickButton" class="ButtonBevel" onactivate="ToggleMenu()">
+
+            <Label text="МЕНЮ ВЫБОРА" />
+
+        </Button>
+
+
+
+        <Panel id="CustomMenuRoot" hittest="true">
+
+            <Panel id="LeftZone">
+
+                <Label text="ВЫБОР ГЕРОЯ" class="ZoneLabel" />
+
+                
+
+                <Panel id="AttributeButtons">
+
+                    <Button class="AttrBtn Strength" onactivate="OnAttrFilter('strength')"><Image src="s2r://panorama/images/primary_attribute_icons/primary_attribute_icon_strength_psd.vtex" /></Button>
+
+                    <Button class="AttrBtn Agility" onactivate="OnAttrFilter('agility')"><Image src="s2r://panorama/images/primary_attribute_icons/primary_attribute_icon_agility_psd.vtex" /></Button>
+
+                    <Button class="AttrBtn Intelligence" onactivate="OnAttrFilter('intelligence')"><Image src="s2r://panorama/images/primary_attribute_icons/primary_attribute_icon_intelligence_psd.vtex" /></Button>
+
+                    <Button class="AttrBtn Universal" onactivate="OnAttrFilter('universal')"><Image src="s2r://panorama/images/primary_attribute_icons/primary_attribute_icon_all_psd.vtex" /></Button>
+
+                </Panel>
+
+                <Panel id="HeroesScrollContainer">
+
+
+
+                    <Panel id="HeroesGrid">
+
+                        <Button class="HeroCard agility CustomGreen" onactivate="OnHeroSelected('accursed_demon')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_accursed_demon_png.vtex" />
+
+                            <Label text="A. DEMON" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility CustomGreen" onactivate="OnHeroSelected('abyss_sword')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_abyss_sword_png.vtex" />
+
+                            <Label text="ABYSS SWORD" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility CustomGreen" onactivate="OnHeroSelected('Akame')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_Akame_png.vtex" />
+
+                            <Label text="AKAME" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility CustomGreen" onactivate="OnHeroSelected('akashi')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_akashi_png.vtex" />
+
+                            <Label text="AKASHI" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence CustomGreen" onactivate="OnHeroSelected('felix')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_felix_png.vtex" />
+
+                            <Label text="FELIX" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility CustomGreen" onactivate="OnHeroSelected('frisk')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_frisk_png.vtex" />
+
+                            <Label text="FRISK" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence CustomGreen" onactivate="OnHeroSelected('kelthuzad')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_kelthuzad_png.vtex" />
+
+                            <Label text="KEL'THUZAD" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence CustomGreen" onactivate="OnHeroSelected('megumin')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_megumin_png.vtex" />
+
+                            <Label text="MEGUMIN" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence CustomGreen" onactivate="OnHeroSelected('merlin')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_merlin_png.vtex" />
+
+                            <Label text="MERLIN" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('migi')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_migi_png.vtex" />
+
+                            <Label text="MIGI" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility CustomGreen" onactivate="OnHeroSelected('polnaref')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_polnaref_png.vtex" />
+
+                            <Label text="POLNAREFF" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence CustomGreen" onactivate="OnHeroSelected('pump')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_pump_png.vtex" />
+
+                            <Label text="PUMP" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('pyramide')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_pyramide_png.vtex" />
+
+                            <Label text="PYRAMID" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('saitama')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_saitama_png.vtex" />
+
+                            <Label text="SAITAMA" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('scp173')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_scp173.vtex" />
+
+                            <Label text="SCP-173" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('scp192')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_scp192.vtex" />
+
+                            <Label text="SCP-682" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility CustomGreen" onactivate="OnHeroSelected('sword_master')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_sword_master_png.vtex" />
+
+                            <Label text="SWORD MASTER" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('venom')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_venom_png.vtex" />
+
+                            <Label text="VENOM" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('aang')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_aang.vtex" />
+
+                            <Label text="Аанг" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('abdul')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_abdul.vtex" />
+
+                            <Label text="Абдулов" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('azazin')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_azazin.vtex" />
+
+                            <Label text="Азазин" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility CustomGreen" onactivate="OnHeroSelected('aomine')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_aomine_png.vtex" />
+
+                            <Label text="Аомине" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('ashab_tamaev')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_ashab_tamaev.vtex" />
+
+                            <Label text="Асхаб Тамаев" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('ayano')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_ayano.vtex" />
+
+                            <Label text="Аяно" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('bigrussianboss')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_bigrussianboss.vtex" />
+
+                            <Label text="БигРашенБосс" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('gachi')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_gachi.vtex" />
+
+                            <Label text="Билли Херингтон" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('bukin')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_bukin.vtex" />
+
+                            <Label text="Букин" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('v1lat')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_v1lat.vtex" />
+
+                            <Label text="В1лат" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('valakas')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_valakas.vtex" />
+
+                            <Label text="Валакас" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('van')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_van.vtex" />
+
+                            <Label text="Ван" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('versuta')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_versuta.vtex" />
+
+                            <Label text="Версута" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('vjlink')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_vjlink.vtex" />
+
+                            <Label text="Вжлинк" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('garold')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_garold.vtex" />
+
+                            <Label text="Гарольд" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('guts')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_guts.vtex" />
+
+                            <Label text="Гатс" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('gitelman')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_gitelman.vtex" />
+
+                            <Label text="Гительман" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('gojo')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_gojo.vtex" />
+
+                            <Label text="Годжо" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('goku')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_goku.vtex" />
+
+                            <Label text="Гоку" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('golovach')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_golovach.vtex" />
+
+                            <Label text="Головач" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('homunculus')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_homunculus.vtex" />
+
+                            <Label text="Гомункул" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('gorin')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_gorin.vtex" />
+
+                            <Label text="Горин" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('gorshok')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_gorshok.vtex" />
+
+                            <Label text="Горшок" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('grem')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_grem.vtex" />
+
+                            <Label text="Грем" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('johncena')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_johncena.vtex" />
+
+                            <Label text="Джон Сина" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal CustomGreen" onactivate="OnHeroSelected('mina')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_mina.vtex" />
+
+                            <Label text="Димон Мина" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('dio')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_dio.vtex" />
+
+                            <Label text="Дио Брандо" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('doljan')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_doljan.vtex" />
+
+                            <Label text="Должанский" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('druzhko')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_druzhko.vtex" />
+
+                            <Label text="Дружко" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('durov')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_durov.vtex" />
+
+                            <Label text="Дуров" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomYellow" onactivate="OnHeroSelected('stone_dwayne')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_stone_dwayne.vtex" />
+
+                            <Label text="Дуэйн" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('bogdan')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_bogdan.vtex" />
+
+                            <Label text="Дядя Богдан" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('vernon')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_vernon.vtex" />
+
+                            <Label text="Дядя Вернон" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('evrei')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_evrei.vtex" />
+
+                            <Label text="Еврей" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('mum')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_mum.vtex" />
+
+                            <Label text="Жирная Мамка" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('zema')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_zema.vtex" />
+
+                            <Label text="Зема" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('illidan')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_illidan.vtex" />
+
+                            <Label text="Иллидан" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('kadet')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_kadet.vtex" />
+
+                            <Label text="Кадет" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('kakashi')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_kakashi.vtex" />
+
+                            <Label text="Какаши" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('bullet')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_bullet.vtex" />
+
+                            <Label text="Кама Пуля" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('kaneki')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_kaneki.vtex" />
+
+                            <Label text="Канеки" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility CustomYellow" onactivate="OnHeroSelected('kirito')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_kirito.vtex" />
+
+                            <Label text="Кирито" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('kise')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_kise.vtex" />
+
+                            <Label text="Кисе" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('klichko')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_klichko.vtex" />
+
+                            <Label text="Кличко" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal CustomYellow" onactivate="OnHeroSelected('rat')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_rat.vtex" />
+
+                            <Label text="Крыса" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('kudes')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_kudes.vtex" />
+
+                            <Label text="Кудес" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('kurumi')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_kurumi.vtex" />
+
+                            <Label text="Куруми" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence CustomGreen" onactivate="OnHeroSelected('midorima')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_midorima.vtex" />
+
+                            <Label text="Мидорима" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('girl')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_girl.vtex" />
+
+                            <Label text="Мирай" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('monika')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_monika.vtex" />
+
+                            <Label text="Моника" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence CustomYellow" onactivate="OnHeroSelected('morgenshtern')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_morgenshtern.vtex" />
+
+                            <Label text="Моргенштерн" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('murasakibara')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_murasakibara_png.vtex" />
+
+                            <Label text="Мурасакибара" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomYellow" onactivate="OnHeroSelected('navalny')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_navalny.vtex" />
+
+                            <Label text="Навальный" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('knuckles')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_knuckles.vtex" />
+
+                            <Label text="Наклз" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('never')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_never.vtex" />
+
+                            <Label text="Невер" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('nix_streamer')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_nix_streamer.vtex" />
+
+                            <Label text="Никс" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('nolik')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_nolik.vtex" />
+
+                            <Label text="Нолик" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('ns')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_ns.vtex" />
+
+                            <Label text="НС" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('overlord')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_overlord.vtex" />
+
+                            <Label text="Оверлорд" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence CustomGreen" onactivate="OnHeroSelected('overlord_anime')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_overlord_anime.vtex" />
+
+                            <Label text="Оверлорд Аниме" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('pocik')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_pocik.vtex" />
+
+                            <Label text="Опасный Поцык" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('ponasenkov')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_ponasenkov.vtex" />
+
+                            <Label text="Панасенков" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('papich')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_papich.vtex" />
+
+                            <Label text="Папич" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('pistoletov')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_pistoletov.vtex" />
+
+                            <Label text="Пистолетов" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('custom_oracle')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_custom_oracle_png.vtex" />
+
+                            <Label text="Повелитель ануса" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('poroshenko')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_poroshenko.vtex" />
+
+                            <Label text="Порошенко" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('puchkov')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_puchkov.vtex" />
+
+                            <Label text="Пучков" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal CustomGreen" onactivate="OnHeroSelected('pucci')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_pucci.vtex" />
+
+                            <Label text="Пуччи" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence CustomYellow" onactivate="OnHeroSelected('ram')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_ram.vtex" />
+
+                            <Label text="Рам" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('red21')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_red21.vtex" />
+
+                            <Label text="Ред21" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('ranger')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_ranger.vtex" />
+
+                            <Label text="Рейнджер" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('rem')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_rem.vtex" />
+
+                            <Label text="Рем" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('ricardo')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_ricardo.vtex" />
+
+                            <Label text="Рикардо Милос" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('rin')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_rin.vtex" />
+
+                            <Label text="Рин" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('robbie')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_robbie.vtex" />
+
+                            <Label text="Роби" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('ruby')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_ruby.vtex" />
+
+                            <Label text="Руби" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('sasake')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_sasake.vtex" />
+
+                            <Label text="Саске" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('serega_pirat')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_serega_pirat.vtex" />
+
+                            <Label text="Серега Пират" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('silver')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_silver.vtex" />
+
+                            <Label text="СилверНейм" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('slidan')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_slidan.vtex" />
+
+                            <Label text="Слидан" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('sobolev')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_sobolev.vtex" />
+
+                            <Label text="Соболев" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('old_god')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_old_god.vtex" />
+
+                            <Label text="Старый Бог" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('stray')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_stray.vtex" />
+
+                            <Label text="Стрей" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('tailer')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_tailer.vtex" />
+
+                            <Label text="Тайлер" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('tereshin')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_tereshin.vtex" />
+
+                            <Label text="Терешин" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('train_thomas')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_train_thomas.vtex" />
+
+                            <Label text="Томас" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('travoman')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_travoman.vtex" />
+
+                            <Label text="Травоман" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength CustomGreen" onactivate="OnHeroSelected('face')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_face.vtex" />
+
+                            <Label text="Фейс" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('freddy')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_freddy.vtex" />
+
+                            <Label text="Фредди" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('haku')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_haku.vtex" />
+
+                            <Label text="Хаку" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard universal" onactivate="OnHeroSelected('hisoka')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_hisoka.vtex" />
+
+                            <Label text="Хисока" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('hovan')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_hovan.vtex" />
+
+                            <Label text="Хованский" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('horo')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_horo.vtex" />
+
+                            <Label text="Хоро" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('gypsy')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_gypsy.vtex" />
+
+                            <Label text="Цыган" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('thomas_bebra')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_thomas_bebra.vtex" />
+
+                            <Label text="Шелби" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard strength" onactivate="OnHeroSelected('edwardbill')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_edwardbill.vtex" />
+
+                            <Label text="Эдвард Биль" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('jull')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_jull.vtex" />
+
+                            <Label text="Юлиус" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard agility" onactivate="OnHeroSelected('yuno')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_yuno.vtex" />
+
+                            <Label text="Юно" class="HeroNameLabel" />
+
+                        </Button>
+
+
+
+                        <Button class="HeroCard intelligence" onactivate="OnHeroSelected('yakubovich')">
+
+                            <Image id="HeroIcon" src="s2r://panorama/images/heroes/npc_dota_hero_yakubovich.vtex" />
+
+                            <Label text="Якубович" class="HeroNameLabel" />
+
+                        </Button>
+
+                    </Panel>
+
+                </Panel>
+
+            </Panel>
+
+ 
+
+            <Panel id="RightZone">
+
+                <Label text="СПОСОБНОСТИ" class="ZoneLabel" />
+
+                
+
+                <Panel id="Abilities_venom" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="venom_tentacle" onmouseover="DOTAShowAbilityTooltip('venom_tentacle')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="venom_sadist" onmouseover="DOTAShowAbilityTooltip('venom_sadist')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="venom_punishment" onmouseover="DOTAShowAbilityTooltip('venom_punishment')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="venom_hunger" onmouseover="DOTAShowAbilityTooltip('venom_hunger')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_migi" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="migi_inside" onmouseover="DOTAShowAbilityTooltip('migi_inside')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="migi_bubble" onmouseover="DOTAShowAbilityTooltip('migi_bubble')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="migi_speed" onmouseover="DOTAShowAbilityTooltip('migi_speed')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="migi_death" onmouseover="DOTAShowAbilityTooltip('migi_death')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="migi_mutation" onmouseover="DOTAShowAbilityTooltip('migi_mutation')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="migi_aghanim_ability" class="AghanimsIcon" onmouseover="DOTAShowAbilityTooltip('migi_aghanim_ability')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_pyramide" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="pyramide_wires" onmouseover="DOTAShowAbilityTooltip('pyramide_wires')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pyramide_sud" onmouseover="DOTAShowAbilityTooltip('pyramide_sud')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pyramide_fault" onmouseover="DOTAShowAbilityTooltip('pyramide_fault')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pyramide_passive" onmouseover="DOTAShowAbilityTooltip('pyramide_passive')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pyramide_ultimate" onmouseover="DOTAShowAbilityTooltip('pyramide_ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_murasakibara" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="murasakibara_the_pillar" onmouseover="DOTAShowAbilityTooltip('murasakibara_the_pillar')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="murasakibara_vice_claw" onmouseover="DOTAShowAbilityTooltip('murasakibara_vice_claw')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="murasakibara_absolute_defense" onmouseover="DOTAShowAbilityTooltip('murasakibara_absolute_defense')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="murasakibara_thors_hammer" onmouseover="DOTAShowAbilityTooltip('murasakibara_thors_hammer')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="murasakibara_zone" onmouseover="DOTAShowAbilityTooltip('murasakibara_zone')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="murasakibara_power_dunk" onmouseover="DOTAShowAbilityTooltip('murasakibara_power_dunk')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_saitama" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="saitama_fast_attack" onmouseover="DOTAShowAbilityTooltip('saitama_fast_attack')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="saitama_jump" onmouseover="DOTAShowAbilityTooltip('saitama_jump')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="saitama_kick" onmouseover="DOTAShowAbilityTooltip('saitama_kick')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="saitama_lemiter" onmouseover="DOTAShowAbilityTooltip('saitama_lemiter')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="saitama_punch" onmouseover="DOTAShowAbilityTooltip('saitama_punch')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="saitama_react" class="AghanimsIcon" onmouseover="DOTAShowAbilityTooltip('saitama_react')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_accursed_demon" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="accursed_demon_dark_prominence" onmouseover="DOTAShowAbilityTooltip('accursed_demon_dark_prominence')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="accursed_demon_dies_irae" onmouseover="DOTAShowAbilityTooltip('accursed_demon_dies_irae')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="accursed_demon_hellblaze" onmouseover="DOTAShowAbilityTooltip('accursed_demon_hellblaze')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="accursed_demon_trillion_dark" onmouseover="DOTAShowAbilityTooltip('accursed_demon_trillion_dark')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="accursed_demon_demon_edge" onmouseover="DOTAShowAbilityTooltip('accursed_demon_demon_edge')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="accursed_demon_assault_mode" onmouseover="DOTAShowAbilityTooltip('accursed_demon_assault_mode')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_sword_master" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="sword_master_sweep" onmouseover="DOTAShowAbilityTooltip('sword_master_sweep')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sword_master_thrust" onmouseover="DOTAShowAbilityTooltip('sword_master_thrust')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sword_master_tap" onmouseover="DOTAShowAbilityTooltip('sword_master_tap')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sword_master_arbiter" onmouseover="DOTAShowAbilityTooltip('sword_master_arbiter')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    
+
+                    <DOTAAbilityImage abilityname="sword_master_chop_kill_with_one_sword" onmouseover="DOTAShowAbilityTooltip('sword_master_chop_kill_with_one_sword')" onmouseout="DOTAHideAbilityTooltip()" />    
+
+                    <DOTAAbilityImage abilityname="sword_master_chop_kill_everyone_in_world" onmouseover="DOTAShowAbilityTooltip('sword_master_chop_kill_everyone_in_world')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sword_master_chop_rage_nlade_soars_the_sky" onmouseover="DOTAShowAbilityTooltip('sword_master_chop_rage_nlade_soars_the_sky')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sword_master_chop_swift_incomparable_swordsmanship" onmouseover="DOTAShowAbilityTooltip('sword_master_chop_swift_incomparable_swordsmanship')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_akashi" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="akashi_absolute_command" onmouseover="DOTAShowAbilityTooltip('akashi_absolute_command')" />
+
+                    <DOTAAbilityImage abilityname="akashi_zugzwang" onmouseover="DOTAShowAbilityTooltip('akashi_zugzwang')" />
+
+                    <DOTAAbilityImage abilityname="perfect_pass" onmouseover="DOTAShowAbilityTooltip('perfect_pass')" />
+
+                    <DOTAAbilityImage abilityname="perfect_rhythmic_play" onmouseover="DOTAShowAbilityTooltip('perfect_rhythmic_play')" />
+
+                    <DOTAAbilityImage abilityname="eye_of_foresight" onmouseover="DOTAShowAbilityTooltip('eye_of_foresight')" />
+
+                    <DOTAAbilityImage abilityname="akashi_zone_flow" onmouseover="DOTAShowAbilityTooltip('akashi_zone_flow')" />
+
+                    <DOTAAbilityImage abilityname="akashi_second_personality" onmouseover="DOTAShowAbilityTooltip('akashi_second_personality')" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_Akame" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Akame_slice" onmouseover="DOTAShowAbilityTooltip('Akame_slice')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Akame_Obraz" onmouseover="DOTAShowAbilityTooltip('Akame_Obraz')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="akame_attack_series" onmouseover="DOTAShowAbilityTooltip('akame_attack_series')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Akame_jump" onmouseover="DOTAShowAbilityTooltip('Akame_jump')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Akame_cursed_blade" onmouseover="DOTAShowAbilityTooltip('Akame_cursed_blade')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_aomine" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="aomine_streetball_freestyle" onmouseover="DOTAShowAbilityTooltip('aomine_streetball_freestyle')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aomine_speed_dribble" onmouseover="DOTAShowAbilityTooltip('aomine_speed_dribble')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aomine_vanishing_agility" onmouseover="DOTAShowAbilityTooltip('aomine_vanishing_agility')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aomine_formless_shot" onmouseover="DOTAShowAbilityTooltip('aomine_formless_shot')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aomine_the_zone" onmouseover="DOTAShowAbilityTooltip('aomine_the_zone')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aomine_absolute_ace" onmouseover="DOTAShowAbilityTooltip('aomine_absolute_ace')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_frisk" class="AbilityGroup FriskSpecialLayout">
+
+    
+
+                    <Panel class="FriskRow">
+
+                        <Label text="PACIFIST" class="FriskRowLabel PacifistLabel" />
+
+                        <DOTAAbilityImage abilityname="frisk_mercy" onmouseover="DOTAShowAbilityTooltip('frisk_mercy')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="frisk_save" onmouseover="DOTAShowAbilityTooltip('frisk_save')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="frisk_toriel_pie" onmouseover="DOTAShowAbilityTooltip('frisk_toriel_pie')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="frisk_seven_souls" onmouseover="DOTAShowAbilityTooltip('frisk_seven_souls')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="frisk_pacifist_ultimate_upgrade" onmouseover="DOTAShowAbilityTooltip('frisk_pacifist_ultimate_upgrade')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    </Panel>
+
+
+
+                    <Panel class="FriskRow">
+
+                        <Label text="NEUTRAL" class="FriskRowLabel NeutralLabel" />
+
+                        <DOTAAbilityImage abilityname="frisk_stick" onmouseover="DOTAShowAbilityTooltip('frisk_stick')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="frisk_check" onmouseover="DOTAShowAbilityTooltip('frisk_check')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="frisk_encourage" onmouseover="DOTAShowAbilityTooltip('frisk_encourage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="frisk_pacifist_trigger" onmouseover="DOTAShowAbilityTooltip('frisk_pacifist_trigger')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="frisk_neutral_marker" onmouseover="DOTAShowAbilityTooltip('frisk_neutral_marker')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="frisk_load" onmouseover="DOTAShowAbilityTooltip('frisk_load')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    </Panel>
+
+
+
+                    <Panel class="FriskRow">
+
+                        <Label text="GENOCIDE" class="FriskRowLabel GenocideLabel" />
+
+                        <DOTAAbilityImage abilityname="little_devil" onmouseover="DOTAShowAbilityTooltip('little_devil')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="rip_and_tear" onmouseover="DOTAShowAbilityTooltip('rip_and_tear')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="silent_kill" onmouseover="DOTAShowAbilityTooltip('silent_kill')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                        <DOTAAbilityImage abilityname="chara_ultimate" onmouseover="DOTAShowAbilityTooltip('chara_ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    </Panel>
+
+
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_polnaref" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="polnaref_stand" onmouseover="DOTAShowAbilityTooltip('polnaref_stand')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="polnaref_battle_exp" onmouseover="DOTAShowAbilityTooltip('polnaref_battle_exp')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="polnaref_ragess" onmouseover="DOTAShowAbilityTooltip('polnaref_ragess')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    
+
+                    <DOTAAbilityImage abilityname="polnaref_stand_inside" class="AghanimsIcon" onmouseover="DOTAShowAbilityTooltip('polnaref_stand_inside')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    
+
+                    <DOTAAbilityImage abilityname="polnaref_requeim" onmouseover="DOTAShowAbilityTooltip('polnaref_requeim')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_abyss_sword" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="abyss_sword_rush_night_sword_qi" onmouseover="DOTAShowAbilityTooltip('abyss_sword_rush_night_sword_qi')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="abyss_sword_out_of_sheath" onmouseover="DOTAShowAbilityTooltip('abyss_sword_out_of_sheath')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="abyss_sword_hidden_sharp" onmouseover="DOTAShowAbilityTooltip('abyss_sword_hidden_sharp')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="abyss_sword_rush_night_sally" onmouseover="DOTAShowAbilityTooltip('abyss_sword_rush_night_sally')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_megumin" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Megumin_armageddon" onmouseover="DOTAShowAbilityTooltip('Megumin_armageddon')" />
+
+                    <DOTAAbilityImage abilityname="megumin_meteor" onmouseover="DOTAShowAbilityTooltip('megumin_meteor')" />
+
+                    <DOTAAbilityImage abilityname="Megumin_mana_aura" onmouseover="DOTAShowAbilityTooltip('Megumin_mana_aura')" />
+
+                    <DOTAAbilityImage abilityname="Megumin_ExplosionMagic" onmouseover="DOTAShowAbilityTooltip('Megumin_ExplosionMagic')" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_merlin" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="merlin_light_of_annihilation" onmouseover="DOTAShowAbilityTooltip('merlin_light_of_annihilation')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="merlin_purgatory_orb" onmouseover="DOTAShowAbilityTooltip('merlin_purgatory_orb')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="merlin_absolute_cancel" onmouseover="DOTAShowAbilityTooltip('merlin_absolute_cancel')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="merlin_infinity" onmouseover="DOTAShowAbilityTooltip('merlin_infinity')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="merlin_mystic_field" onmouseover="DOTAShowAbilityTooltip('merlin_mystic_field')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_felix" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Felix_WaterStream" onmouseover="DOTAShowAbilityTooltip('Felix_WaterStream')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Felix_ItsATrap" onmouseover="DOTAShowAbilityTooltip('Felix_ItsATrap')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Felix_NyashaCat" onmouseover="DOTAShowAbilityTooltip('Felix_NyashaCat')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Felix_water_block" onmouseover="DOTAShowAbilityTooltip('Felix_water_block')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Felix_WaterShield" onmouseover="DOTAShowAbilityTooltip('Felix_WaterShield')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_pump" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="pump_charm" onmouseover="DOTAShowAbilityTooltip('pump_charm')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pump_sugar" onmouseover="DOTAShowAbilityTooltip('pump_sugar')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pump_skid" onmouseover="DOTAShowAbilityTooltip('pump_skid')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pump_spooky" onmouseover="DOTAShowAbilityTooltip('pump_spooky')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_kelthuzad" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="kelthuzad_die_and_decripify" onmouseover="DOTAShowAbilityTooltip('kelthuzad_die_and_decripify')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kelthuzad_zombie" onmouseover="DOTAShowAbilityTooltip('kelthuzad_zombie')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kelthuzad_king_blood" onmouseover="DOTAShowAbilityTooltip('kelthuzad_king_blood')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kelthuzad_cold_undead" onmouseover="DOTAShowAbilityTooltip('kelthuzad_cold_undead')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    
+
+                    <DOTAAbilityImage abilityname="kelthuzad_chain" class="ShardIcon" onmouseover="DOTAShowAbilityTooltip('kelthuzad_chain')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    
+
+                    <DOTAAbilityImage abilityname="kelthuzad_death_knight" onmouseover="DOTAShowAbilityTooltip('kelthuzad_death_knight')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_custom_oracle" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="oracle_the_prophecy" onmouseover="DOTAShowAbilityTooltip('oracle_the_prophecy')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="oracle_touch_of_fate" onmouseover="DOTAShowAbilityTooltip('oracle_touch_of_fate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="oracle_rain_of_destiny_custom" onmouseover="DOTAShowAbilityTooltip('oracle_rain_of_destiny_custom')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="oracle_bestow_hope" onmouseover="DOTAShowAbilityTooltip('oracle_bestow_hope')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="oracle_ethereal_distributor" onmouseover="DOTAShowAbilityTooltip('oracle_ethereal_distributor')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="oracle_astral_help" onmouseover="DOTAShowAbilityTooltip('oracle_astral_help')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_midorima" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="midorima_perfect_shot" onmouseover="DOTAShowAbilityTooltip('midorima_perfect_shot')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="midorima_absolute_lock" onmouseover="DOTAShowAbilityTooltip('midorima_absolute_lock')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="midorima_generation_of_miracles" onmouseover="DOTAShowAbilityTooltip('midorima_generation_of_miracles')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="midorima_horoscope" onmouseover="DOTAShowAbilityTooltip('midorima_horoscope')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="midorima_flow" onmouseover="DOTAShowAbilityTooltip('midorima_flow')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="midorima_absolute_territory" onmouseover="DOTAShowAbilityTooltip('midorima_absolute_territory')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="Abilities_kise" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="kise_flash_imitation" onmouseover="DOTAShowAbilityTooltip('kise_flash_imitation')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kise_perfect_steal" onmouseover="DOTAShowAbilityTooltip('kise_perfect_steal')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rubick_steal_spell_lua" onmouseover="DOTAShowAbilityTooltip('rubick_steal_spell_lua')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rubick_empty_1_lua" onmouseover="DOTAShowAbilityTooltip('rubick_empty_1_lua')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kise_zone" onmouseover="DOTAShowAbilityTooltip('kise_zone')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gameplay_generation_of_miracles_select" onmouseover="DOTAShowAbilityTooltip('gameplay_generation_of_miracles_select')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Bukin -->
+
+                <Panel id="Abilities_bukin" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Bukin_HatTrickLeatherBall" onmouseover="DOTAShowAbilityTooltip('Bukin_HatTrickLeatherBall')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Bukin_Spears" onmouseover="DOTAShowAbilityTooltip('Bukin_Spears')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Bukin_Rage" onmouseover="DOTAShowAbilityTooltip('Bukin_Rage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="bukin_clubnogirls" onmouseover="DOTAShowAbilityTooltip('bukin_clubnogirls')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- BigRussianBoss -->
+
+                <Panel id="Abilities_bigrussianboss" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="BigRussianBoss_Vape" onmouseover="DOTAShowAbilityTooltip('BigRussianBoss_Vape')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="BigRussianBoss_prank" onmouseover="DOTAShowAbilityTooltip('BigRussianBoss_prank')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="BigRussianBoss_Steb" onmouseover="DOTAShowAbilityTooltip('BigRussianBoss_Steb')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="BigRussianBoss_test" onmouseover="DOTAShowAbilityTooltip('BigRussianBoss_test')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="bigrussianboss_spise" onmouseover="DOTAShowAbilityTooltip('bigrussianboss_spise')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- SCP-682 -->
+
+                <Panel id="Abilities_scp192" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="scp682_bite" onmouseover="DOTAShowAbilityTooltip('scp682_bite')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="scp682_rage" onmouseover="DOTAShowAbilityTooltip('scp682_rage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="scp682_plot" onmouseover="DOTAShowAbilityTooltip('scp682_plot')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="scp682_ultimate" onmouseover="DOTAShowAbilityTooltip('scp682_ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Versuta -->
+
+                <Panel id="Abilities_versuta" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Versuta_son_dog" onmouseover="DOTAShowAbilityTooltip('Versuta_son_dog')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Versuta_dog_change" onmouseover="DOTAShowAbilityTooltip('Versuta_dog_change')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Versuta_Rage" onmouseover="DOTAShowAbilityTooltip('Versuta_Rage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Versuta_pudge" onmouseover="DOTAShowAbilityTooltip('Versuta_pudge')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pudge_rot_custom" onmouseover="DOTAShowAbilityTooltip('pudge_rot_custom')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="versuta_dismember" onmouseover="DOTAShowAbilityTooltip('versuta_dismember')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Kirill Tereshin -->
+
+                <Panel id="Abilities_tereshin" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Kirill_GiantArms" onmouseover="DOTAShowAbilityTooltip('Kirill_GiantArms')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kirill_ShakeTheGround" onmouseover="DOTAShowAbilityTooltip('Kirill_ShakeTheGround')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kirill_InjectSynthol" onmouseover="DOTAShowAbilityTooltip('Kirill_InjectSynthol')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kirill_SpecialDobbleHit" onmouseover="DOTAShowAbilityTooltip('Kirill_SpecialDobbleHit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Papich -->
+
+                <Panel id="Abilities_papich" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Papich_HellFire_Blast" onmouseover="DOTAShowAbilityTooltip('Papich_HellFire_Blast')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Papich_reincarnation" onmouseover="DOTAShowAbilityTooltip('Papich_reincarnation')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Papich_StreamSnipers" onmouseover="DOTAShowAbilityTooltip('Papich_StreamSnipers')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Papich_in_solo" onmouseover="DOTAShowAbilityTooltip('Papich_in_solo')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Vjlink -->
+
+                <Panel id="Abilities_vjlink" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Vjlink_sputum" onmouseover="DOTAShowAbilityTooltip('Vjlink_sputum')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Vjlink_python" onmouseover="DOTAShowAbilityTooltip('Vjlink_python')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Vjlink_dudos" onmouseover="DOTAShowAbilityTooltip('Vjlink_dudos')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Vjlink_teeth" onmouseover="DOTAShowAbilityTooltip('Vjlink_teeth')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Edward Bil -->
+
+                <Panel id="Abilities_edwardbill" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="EdwardBil_Agression" onmouseover="DOTAShowAbilityTooltip('EdwardBil_Agression')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="EdwardBil_Chi_Yes" onmouseover="DOTAShowAbilityTooltip('EdwardBil_Chi_Yes')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="EdwardBil_V_EBASOS" onmouseover="DOTAShowAbilityTooltip('EdwardBil_V_EBASOS')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="edward_bil_prank" onmouseover="DOTAShowAbilityTooltip('edward_bil_prank')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="edward_gopnik" onmouseover="DOTAShowAbilityTooltip('edward_gopnik')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Ayano -->
+
+                <Panel id="Abilities_ayano" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Ayano_TakeACircularSaw" onmouseover="DOTAShowAbilityTooltip('Ayano_TakeACircularSaw')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ayano_Tranquilizer" onmouseover="DOTAShowAbilityTooltip('Ayano_Tranquilizer')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ayano_WeakMind" onmouseover="DOTAShowAbilityTooltip('Ayano_WeakMind')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ayano_SpotTheTarget" onmouseover="DOTAShowAbilityTooltip('Ayano_SpotTheTarget')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ayano_LaunchACircularSaw" onmouseover="DOTAShowAbilityTooltip('Ayano_LaunchACircularSaw')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Navalny -->
+
+                <Panel id="Abilities_navalny" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Naval_meeting" onmouseover="DOTAShowAbilityTooltip('Naval_meeting')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="naval_acid_spray" onmouseover="DOTAShowAbilityTooltip('naval_acid_spray')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Naval_Youtube" onmouseover="DOTAShowAbilityTooltip('Naval_Youtube')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Naval_President" onmouseover="DOTAShowAbilityTooltip('Naval_President')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Mum -->
+
+                <Panel id="Abilities_mum" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="mum_meat_hook" onmouseover="DOTAShowAbilityTooltip('mum_meat_hook')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="mum_arrows_of_death" onmouseover="DOTAShowAbilityTooltip('mum_arrows_of_death')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="mum_flesh_heap" onmouseover="DOTAShowAbilityTooltip('mum_flesh_heap')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="mum_change_hook_style" onmouseover="DOTAShowAbilityTooltip('mum_change_hook_style')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="mum_fart" onmouseover="DOTAShowAbilityTooltip('mum_fart')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="fut_mum_eat" onmouseover="DOTAShowAbilityTooltip('fut_mum_eat')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Azazin -->
+
+                <Panel id="Abilities_azazin" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="azazin_teama" onmouseover="DOTAShowAbilityTooltip('azazin_teama')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="azazin_gayaura" onmouseover="DOTAShowAbilityTooltip('azazin_gayaura')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="azazin_agressive" onmouseover="DOTAShowAbilityTooltip('azazin_agressive')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Azazin_Spinner" onmouseover="DOTAShowAbilityTooltip('Azazin_Spinner')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Tailer -->
+
+                <Panel id="Abilities_tailer" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="tailer_burger" onmouseover="DOTAShowAbilityTooltip('tailer_burger')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="tailer_burgerking" onmouseover="DOTAShowAbilityTooltip('tailer_burgerking')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="tailer_damageblock" onmouseover="DOTAShowAbilityTooltip('tailer_damageblock')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="tailer_doubleform" onmouseover="DOTAShowAbilityTooltip('tailer_doubleform')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Kaneki -->
+
+                <Panel id="Abilities_kaneki" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="kaneki_pull" onmouseover="DOTAShowAbilityTooltip('kaneki_pull')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kaneki_coffee" onmouseover="DOTAShowAbilityTooltip('kaneki_coffee')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kaneki_ghoul" onmouseover="DOTAShowAbilityTooltip('kaneki_ghoul')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kaneki_feeling" onmouseover="DOTAShowAbilityTooltip('kaneki_feeling')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kaneki_rage" onmouseover="DOTAShowAbilityTooltip('kaneki_rage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Nolik -->
+
+                <Panel id="Abilities_nolik" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="nolik_mostdel" onmouseover="DOTAShowAbilityTooltip('nolik_mostdel')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="nolik_tech" onmouseover="DOTAShowAbilityTooltip('nolik_tech')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="nolik_chill" onmouseover="DOTAShowAbilityTooltip('nolik_chill')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="nolik_energizer" onmouseover="DOTAShowAbilityTooltip('nolik_energizer')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="nolik_energy" onmouseover="DOTAShowAbilityTooltip('nolik_energy')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="nolik_helper" onmouseover="DOTAShowAbilityTooltip('nolik_helper')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Klichko -->
+
+                <Panel id="Abilities_klichko" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="klichko_charge_of_darkness" onmouseover="DOTAShowAbilityTooltip('klichko_charge_of_darkness')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Klichko_BoxingPunchSeries" onmouseover="DOTAShowAbilityTooltip('Klichko_BoxingPunchSeries')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Klichko_SayBullshit" onmouseover="DOTAShowAbilityTooltip('Klichko_SayBullshit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Klichko_BecomeMayor" onmouseover="DOTAShowAbilityTooltip('Klichko_BecomeMayor')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Vernon -->
+
+                <Panel id="Abilities_vernon" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Vernon_pogonya" onmouseover="DOTAShowAbilityTooltip('Vernon_pogonya')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Vernon_power_cogs" onmouseover="DOTAShowAbilityTooltip('Vernon_power_cogs')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Vernon_uporstvo" onmouseover="DOTAShowAbilityTooltip('Vernon_uporstvo')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Vernon_silence" onmouseover="DOTAShowAbilityTooltip('Vernon_silence')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Face -->
+
+                <Panel id="Abilities_face" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Face_ShopGucci" onmouseover="DOTAShowAbilityTooltip('Face_ShopGucci')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Face_Hate" onmouseover="DOTAShowAbilityTooltip('Face_Hate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="face_tombstone" onmouseover="DOTAShowAbilityTooltip('face_tombstone')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="face_esketit" onmouseover="DOTAShowAbilityTooltip('face_esketit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Face_NewSong" onmouseover="DOTAShowAbilityTooltip('Face_NewSong')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Dwayne -->
+
+                <Panel id="Abilities_stone_dwayne" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="dwayne_throw_stone" onmouseover="DOTAShowAbilityTooltip('dwayne_throw_stone')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="dwayne_stone_strength" onmouseover="DOTAShowAbilityTooltip('dwayne_stone_strength')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="dwayne_stone_passive" onmouseover="DOTAShowAbilityTooltip('dwayne_stone_passive')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="dwayne_fight_of_death" onmouseover="DOTAShowAbilityTooltip('dwayne_fight_of_death')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Kudes -->
+
+                <Panel id="Abilities_kudes" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Kudes_GoldHook" onmouseover="DOTAShowAbilityTooltip('Kudes_GoldHook')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kudes_JumpInHead" onmouseover="DOTAShowAbilityTooltip('Kudes_JumpInHead')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kudes_Fat" onmouseover="DOTAShowAbilityTooltip('Kudes_Fat')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kudes_Items" onmouseover="DOTAShowAbilityTooltip('Kudes_Items')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Hovan -->
+
+                <Panel id="Abilities_hovan" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Hovan_Pyramide" onmouseover="DOTAShowAbilityTooltip('Hovan_Pyramide')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Hovan_DrinkBeer" onmouseover="DOTAShowAbilityTooltip('Hovan_DrinkBeer')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Hovan_ShavermaPatrul" onmouseover="DOTAShowAbilityTooltip('Hovan_ShavermaPatrul')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Hovan_GanstaBooms" onmouseover="DOTAShowAbilityTooltip('Hovan_GanstaBooms')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Bullet -->
+
+                <Panel id="Abilities_bullet" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="bullet_taa" onmouseover="DOTAShowAbilityTooltip('bullet_taa')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="bullet_sha" onmouseover="DOTAShowAbilityTooltip('bullet_sha')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Bullet_Stats" onmouseover="DOTAShowAbilityTooltip('Bullet_Stats')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Bullet_BulletInTheHead" onmouseover="DOTAShowAbilityTooltip('Bullet_BulletInTheHead')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Abdulov -->
+
+                <Panel id="Abilities_abdul" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Abdulov_DefenceFromMushrooms" onmouseover="DOTAShowAbilityTooltip('Abdulov_DefenceFromMushrooms')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Abdulov_OvertakingMushrooms" onmouseover="DOTAShowAbilityTooltip('Abdulov_OvertakingMushrooms')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Abdulov_TripToHell" onmouseover="DOTAShowAbilityTooltip('Abdulov_TripToHell')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Abdulov_CutMushrooms" onmouseover="DOTAShowAbilityTooltip('Abdulov_CutMushrooms')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Overlord game -->
+
+                <Panel id="Abilities_overlord" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="overlord_prihvosti" onmouseover="DOTAShowAbilityTooltip('overlord_prihvosti')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="overlord_fireball" onmouseover="DOTAShowAbilityTooltip('overlord_fireball')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="overlord_terror_legion" onmouseover="DOTAShowAbilityTooltip('overlord_terror_legion')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="overlord_select_target" onmouseover="DOTAShowAbilityTooltip('overlord_select_target')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="overlord_shut" onmouseover="DOTAShowAbilityTooltip('overlord_shut')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="overlord_portal" onmouseover="DOTAShowAbilityTooltip('overlord_portal')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Gorshok -->
+
+                <Panel id="Abilities_gorshok" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="gorshok_death_anarhia" onmouseover="DOTAShowAbilityTooltip('gorshok_death_anarhia')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gorshok_rome" onmouseover="DOTAShowAbilityTooltip('gorshok_rome')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gorshok_evil_dance" onmouseover="DOTAShowAbilityTooltip('gorshok_evil_dance')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gorshok_writer_goodwin" onmouseover="DOTAShowAbilityTooltip('gorshok_writer_goodwin')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gorshok_wodoo" onmouseover="DOTAShowAbilityTooltip('gorshok_wodoo')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gorshok_spin_web" onmouseover="DOTAShowAbilityTooltip('gorshok_spin_web')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Ruby -->
+
+                <Panel id="Abilities_ruby" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="ruby_ranged_mode" onmouseover="DOTAShowAbilityTooltip('ruby_ranged_mode')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ruby_Fade" onmouseover="DOTAShowAbilityTooltip('Ruby_Fade')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ruby_SilverEyes" onmouseover="DOTAShowAbilityTooltip('Ruby_SilverEyes')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ruby_RoseStrike" onmouseover="DOTAShowAbilityTooltip('Ruby_RoseStrike')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Goku -->
+
+                <Panel id="Abilities_goku" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="goku_kamehame" onmouseover="DOTAShowAbilityTooltip('goku_kamehame')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="goku_merni_attacks" onmouseover="DOTAShowAbilityTooltip('goku_merni_attacks')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="goku_ki_blast" onmouseover="DOTAShowAbilityTooltip('goku_ki_blast')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="goku_blink_one" onmouseover="DOTAShowAbilityTooltip('goku_blink_one')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="goku_blink_two" onmouseover="DOTAShowAbilityTooltip('goku_blink_two')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="goku_saiyan" onmouseover="DOTAShowAbilityTooltip('goku_saiyan')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Poroshenko -->
+
+                <Panel id="Abilities_poroshenko" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Poroshenko_Slava_Ukraine" onmouseover="DOTAShowAbilityTooltip('Poroshenko_Slava_Ukraine')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Poroshenko_fat" onmouseover="DOTAShowAbilityTooltip('Poroshenko_fat')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Poroshenko_bunt" onmouseover="DOTAShowAbilityTooltip('Poroshenko_bunt')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="poroshenko_donbass" onmouseover="DOTAShowAbilityTooltip('poroshenko_donbass')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Poroshenko_flag_ukraine" onmouseover="DOTAShowAbilityTooltip('Poroshenko_flag_ukraine')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Pistoletov -->
+
+                <Panel id="Abilities_pistoletov" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Pistoletov_dolphin" onmouseover="DOTAShowAbilityTooltip('Pistoletov_dolphin')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pistoletov_DeathFight" onmouseover="DOTAShowAbilityTooltip('Pistoletov_DeathFight')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pistoletov_TrahTibidoh" onmouseover="DOTAShowAbilityTooltip('Pistoletov_TrahTibidoh')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pistoletov_NewPirat" onmouseover="DOTAShowAbilityTooltip('Pistoletov_NewPirat')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Garold -->
+
+                <Panel id="Abilities_garold" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="garold_cloud" onmouseover="DOTAShowAbilityTooltip('garold_cloud')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Garold_pain" onmouseover="DOTAShowAbilityTooltip('Garold_pain')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Garold_StealPain" onmouseover="DOTAShowAbilityTooltip('Garold_StealPain')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Garold_HidePain" onmouseover="DOTAShowAbilityTooltip('Garold_HidePain')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Garold_Joy" onmouseover="DOTAShowAbilityTooltip('Garold_Joy')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- John Cena -->
+
+                <Panel id="Abilities_johncena" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="johncena_Wrestling" onmouseover="DOTAShowAbilityTooltip('johncena_Wrestling')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="JohnCena_Chargehit" onmouseover="DOTAShowAbilityTooltip('JohnCena_Chargehit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="JohnCena_greater_bash" onmouseover="DOTAShowAbilityTooltip('JohnCena_greater_bash')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="JohnCena_Grab" onmouseover="DOTAShowAbilityTooltip('JohnCena_Grab')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Valakas -->
+
+                <Panel id="Abilities_valakas" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Valakas_sorry" onmouseover="DOTAShowAbilityTooltip('Valakas_sorry')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Valakas_DabDabDab" onmouseover="DOTAShowAbilityTooltip('Valakas_DabDabDab')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Valakas_DaDaYa" onmouseover="DOTAShowAbilityTooltip('Valakas_DaDaYa')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Valakas_Gadza" onmouseover="DOTAShowAbilityTooltip('Valakas_Gadza')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Guts -->
+
+                <Panel id="Abilities_guts" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Guts_Hand" onmouseover="DOTAShowAbilityTooltip('Guts_Hand')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="guts_cannon" onmouseover="DOTAShowAbilityTooltip('guts_cannon')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Guts_InimitableTactician" onmouseover="DOTAShowAbilityTooltip('Guts_InimitableTactician')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Guts_DarkArmor" onmouseover="DOTAShowAbilityTooltip('Guts_DarkArmor')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Grem -->
+
+                <Panel id="Abilities_grem" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Grem_CreepyAppearance" onmouseover="DOTAShowAbilityTooltip('Grem_CreepyAppearance')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Grem_Impenetrability" onmouseover="DOTAShowAbilityTooltip('Grem_Impenetrability')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Grem_HardSkeleton" onmouseover="DOTAShowAbilityTooltip('Grem_HardSkeleton')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Grem_DoNothing" onmouseover="DOTAShowAbilityTooltip('Grem_DoNothing')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Red21 -->
+
+                <Panel id="Abilities_red21" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="red_vomit" onmouseover="DOTAShowAbilityTooltip('red_vomit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Red_MakeAFeeder" onmouseover="DOTAShowAbilityTooltip('Red_MakeAFeeder')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Red_GetMoreMass" onmouseover="DOTAShowAbilityTooltip('Red_GetMoreMass')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Red_HUSTLE" onmouseover="DOTAShowAbilityTooltip('Red_HUSTLE')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Durov -->
+
+                <Panel id="Abilities_durov" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Durov_AttackOnPoliceman" onmouseover="DOTAShowAbilityTooltip('Durov_AttackOnPoliceman')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Durov_omni_slash" onmouseover="DOTAShowAbilityTooltip('Durov_omni_slash')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Durov_DropMoneyInFace" onmouseover="DOTAShowAbilityTooltip('Durov_DropMoneyInFace')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Durov_Vpn" onmouseover="DOTAShowAbilityTooltip('Durov_Vpn')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Kadet -->
+
+                <Panel id="Abilities_kadet" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Kadet_fuck_faggots" onmouseover="DOTAShowAbilityTooltip('Kadet_fuck_faggots')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kadet_Army" onmouseover="DOTAShowAbilityTooltip('Kadet_Army')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kadet_fast_attacks" onmouseover="DOTAShowAbilityTooltip('Kadet_fast_attacks')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kadet_razogrev" onmouseover="DOTAShowAbilityTooltip('kadet_razogrev')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Shiro -->
+
+                <Panel id="Abilities_shiro" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Shiro_NamelessWorm" onmouseover="DOTAShowAbilityTooltip('Shiro_NamelessWorm')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Shiro_Punch" onmouseover="DOTAShowAbilityTooltip('Shiro_Punch')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Shiro_Shield" onmouseover="DOTAShowAbilityTooltip('Shiro_Shield')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Shiro_WretchedEggAwakeness" onmouseover="DOTAShowAbilityTooltip('Shiro_WretchedEggAwakeness')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- SilverName -->
+
+                <Panel id="Abilities_silvername" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="SilverName_TopDeck" onmouseover="DOTAShowAbilityTooltip('SilverName_TopDeck')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="SilverName_Screamer" onmouseover="DOTAShowAbilityTooltip('SilverName_Screamer')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="SilverName_Papaz" onmouseover="DOTAShowAbilityTooltip('SilverName_Papaz')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="SilverName_Owl" onmouseover="DOTAShowAbilityTooltip('SilverName_Owl')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="silvername_eat_papaz" onmouseover="DOTAShowAbilityTooltip('silvername_eat_papaz')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- SCP-173 -->
+
+                <Panel id="Abilities_scp173" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="scp173_statue_aghanim" onmouseover="DOTAShowAbilityTooltip('scp173_statue_aghanim')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="scp173_statue_aghanim_teleport" onmouseover="DOTAShowAbilityTooltip('scp173_statue_aghanim_teleport')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Scp_fast_movement" onmouseover="DOTAShowAbilityTooltip('Scp_fast_movement')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Scp173_Screamer" onmouseover="DOTAShowAbilityTooltip('Scp173_Screamer')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Scp_Feces" onmouseover="DOTAShowAbilityTooltip('Scp_Feces')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Scp_DamageAura" onmouseover="DOTAShowAbilityTooltip('Scp_DamageAura')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Scp_FastKill" onmouseover="DOTAShowAbilityTooltip('Scp_FastKill')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Gitelman -->
+
+                <Panel id="Abilities_gitelman" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Gitelman_Kaif" onmouseover="DOTAShowAbilityTooltip('Gitelman_Kaif')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gitelman_chain" onmouseover="DOTAShowAbilityTooltip('gitelman_chain')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Gitelman_PhysicalCulture" onmouseover="DOTAShowAbilityTooltip('Gitelman_PhysicalCulture')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Gitelman_MixedIngridients" onmouseover="DOTAShowAbilityTooltip('Gitelman_MixedIngridients')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Dangerous Boy -->
+
+                <Panel id="Abilities_boy" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Pocik_VerySmall" onmouseover="DOTAShowAbilityTooltip('Pocik_VerySmall')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pocik_pizda" onmouseover="DOTAShowAbilityTooltip('Pocik_pizda')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pocik_ThisMyPoint" onmouseover="DOTAShowAbilityTooltip('Pocik_ThisMyPoint')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pocik_penek" onmouseover="DOTAShowAbilityTooltip('Pocik_penek')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pocik_uebu" onmouseover="DOTAShowAbilityTooltip('Pocik_uebu')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Hisoka -->
+
+                <Panel id="Abilities_hisoka" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="hisoka_cards" onmouseover="DOTAShowAbilityTooltip('hisoka_cards')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="hisoka_shield" onmouseover="DOTAShowAbilityTooltip('hisoka_shield')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="hisoka_bubble" onmouseover="DOTAShowAbilityTooltip('hisoka_bubble')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="hisoka_trap" onmouseover="DOTAShowAbilityTooltip('hisoka_trap')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="hisoka_trap_destroy" onmouseover="DOTAShowAbilityTooltip('hisoka_trap_destroy')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="hisoka_trap_teleport" onmouseover="DOTAShowAbilityTooltip('hisoka_trap_teleport')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Illidan -->
+
+                <Panel id="Abilities_illidan" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="illidan_dive" onmouseover="DOTAShowAbilityTooltip('illidan_dive')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="illidan_sweeping_strike" onmouseover="DOTAShowAbilityTooltip('illidan_sweeping_strike')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="illidan_abomination" onmouseover="DOTAShowAbilityTooltip('illidan_abomination')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="illidan_abomination_active" onmouseover="DOTAShowAbilityTooltip('illidan_abomination_active')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="illidan_metamorph" onmouseover="DOTAShowAbilityTooltip('illidan_metamorph')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Scream -->
+
+                <Panel id="Abilities_scream" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Scream_TelephoneCall" onmouseover="DOTAShowAbilityTooltip('Scream_TelephoneCall')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Scream_rush" onmouseover="DOTAShowAbilityTooltip('Scream_rush')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Scream_knife" onmouseover="DOTAShowAbilityTooltip('Scream_knife')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Scream_night" onmouseover="DOTAShowAbilityTooltip('Scream_night')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Scream_night_two" onmouseover="DOTAShowAbilityTooltip('Scream_night_two')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Serega Pirat -->
+
+                <Panel id="Abilities_serega_pirat" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="serega_pirat_bike" onmouseover="DOTAShowAbilityTooltip('serega_pirat_bike')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="serega_pirat_radiance" onmouseover="DOTAShowAbilityTooltip('serega_pirat_radiance')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="serega_pirat_tp" onmouseover="DOTAShowAbilityTooltip('serega_pirat_tp')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="serega_pirat_tilt" onmouseover="DOTAShowAbilityTooltip('serega_pirat_tilt')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Kurumi -->
+
+                <Panel id="Abilities_kurumi" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Kurumi_eight_bullet" onmouseover="DOTAShowAbilityTooltip('Kurumi_eight_bullet')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kurumi_god" onmouseover="DOTAShowAbilityTooltip('Kurumi_god')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kurumi_Absorption" onmouseover="DOTAShowAbilityTooltip('Kurumi_Absorption')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kurumi_Zafkiel" onmouseover="DOTAShowAbilityTooltip('Kurumi_Zafkiel')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kurumi_scepter" onmouseover="DOTAShowAbilityTooltip('Kurumi_scepter')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Kurumi_shard" onmouseover="DOTAShowAbilityTooltip('Kurumi_shard')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Girl -->
+
+                <Panel id="Abilities_girl" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="girl_blood_controll" onmouseover="DOTAShowAbilityTooltip('girl_blood_controll')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="girl_charge_of_attack" onmouseover="DOTAShowAbilityTooltip('girl_charge_of_attack')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="girl_blood_of_blades" onmouseover="DOTAShowAbilityTooltip('girl_blood_of_blades')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="girl_berserkers_mod" onmouseover="DOTAShowAbilityTooltip('girl_berserkers_mod')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Monika -->
+
+                <Panel id="Abilities_monika" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="monika_omniper" onmouseover="DOTAShowAbilityTooltip('monika_omniper')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="monika_concept" onmouseover="DOTAShowAbilityTooltip('monika_concept')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="monika_fourthwall" onmouseover="DOTAShowAbilityTooltip('monika_fourthwall')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="monika_fourthwall_two" onmouseover="DOTAShowAbilityTooltip('monika_fourthwall_two')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="monika_r" onmouseover="DOTAShowAbilityTooltip('monika_r')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Metagame -->
+
+                <Panel id="Abilities_metagame" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="metagame_shield" onmouseover="DOTAShowAbilityTooltip('metagame_shield')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="metagame_mmr" onmouseover="DOTAShowAbilityTooltip('metagame_mmr')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="metagame_passive" onmouseover="DOTAShowAbilityTooltip('metagame_passive')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="metagame_furion" onmouseover="DOTAShowAbilityTooltip('metagame_furion')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="metagame_shadow_blade" onmouseover="DOTAShowAbilityTooltip('metagame_shadow_blade')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Sonic -->
+
+                <Panel id="Abilities_sonic" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="sonic_dash" onmouseover="DOTAShowAbilityTooltip('sonic_dash')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sonic_crash" onmouseover="DOTAShowAbilityTooltip('sonic_crash')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sonic_gottagofast" onmouseover="DOTAShowAbilityTooltip('sonic_gottagofast')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sonic_steal_speed" onmouseover="DOTAShowAbilityTooltip('sonic_steal_speed')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sonic_fast_sound" onmouseover="DOTAShowAbilityTooltip('sonic_fast_sound')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Rin -->
+
+                <Panel id="Abilities_rin" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="blue_incision" onmouseover="DOTAShowAbilityTooltip('blue_incision')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="satan_son_aura" onmouseover="DOTAShowAbilityTooltip('satan_son_aura')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rin_blackish" onmouseover="DOTAShowAbilityTooltip('rin_blackish')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rin_blackish_Mayta" onmouseover="DOTAShowAbilityTooltip('rin_blackish_Mayta')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rin_blackish_critical" onmouseover="DOTAShowAbilityTooltip('rin_blackish_critical')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rin_satana_explosion" onmouseover="DOTAShowAbilityTooltip('rin_satana_explosion')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Sasake -->
+
+                <Panel id="Abilities_sasake" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="sasake_one_ability" onmouseover="DOTAShowAbilityTooltip('sasake_one_ability')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sasake_two_ability" onmouseover="DOTAShowAbilityTooltip('sasake_two_ability')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sasake_three_ability" onmouseover="DOTAShowAbilityTooltip('sasake_three_ability')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sasake_four_ability" onmouseover="DOTAShowAbilityTooltip('sasake_four_ability')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sasake_talent_ability" onmouseover="DOTAShowAbilityTooltip('sasake_talent_ability')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Sobolev -->
+
+                <Panel id="Abilities_sobolev" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Sobolev_Bash" onmouseover="DOTAShowAbilityTooltip('Sobolev_Bash')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sobolev_prank" onmouseover="DOTAShowAbilityTooltip('sobolev_prank')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="sobolev_biceps" onmouseover="DOTAShowAbilityTooltip('sobolev_biceps')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Sobolev_Egoism" onmouseover="DOTAShowAbilityTooltip('Sobolev_Egoism')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Van Darkholme -->
+
+                <Panel id="Abilities_van" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="van_threehundredbucks" onmouseover="DOTAShowAbilityTooltip('van_threehundredbucks')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="van_leatherstuff" onmouseover="DOTAShowAbilityTooltip('van_leatherstuff')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="van_takeitboy" onmouseover="DOTAShowAbilityTooltip('van_takeitboy')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="van_swallowmycum" onmouseover="DOTAShowAbilityTooltip('van_swallowmycum')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="van_ultimate" onmouseover="DOTAShowAbilityTooltip('van_ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Yuno -->
+
+                <Panel id="Abilities_yuno" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Yuno_Rage" onmouseover="DOTAShowAbilityTooltip('Yuno_Rage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Yuno_sharpness_axe" onmouseover="DOTAShowAbilityTooltip('Yuno_sharpness_axe')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="yuno_omnipresence" onmouseover="DOTAShowAbilityTooltip('yuno_omnipresence')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="yuno_time_lapse" onmouseover="DOTAShowAbilityTooltip('yuno_time_lapse')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Haku -->
+
+                <Panel id="Abilities_haku" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="haku_needle" onmouseover="DOTAShowAbilityTooltip('haku_needle')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="haku_jump" onmouseover="DOTAShowAbilityTooltip('haku_jump')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="haku_frost_attack" onmouseover="DOTAShowAbilityTooltip('haku_frost_attack')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="haku_zerkala" onmouseover="DOTAShowAbilityTooltip('haku_zerkala')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="haku_zerkalo" onmouseover="DOTAShowAbilityTooltip('haku_zerkalo')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="haku_mask" onmouseover="DOTAShowAbilityTooltip('haku_mask')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="haku_needle_heal" onmouseover="DOTAShowAbilityTooltip('haku_needle_heal')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="haku_eyes" onmouseover="DOTAShowAbilityTooltip('haku_eyes')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="haku_aura" onmouseover="DOTAShowAbilityTooltip('haku_aura')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="haku_help" onmouseover="DOTAShowAbilityTooltip('haku_help')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Horo -->
+
+                <Panel id="Abilities_horo" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="horo_forest_girl" onmouseover="DOTAShowAbilityTooltip('horo_forest_girl')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="horo_forest_apple" onmouseover="DOTAShowAbilityTooltip('horo_forest_apple')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="horo_forest_wisdom" onmouseover="DOTAShowAbilityTooltip('horo_forest_wisdom')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="horo_ultimate" onmouseover="DOTAShowAbilityTooltip('horo_ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="horo_forest_howl" onmouseover="DOTAShowAbilityTooltip('horo_forest_howl')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="horo_forest_heart_beast" onmouseover="DOTAShowAbilityTooltip('horo_forest_heart_beast')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Jew -->
+
+                <Panel id="Abilities_jew" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="jew_flame_guard" onmouseover="DOTAShowAbilityTooltip('jew_flame_guard')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="evrei_zhad" onmouseover="DOTAShowAbilityTooltip('evrei_zhad')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="evrei_znak" onmouseover="DOTAShowAbilityTooltip('evrei_znak')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="evrei_ult" onmouseover="DOTAShowAbilityTooltip('evrei_ult')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Robbie -->
+
+                <Panel id="Abilities_robbie" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="robbie_trap" onmouseover="DOTAShowAbilityTooltip('robbie_trap')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="roby_agility" onmouseover="DOTAShowAbilityTooltip('roby_agility')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="robbie_timeinvis" onmouseover="DOTAShowAbilityTooltip('robbie_timeinvis')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Robi_WeAreNumberOne" onmouseover="DOTAShowAbilityTooltip('Robi_WeAreNumberOne')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Rem -->
+
+                <Panel id="Abilities_rem" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Rem_StrikeJump" onmouseover="DOTAShowAbilityTooltip('Rem_StrikeJump')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rem_morgenshtern" onmouseover="DOTAShowAbilityTooltip('rem_morgenshtern')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Rem_BigBoobs" onmouseover="DOTAShowAbilityTooltip('Rem_BigBoobs')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Rem_DemonicForm" onmouseover="DOTAShowAbilityTooltip('Rem_DemonicForm')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Rem_el_huma" onmouseover="DOTAShowAbilityTooltip('Rem_el_huma')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Rem_ul_huma" onmouseover="DOTAShowAbilityTooltip('Rem_ul_huma')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Knuckles -->
+
+                <Panel id="Abilities_knuckles" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Knuckles_army" onmouseover="DOTAShowAbilityTooltip('Knuckles_army')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Knuckles_Spit" onmouseover="DOTAShowAbilityTooltip('Knuckles_Spit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Knuckles_queens" onmouseover="DOTAShowAbilityTooltip('Knuckles_queens')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="powershot_uganda" onmouseover="DOTAShowAbilityTooltip('powershot_uganda')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="windrunner_focusfire" onmouseover="DOTAShowAbilityTooltip('windrunner_focusfire')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="lina_dragon_slave_uganda" onmouseover="DOTAShowAbilityTooltip('lina_dragon_slave_uganda')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="lina_light_strike_array" onmouseover="DOTAShowAbilityTooltip('lina_light_strike_array')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="CrystalQueen_Damage" onmouseover="DOTAShowAbilityTooltip('CrystalQueen_Damage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Knuckles_GetInTheTank" onmouseover="DOTAShowAbilityTooltip('Knuckles_GetInTheTank')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Bogdan -->
+
+                <Panel id="Abilities_bogdan" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Bogdan_Cower" onmouseover="DOTAShowAbilityTooltip('Bogdan_Cower')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Bogdan_key" onmouseover="DOTAShowAbilityTooltip('Bogdan_key')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="bogdan_aids" onmouseover="DOTAShowAbilityTooltip('bogdan_aids')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Bogdan_Ultimate" onmouseover="DOTAShowAbilityTooltip('Bogdan_Ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Rat -->
+
+                <Panel id="Abilities_rat" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="rat_courier_infection" onmouseover="DOTAShowAbilityTooltip('rat_courier_infection')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rat_burrow" onmouseover="DOTAShowAbilityTooltip('rat_burrow')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rat_passive" onmouseover="DOTAShowAbilityTooltip('rat_passive')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="rat_poison_explosion" onmouseover="DOTAShowAbilityTooltip('rat_poison_explosion')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Ranger -->
+
+                <Panel id="Abilities_ranger" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Ranger_NailGun" onmouseover="DOTAShowAbilityTooltip('Ranger_NailGun')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ranger_GrenadeLauncher" onmouseover="DOTAShowAbilityTooltip('Ranger_GrenadeLauncher')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ranger_ShotGun" onmouseover="DOTAShowAbilityTooltip('Ranger_ShotGun')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ranger_Jump" onmouseover="DOTAShowAbilityTooltip('Ranger_Jump')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ranger_QuadDamage" onmouseover="DOTAShowAbilityTooltip('Ranger_QuadDamage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Bebra -->
+
+                <Panel id="Abilities_bebra" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="thomas_ability_one" onmouseover="DOTAShowAbilityTooltip('thomas_ability_one')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="thomas_ability_two_one" onmouseover="DOTAShowAbilityTooltip('thomas_ability_two_one')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="thomas_ability_two_two" onmouseover="DOTAShowAbilityTooltip('thomas_ability_two_two')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="thomas_ability_three" onmouseover="DOTAShowAbilityTooltip('thomas_ability_three')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="shelby_ultimate" onmouseover="DOTAShowAbilityTooltip('shelby_ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="shelby_shard" onmouseover="DOTAShowAbilityTooltip('shelby_shard')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Gachi -->
+
+                <Panel id="Abilities_gachi" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Gachi_Binding" onmouseover="DOTAShowAbilityTooltip('Gachi_Binding')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Gachi_armor" onmouseover="DOTAShowAbilityTooltip('Gachi_armor')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Gachi_HitOnAss" onmouseover="DOTAShowAbilityTooltip('Gachi_HitOnAss')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Gachi_GachiPower" onmouseover="DOTAShowAbilityTooltip('Gachi_GachiPower')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Stray -->
+
+                <Panel id="Abilities_stray" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="stray_rat_poison" onmouseover="DOTAShowAbilityTooltip('stray_rat_poison')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="stray_rat" onmouseover="DOTAShowAbilityTooltip('stray_rat')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="stray_kill_stealer" onmouseover="DOTAShowAbilityTooltip('stray_kill_stealer')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="stray_donate_music" onmouseover="DOTAShowAbilityTooltip('stray_donate_music')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="stray_shveps" onmouseover="DOTAShowAbilityTooltip('stray_shveps')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="stray_innate" onmouseover="DOTAShowAbilityTooltip('stray_innate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Gorin -->
+
+                <Panel id="Abilities_gorin" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="gorin_choose_axe" onmouseover="DOTAShowAbilityTooltip('gorin_choose_axe')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Gorin_TwinBrother" onmouseover="DOTAShowAbilityTooltip('Gorin_TwinBrother')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Gorin_Resourcefulness" onmouseover="DOTAShowAbilityTooltip('Gorin_Resourcefulness')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Gorin_rabies" onmouseover="DOTAShowAbilityTooltip('Gorin_rabies')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Jull -->
+
+                <Panel id="Abilities_jull" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="jull_crive_realy" onmouseover="DOTAShowAbilityTooltip('jull_crive_realy')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="jull_choronostasis" onmouseover="DOTAShowAbilityTooltip('jull_choronostasis')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="jull_in_time" onmouseover="DOTAShowAbilityTooltip('jull_in_time')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="jull_light_future" onmouseover="DOTAShowAbilityTooltip('jull_light_future')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="jull_steal_time" onmouseover="DOTAShowAbilityTooltip('jull_steal_time')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="jull_portal_backend" onmouseover="DOTAShowAbilityTooltip('jull_portal_backend')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Zema -->
+
+                <Panel id="Abilities_zema" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Zema_CosmoTeleport" onmouseover="DOTAShowAbilityTooltip('Zema_CosmoTeleport')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Zema_Cosmo_Ray" onmouseover="DOTAShowAbilityTooltip('Zema_Cosmo_Ray')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Zema_MagicDamage" onmouseover="DOTAShowAbilityTooltip('Zema_MagicDamage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Zema_cosmic_blindness" onmouseover="DOTAShowAbilityTooltip('Zema_cosmic_blindness')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Ricardo -->
+
+                <Panel id="Abilities_ricardo" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Ricardo_Zhopa" onmouseover="DOTAShowAbilityTooltip('Ricardo_Zhopa')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ricardo_shel" onmouseover="DOTAShowAbilityTooltip('Ricardo_shel')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ricardo_KokosMaslo" onmouseover="DOTAShowAbilityTooltip('Ricardo_KokosMaslo')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Rikardo_Fire" onmouseover="DOTAShowAbilityTooltip('Rikardo_Fire')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ricardo_Golosovanie" onmouseover="DOTAShowAbilityTooltip('Ricardo_Golosovanie')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Gypsy -->
+
+                <Panel id="Abilities_gypsy" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="gypsy_tabor" onmouseover="DOTAShowAbilityTooltip('gypsy_tabor')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gypsy_gipnoz" onmouseover="DOTAShowAbilityTooltip('gypsy_gipnoz')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gypsy_lucky" onmouseover="DOTAShowAbilityTooltip('gypsy_lucky')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gypsy_steal" onmouseover="DOTAShowAbilityTooltip('gypsy_steal')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gypsy_steal_slot1" onmouseover="DOTAShowAbilityTooltip('gypsy_steal_slot1')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gypsy_steal_slot2" onmouseover="DOTAShowAbilityTooltip('gypsy_steal_slot2')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="gypsy_debosh" onmouseover="DOTAShowAbilityTooltip('gypsy_debosh')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Dio -->
+
+                <Panel id="Abilities_dio" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Dio_Kakyoin" onmouseover="DOTAShowAbilityTooltip('Dio_Kakyoin')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Dio_Wry" onmouseover="DOTAShowAbilityTooltip('Dio_Wry')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Dio_Blink" onmouseover="DOTAShowAbilityTooltip('Dio_Blink')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="dio_vampire" onmouseover="DOTAShowAbilityTooltip('dio_vampire')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="dio_roller" onmouseover="DOTAShowAbilityTooltip('dio_roller')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Dio_TheWorld" onmouseover="DOTAShowAbilityTooltip('Dio_TheWorld')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Dio_Za_Warudo" onmouseover="DOTAShowAbilityTooltip('Dio_Za_Warudo')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Dio_MudaMudaMuda" onmouseover="DOTAShowAbilityTooltip('Dio_MudaMudaMuda')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Miku -->
+
+                <Panel id="Abilities_miku" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Miku_MusicWave" onmouseover="DOTAShowAbilityTooltip('Miku_MusicWave')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Miku_MusicBarrier" onmouseover="DOTAShowAbilityTooltip('Miku_MusicBarrier')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Miku_ritmic_song" onmouseover="DOTAShowAbilityTooltip('Miku_ritmic_song')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Miku_HealSound" onmouseover="DOTAShowAbilityTooltip('Miku_HealSound')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Miku_DanceSong" onmouseover="DOTAShowAbilityTooltip('Miku_DanceSong')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Miku_BattleSong" onmouseover="DOTAShowAbilityTooltip('Miku_BattleSong')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Freddy -->
+
+                <Panel id="Abilities_freddy" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="freddy_scream" onmouseover="DOTAShowAbilityTooltip('freddy_scream')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="freddy_surprice" onmouseover="DOTAShowAbilityTooltip('freddy_surprice')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="freddy_toreador" onmouseover="DOTAShowAbilityTooltip('freddy_toreador')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="freddy_costume_launch" onmouseover="DOTAShowAbilityTooltip('freddy_costume_launch')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="freddy_costume_active" onmouseover="DOTAShowAbilityTooltip('freddy_costume_active')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Travoman -->
+
+                <Panel id="Abilities_travoman" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="travoman_sausage" onmouseover="DOTAShowAbilityTooltip('travoman_sausage')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="travoman_land_mines" onmouseover="DOTAShowAbilityTooltip('travoman_land_mines')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="travoman_stasis_trap" onmouseover="DOTAShowAbilityTooltip('travoman_stasis_trap')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="travoman_suicide" onmouseover="DOTAShowAbilityTooltip('travoman_suicide')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="travoman_remote_mines" onmouseover="DOTAShowAbilityTooltip('travoman_remote_mines')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="travoman_focused_detonate" onmouseover="DOTAShowAbilityTooltip('travoman_focused_detonate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="travoman_remote_mines_self_detonate" onmouseover="DOTAShowAbilityTooltip('travoman_remote_mines_self_detonate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="travoman_minefield_sign" onmouseover="DOTAShowAbilityTooltip('travoman_minefield_sign')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Thomas -->
+
+                <Panel id="Abilities_thomas" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Thomas_smoke" onmouseover="DOTAShowAbilityTooltip('Thomas_smoke')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="thomas_housing" onmouseover="DOTAShowAbilityTooltip('thomas_housing')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="thomas_fired" onmouseover="DOTAShowAbilityTooltip('thomas_fired')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Thomas_MLG_RaGE" onmouseover="DOTAShowAbilityTooltip('Thomas_MLG_RaGE')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Pucci -->
+
+                <Panel id="Abilities_pucci" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="pucci_time_acceleration" onmouseover="DOTAShowAbilityTooltip('pucci_time_acceleration')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pucci_erace_disk" onmouseover="DOTAShowAbilityTooltip('pucci_erace_disk')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pucci_cmoon" onmouseover="DOTAShowAbilityTooltip('pucci_cmoon')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pucci_passive_wave" onmouseover="DOTAShowAbilityTooltip('pucci_passive_wave')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="pucci_restart_world" onmouseover="DOTAShowAbilityTooltip('pucci_restart_world')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Slidan -->
+
+                <Panel id="Abilities_slidan" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Slidan_WorldEdit" onmouseover="DOTAShowAbilityTooltip('Slidan_WorldEdit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Slidan_SuckDick" onmouseover="DOTAShowAbilityTooltip('Slidan_SuckDick')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Slidan_NetherDroch" onmouseover="DOTAShowAbilityTooltip('Slidan_NetherDroch')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Slidan_ReallyClassic" onmouseover="DOTAShowAbilityTooltip('Slidan_ReallyClassic')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Morgenshtern -->
+
+                <Panel id="Abilities_morgenshtern" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="morgenshtern_rift" onmouseover="DOTAShowAbilityTooltip('morgenshtern_rift')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="morgenshtern_rich" onmouseover="DOTAShowAbilityTooltip('morgenshtern_rich')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="morgenshtern_ratata" onmouseover="DOTAShowAbilityTooltip('morgenshtern_ratata')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="morgenshtern_car" onmouseover="DOTAShowAbilityTooltip('morgenshtern_car')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="morgenshtern_car_stop" onmouseover="DOTAShowAbilityTooltip('morgenshtern_car_stop')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="morgenshtern_ice" onmouseover="DOTAShowAbilityTooltip('morgenshtern_ice')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Druzhko -->
+
+                <Panel id="Abilities_druzhko" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="druzhko_unstable_magic" onmouseover="DOTAShowAbilityTooltip('druzhko_unstable_magic')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="druzhko_dark_magic" onmouseover="DOTAShowAbilityTooltip('druzhko_dark_magic')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="druzhko_ice_armor" onmouseover="DOTAShowAbilityTooltip('druzhko_ice_armor')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Druzhko_Hype" onmouseover="DOTAShowAbilityTooltip('Druzhko_Hype')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Puchkov -->
+
+                <Panel id="Abilities_puchkov" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="puchkov_pigs" onmouseover="DOTAShowAbilityTooltip('puchkov_pigs')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="puchkov_small_debils" onmouseover="DOTAShowAbilityTooltip('puchkov_small_debils')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="puchkov_smeh" onmouseover="DOTAShowAbilityTooltip('puchkov_smeh')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="puchkov_shiza" onmouseover="DOTAShowAbilityTooltip('puchkov_shiza')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="puchkov_hurricane" onmouseover="DOTAShowAbilityTooltip('puchkov_hurricane')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Yakubovich -->
+
+                <Panel id="Abilities_yakubovich" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Yakubovich_GiftsInTheStudio" onmouseover="DOTAShowAbilityTooltip('Yakubovich_GiftsInTheStudio')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="yakubovich_roll" onmouseover="DOTAShowAbilityTooltip('yakubovich_roll')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="yakubovich_roll_return" onmouseover="DOTAShowAbilityTooltip('yakubovich_roll_return')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="yakubovich_roll_scepter" onmouseover="DOTAShowAbilityTooltip('yakubovich_roll_scepter')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="yakubovich_roll_return_scepter" onmouseover="DOTAShowAbilityTooltip('yakubovich_roll_return_scepter')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Yakubovich_Really" onmouseover="DOTAShowAbilityTooltip('Yakubovich_Really')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Yakubovich_Car" onmouseover="DOTAShowAbilityTooltip('Yakubovich_Car')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- V1lat -->
+
+                <Panel id="Abilities_v1lat" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="V1lat_Crab" onmouseover="DOTAShowAbilityTooltip('V1lat_Crab')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="V1lat_AiAiAi" onmouseover="DOTAShowAbilityTooltip('V1lat_AiAiAi')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="V1lat_AiAiAi_slam" onmouseover="DOTAShowAbilityTooltip('V1lat_AiAiAi_slam')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="V1lat_ItsNotNormal" onmouseover="DOTAShowAbilityTooltip('V1lat_ItsNotNormal')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="V1lat_Eminem" onmouseover="DOTAShowAbilityTooltip('V1lat_Eminem')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Homunculus -->
+
+                <Panel id="Abilities_homunculus" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Homunculus_IBorn" onmouseover="DOTAShowAbilityTooltip('Homunculus_IBorn')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Homunculus_Spit" onmouseover="DOTAShowAbilityTooltip('Homunculus_Spit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Homunculus_Damn" onmouseover="DOTAShowAbilityTooltip('Homunculus_Damn')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Homunculus_Dictionary" onmouseover="DOTAShowAbilityTooltip('Homunculus_Dictionary')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- NS -->
+
+                <Panel id="Abilities_ns" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Ns_Tricks" onmouseover="DOTAShowAbilityTooltip('Ns_Tricks')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ns_FullCounter" onmouseover="DOTAShowAbilityTooltip('Ns_FullCounter')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="ns_old_beer" onmouseover="DOTAShowAbilityTooltip('ns_old_beer')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ns_TricksMaster" onmouseover="DOTAShowAbilityTooltip('Ns_TricksMaster')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Ns_KBU" onmouseover="DOTAShowAbilityTooltip('Ns_KBU')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Dread_Armor" onmouseover="DOTAShowAbilityTooltip('Dread_Armor')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Mina -->
+
+                <Panel id="Abilities_mina" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="mina_passive_shard" onmouseover="DOTAShowAbilityTooltip('mina_passive_shard')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="mina_suicide" onmouseover="DOTAShowAbilityTooltip('mina_suicide')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="mina_explosive_wave" onmouseover="DOTAShowAbilityTooltip('mina_explosive_wave')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="mina_explosion_jump" onmouseover="DOTAShowAbilityTooltip('mina_explosion_jump')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="mina_radiation_field" onmouseover="DOTAShowAbilityTooltip('mina_radiation_field')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="mina_nuclear_strike" onmouseover="DOTAShowAbilityTooltip('mina_nuclear_strike')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Panasenkov -->
+
+                <Panel id="Abilities_panasenkov" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="ponasenkov_ya_vas_killed" onmouseover="DOTAShowAbilityTooltip('ponasenkov_ya_vas_killed')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Panasenkov_catch" onmouseover="DOTAShowAbilityTooltip('Panasenkov_catch')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Panasenkov_rakom" onmouseover="DOTAShowAbilityTooltip('Panasenkov_rakom')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Panasenkov_groza" onmouseover="DOTAShowAbilityTooltip('Panasenkov_groza')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Panasenkov_song" onmouseover="DOTAShowAbilityTooltip('Panasenkov_song')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Doljan -->
+
+                <Panel id="Abilities_doljan" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Doljan_RapBattle" onmouseover="DOTAShowAbilityTooltip('Doljan_RapBattle')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="doljan_trolling" onmouseover="DOTAShowAbilityTooltip('doljan_trolling')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Doljan_DrinkSomeVodka" onmouseover="DOTAShowAbilityTooltip('Doljan_DrinkSomeVodka')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Doljan_Intellect" onmouseover="DOTAShowAbilityTooltip('Doljan_Intellect')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Ram -->
+
+                <Panel id="Abilities_ram" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="ram_fura" onmouseover="DOTAShowAbilityTooltip('ram_fura')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="ram_ElFura" onmouseover="DOTAShowAbilityTooltip('ram_ElFura')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="ram_wind" onmouseover="DOTAShowAbilityTooltip('ram_wind')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="ram_DemonicShield" onmouseover="DOTAShowAbilityTooltip('ram_DemonicShield')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="ram_ultimate" onmouseover="DOTAShowAbilityTooltip('ram_ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Kakashi -->
+
+                <Panel id="Abilities_kakashi" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="kakashi_quas" onmouseover="DOTAShowAbilityTooltip('kakashi_quas')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_wex" onmouseover="DOTAShowAbilityTooltip('kakashi_wex')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_exort" onmouseover="DOTAShowAbilityTooltip('kakashi_exort')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_invoke" onmouseover="DOTAShowAbilityTooltip('kakashi_invoke')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_lightning" onmouseover="DOTAShowAbilityTooltip('kakashi_lightning')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_raikiri" onmouseover="DOTAShowAbilityTooltip('kakashi_raikiri')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_lightning_hit" onmouseover="DOTAShowAbilityTooltip('kakashi_lightning_hit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_shadow_clone" onmouseover="DOTAShowAbilityTooltip('kakashi_shadow_clone')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_tornado" onmouseover="DOTAShowAbilityTooltip('kakashi_tornado')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_graze_wave" onmouseover="DOTAShowAbilityTooltip('kakashi_graze_wave')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_susano" onmouseover="DOTAShowAbilityTooltip('kakashi_susano')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_ligning_sphere" onmouseover="DOTAShowAbilityTooltip('kakashi_ligning_sphere')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_meteor" onmouseover="DOTAShowAbilityTooltip('kakashi_meteor')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kakashi_sharingan" onmouseover="DOTAShowAbilityTooltip('kakashi_sharingan')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Aang -->
+
+                <Panel id="Abilities_aang" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="aang_quas" onmouseover="DOTAShowAbilityTooltip('aang_quas')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_wex" onmouseover="DOTAShowAbilityTooltip('aang_wex')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_exort" onmouseover="DOTAShowAbilityTooltip('aang_exort')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_invoke" onmouseover="DOTAShowAbilityTooltip('aang_invoke')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_lunge" onmouseover="DOTAShowAbilityTooltip('aang_lunge')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_ice_wall" onmouseover="DOTAShowAbilityTooltip('aang_ice_wall')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_vacuum" onmouseover="DOTAShowAbilityTooltip('aang_vacuum')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_fast_hit" onmouseover="DOTAShowAbilityTooltip('aang_fast_hit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_jumping" onmouseover="DOTAShowAbilityTooltip('aang_jumping')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_agility" onmouseover="DOTAShowAbilityTooltip('aang_agility')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_fire_hit" onmouseover="DOTAShowAbilityTooltip('aang_fire_hit')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_lightning" onmouseover="DOTAShowAbilityTooltip('aang_lightning')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_firestone" onmouseover="DOTAShowAbilityTooltip('aang_firestone')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="aang_avatar" onmouseover="DOTAShowAbilityTooltip('aang_avatar')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Overlord Anime -->
+
+                <Panel id="Abilities_overlord_anime" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Overlord_one_book" onmouseover="DOTAShowAbilityTooltip('Overlord_one_book')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_two_book" onmouseover="DOTAShowAbilityTooltip('Overlord_two_book')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_three_book" onmouseover="DOTAShowAbilityTooltip('Overlord_three_book')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_passive" onmouseover="DOTAShowAbilityTooltip('Overlord_passive')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_ultimate" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_1" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_1')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_2" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_2')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_3" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_3')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_4" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_4')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_5" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_5')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_6" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_6')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_7" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_7')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_8" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_8')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_9" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_9')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_10" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_10')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_11" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_11')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_12" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_12')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_13" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_13')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_14" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_14')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Overlord_spell_15" onmouseover="DOTAShowAbilityTooltip('Overlord_spell_15')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <DOTAScenePanel id="HeroPreview" map="backgrounds/hero_showcase_main" allowrotation="true" />
+
+
+
+                
+
+                <!-- Kirito -->
+
+                <Panel id="Abilities_kirito" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="kirito_spear" onmouseover="DOTAShowAbilityTooltip('kirito_spear')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kirito_falcon_rush" onmouseover="DOTAShowAbilityTooltip('kirito_falcon_rush')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kirito_mark" onmouseover="DOTAShowAbilityTooltip('kirito_mark')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kirito_spear_release" onmouseover="DOTAShowAbilityTooltip('kirito_spear_release')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="kirito_starburst_stream" onmouseover="DOTAShowAbilityTooltip('kirito_starburst_stream')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Pocik -->
+
+                <Panel id="Abilities_pocik" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="Pocik_VerySmall" onmouseover="DOTAShowAbilityTooltip('Pocik_VerySmall')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pocik_pizda" onmouseover="DOTAShowAbilityTooltip('Pocik_pizda')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pocik_ThisMyPoint" onmouseover="DOTAShowAbilityTooltip('Pocik_ThisMyPoint')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pocik_penek" onmouseover="DOTAShowAbilityTooltip('Pocik_penek')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="Pocik_uebu" onmouseover="DOTAShowAbilityTooltip('Pocik_uebu')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Silver -->
+
+                <Panel id="Abilities_silver" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="SilverName_TopDeck" onmouseover="DOTAShowAbilityTooltip('SilverName_TopDeck')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="SilverName_Screamer" onmouseover="DOTAShowAbilityTooltip('SilverName_Screamer')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="SilverName_Papaz" onmouseover="DOTAShowAbilityTooltip('SilverName_Papaz')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="silvername_eat_papaz" onmouseover="DOTAShowAbilityTooltip('silvername_eat_papaz')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="SilverName_Owl" onmouseover="DOTAShowAbilityTooltip('SilverName_Owl')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Old God -->
+
+                <Panel id="Abilities_old_god" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="old_god_q" onmouseover="DOTAShowAbilityTooltip('old_god_q')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="old_god_w" onmouseover="DOTAShowAbilityTooltip('old_god_w')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="old_god_e" onmouseover="DOTAShowAbilityTooltip('old_god_e')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="old_god_d" onmouseover="DOTAShowAbilityTooltip('old_god_d')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="old_god_r" onmouseover="DOTAShowAbilityTooltip('old_god_r')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Never -->
+
+                <Panel id="Abilities_never" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="never_shadowraze_a" onmouseover="DOTAShowAbilityTooltip('never_shadowraze_a')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="never_shadowraze_b" onmouseover="DOTAShowAbilityTooltip('never_shadowraze_b')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="never_shadowraze_c" onmouseover="DOTAShowAbilityTooltip('never_shadowraze_c')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="never_innate" onmouseover="DOTAShowAbilityTooltip('never_innate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="never_requiem" onmouseover="DOTAShowAbilityTooltip('never_requiem')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <!-- Thomas Shelby -->
+
+                <Panel id="Abilities_thomas_bebra" class="AbilityGroup">
+
+                    <DOTAAbilityImage abilityname="thomas_ability_one" onmouseover="DOTAShowAbilityTooltip('thomas_ability_one')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="thomas_ability_two_one" onmouseover="DOTAShowAbilityTooltip('thomas_ability_two_one')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="thomas_ability_three" onmouseover="DOTAShowAbilityTooltip('thomas_ability_three')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="shelby_shard" onmouseover="DOTAShowAbilityTooltip('shelby_shard')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                    <DOTAAbilityImage abilityname="shelby_ultimate" onmouseover="DOTAShowAbilityTooltip('shelby_ultimate')" onmouseout="DOTAHideAbilityTooltip()" />
+
+                </Panel>
+
+
+
+                <Panel id="PickActionsContainer">
+
+                    <Button id="PickHeroButton" onactivate="ConfirmPick()">
+
+                        <Label text="ВЫБРАТЬ ГЕРОЯ" />
+
+                    </Button>
+
+                
+                    <Button id="RandomHeroButton" onactivate="RandomPick()">
+
+                        <Label text="🎲 РАНДОМ" />
+
+                    </Button>
+
+                </Panel>
+
+            </Panel>
+
+        </Panel>
+
+    </Panel>
+
+</root>

@@ -1,0 +1,99 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Tidehunter
+    //=================================================================================================================
+    "tidehunter_gush"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+                "gush_damage"
+                {
+                    "value"     "110 160 210 260 310"
+                }
+                "negative_armor"
+                {
+                    "value"     "4 6 8 10 12"
+                    "special_bonus_unique_tidehunter" "+8"
+                }
+        }
+    }
+    "tidehunter_kraken_shell"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "damage_reduction"
+            {
+                "value"             "15 30 60 90 120"
+            }
+            "bonus_reduction_per_kill"
+            {
+                "value" "0"
+                "special_bonus_facet_tidehunter_kraken_swell"  "4 6 8 10 12"
+            }
+            "active_move_speed_penalty_pct"                 "30"
+            "active_duration"                               "6.0"
+        }
+    }
+    "tidehunter_anchor_smash"
+    {
+        "MaxLevel" "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityCooldown"               "8.0 7.0 6.0 5.0 4.0"
+        "AbilityManaCost"               "40 50 60 70 80"
+        "AbilityValues"
+        {
+            "attack_damage"
+            {
+                "value"                                     "45 90 135 180 225"
+                "special_bonus_unique_tidehunter_9"         "+80"
+            }
+            "damage_reduction"
+            {
+                "value"                                     "-20 -30 -40 -50 -60"
+                "special_bonus_unique_tidehunter_3"         "-10"
+            }
+            "reduction_duration"                            "4"
+        }
+    }
+    "tidehunter_ravage"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "90"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityDamage"                 "250 400 550 700" 
+        "AbilityManaCost"               "125 225 325 425"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"     "1800"   
+                "affected_by_aoe_increase"  "1"
+            }
+            "speed"             "1800" 
+            "duration"
+            {
+                "value"                 "3 3.4 3.8 4.2" 
+                "special_bonus_unique_tidehunter_7" "+1.2"
+            }
+        }
+    }
+    "tidehunter_dead_in_the_water"
+    {
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCastRange"              "650"
+        "AbilityCooldown"               "25"
+    }
+    "tidehunter_blubber"
+    {
+        "AbilityValues"
+        {
+            "damage_cleanse"
+            {
+                "value"     "900"
+            }
+        }
+    }
+}

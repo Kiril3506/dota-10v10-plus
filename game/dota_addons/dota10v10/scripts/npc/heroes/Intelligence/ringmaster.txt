@@ -1,0 +1,193 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ringmaster
+    //=================================================================================================================
+    "ringmaster_tame_the_beasts"
+    {
+        "MaxLevel"                      "5"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCastRange"              "1200"
+        "AbilityCooldown"               "16 14 12 10 8"
+        "AbilityManaCost"               "90 105 120 135 150"
+        "AbilityValues"
+        {
+            "start_width"
+            {
+                "value"     "600"
+                "affected_by_aoe_increase"  "1"
+                "special_bonus_unique_ringmaster_whip_radius"   "+150"
+            }
+            "end_width"
+            {
+                "value"     "300"
+                "affected_by_aoe_increase"  "1"
+                "special_bonus_unique_ringmaster_whip_radius"   "+150"
+            }
+            "damage_min"
+            {
+                "value"     "50 80 110 140 170"
+                "special_bonus_unique_ringmaster_whip_damage"   "+100"
+            }
+            "damage_max"
+            {
+                "value"     "200 320 440 560 680"
+                "special_bonus_unique_ringmaster_whip_damage"   "+400"
+            }
+            "fear_duration_min"             "0.2 0.4 0.6 0.8 1.0" 
+            "fear_duration_max"             "1.2 1.6 2.0 2.4 2.8" 
+        }
+    }
+    "ringmaster_the_box"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "AbilityCastRange"
+            {
+                "value"         "900" 
+            }
+            "invis_duration"            "2.0 2.4 2.8 3.2 3.6"
+            "move_speed"                "10 15 20 25 30"  
+            "magic_resist"              "50 60 70 80 90"
+            "leash_radius"              "1200" 
+            "AbilityCooldown"
+            {
+                "value"                             "32 28 24 20 16"
+                "special_bonus_scepter"             "-100%"
+            }
+            "AbilityChargeRestoreTime"
+            {
+                "value"                             "0 0 0 0"
+                "special_bonus_scepter"             "=32 =28 =16 =20 =16"
+            }
+        }
+    }
+    "ringmaster_impalement"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCharges"                "1 2 3 4 5"
+        "AbilityChargeRestoreTime"      "17 16 15 14 13"
+        "AbilityManaCost"               "80 90 100 110 120"
+        "AbilityValues"
+        {
+            "damage_impact"
+            {
+                "value"                                                 "50 100 150 200 250"  
+                "special_bonus_unique_ringmaster_dagger_impact_damage"  "+100"           
+            }
+            "bleed_health_pct"          "4.0 5.0 6.0 7.0 8.0"
+            "bleed_creep_dps"           "100 150 200 250 300"
+            "dagger_width"              "150" 
+            "dagger_vision"             "300"  
+            "bleed_duration"
+            {
+                "value"     "3.5"
+                "special_bonus_unique_ringmaster_dagger_bleed_and_slow_duration"    "+2.5"
+            }
+            "slow_duration"
+            {
+                "value"     "1.0"
+                "special_bonus_unique_ringmaster_dagger_bleed_and_slow_duration"    "+2.5"
+            }
+            "dagger_pass_through"
+            {
+                "value"     "1"
+                "special_bonus_unique_ringmaster_dagger_penetrates" "+2"
+            }
+        }
+    }
+    "ringmaster_wheel"
+    {
+        "MaxLevel"                      "4"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCooldown"               "70 60 50 40"
+        "AbilityManaCost"               "175 275 375 475"
+        "AbilityValues"
+        {
+            "min_range"         "100"
+            "mesmerize_radius"
+            {
+                "value"     "700"
+                "affected_by_aoe_increase"  "1"
+                "special_bonus_unique_ringmaster_wheel_radius" "+200"
+            }
+            "projectile_speed"      "1800"
+            "AbilityCastRange"
+            {
+                "value"     "2000"
+                "special_bonus_unique_ringmaster_wheel_radius" "+200"
+            }
+            "trap_duration"             "8"
+            "vision_radius"         "600"
+            "wheel_stun"            "2.75 3.0 3.25 3.5"
+            "aura_damage"           "100 150 200 250" 
+            "explosion_damage"      "300 450 600 750"
+            "knockback_radius"          "200"
+        }
+    }
+    "ringmaster_spotlight"
+    {
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCastPoint"              "0.2"  
+        "AbilityCastRange"              "2000"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"     "600"    
+            }
+            "miss_chance"                   "80"     
+        }
+    }
+    "ringmaster_whoopee_cushion"
+    {
+        "AbilityValues"
+        {
+            "leap_distance"         "600"       
+            "fart_cloud_duration"                   "4.5"    
+            "fart_cloud_slow"                       "-50.0"   
+            "fart_cloud_radius"                     "400"      
+        }
+    }
+    "ringmaster_strongman_tonic"
+    {
+        "AbilityCastRange"              "1200"
+        "AbilityValues"
+        {
+            "strength_bonus_base"       "50.0"         
+            "strength_bonus_per_level"  "5.0"             
+        }
+    }
+    "ringmaster_summon_unicycle"
+    {
+        "AbilityValues"
+        {
+            "mount_cast_point"          "0.0"
+            "mount_duration"            "15.0"
+            "tree_impact_speed_divisor" "4.0"
+            "max_speed"                 "900"
+            "acceleration"              "600"
+            "turn_rate_min"             "90"
+            "turn_rate_max"             "130"
+            "impact_radius"             "75"
+            "knockback_distance"        "50"
+            "damage_grace_period"       "2.5"
+            "damage_threshold"          "2000"
+        }
+    }
+    "ringmaster_weighted_pie"
+    {
+        "AbilityCastRange"              "1200"
+        "AbilityValues"
+        {
+            "projectile_speed"      "1400"
+            "duration"              "3.0"
+            "push_length"           "400"
+            "push_duration"         "0.3"
+            "blind_duration"            "6.0"
+            "vision_radius"             "50"
+            "max_slow_pct"              "75"
+        }
+    }
+}

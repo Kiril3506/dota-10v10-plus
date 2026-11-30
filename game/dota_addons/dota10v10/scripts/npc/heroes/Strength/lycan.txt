@@ -1,0 +1,109 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Lycan
+    //=================================================================================================================
+    "lycan_summon_wolves"
+    {
+        "AbilityCooldown"               "20.0"
+        "AbilityValues"
+        {
+            "wolf_duration"
+            {
+                "value"                 "40"
+                "special_bonus_facet_lycan_spirit_wolves"       "=60"
+            }
+            // 命石2
+            "health_per_wolf"
+            {
+                "value"                         "120 240 360 480"  
+                "special_bonus_unique_lycan_7"  "+500"   
+            }
+            "damage_per_wolf"
+            {
+                "value"                 "12 24 36 48"
+                "special_bonus_unique_lycan_3"  "+12"
+            }
+            "death_fx_time"
+            {
+                "special_bonus_facet_lycan_spirit_wolves"                   "1.0"
+            }
+        }
+    }
+    "lycan_howl"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCastPoint"              "0.1"           
+        "AbilityCooldown"               "22 20 18 16 14"
+        "AbilityValues"
+        {
+            "howl_duration"     "8"
+            "attack_damage_reduction"
+            {
+                "value"     "25 30 35 40 45"
+            }
+            "armor"
+            {
+                "value"             "6 8 10 12 14"
+                "special_bonus_unique_lycan_howl_armor"         "+6" 
+            }
+            "max_level"
+            {
+                "value"                 "5"
+                "special_bonus_facet_lycan_alpha_wolves" "-1"
+            }
+        }
+    }
+    "lycan_feral_impulse"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "bonus_damage"
+            {
+                "value"         "10 20 30 40 50"
+                "special_bonus_unique_lycan_4"  "+30" 
+            }
+            "bonus_hp_regen"
+            {
+                "value"         "10 20 30 40 50"
+            }
+            "max_level"
+            {
+                "value"                 "5"
+                "special_bonus_facet_lycan_alpha_wolves" "-1"
+            }
+        }
+    }
+    "lycan_shapeshift"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "speed"             "700"
+            "crit_multiplier"       "160 200 240 280"
+            "health_bonus"      "500 700 900 1100" 
+            "AbilityCooldown"
+            {
+                "value"                         "90 80 70 60"
+                "special_bonus_unique_lycan_8"  "-20"
+            }
+        }
+    }
+    "lycan_wolf_bite"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "lifesteal_range"
+            {
+                "value"     "1800"
+                "affected_by_aoe_increase"  "1"
+            }
+            "AbilityCooldown"
+            {
+                "value"                         "60"
+            }
+        }
+    }
+}

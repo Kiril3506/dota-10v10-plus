@@ -1,0 +1,93 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================             
+    // Ability: Night Stalker
+    //=================================================================================================================
+    "night_stalker_void"
+    {
+        "MaxLevel"                      "5"
+        "AbilityManaCost"               "90 95 100 105 110"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"         "11 10 9 8 7"
+            }
+            "damage"
+            {
+                "value"     "80 160 240 320 400 480" // 80 160 240 320 400 x1.5
+            }
+            "duration_night"
+            {
+                "value"                                         "1.6 2.2 2.8 3.4 4.0"
+            }
+            "max_level"
+            {
+                "value"                 "5" // 4
+            }
+        }
+    }
+    "night_stalker_crippling_fear"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"             "30 25 20 15 10"
+            }
+            "duration_night"
+            {
+                "value"             "4.5 5 5.5 6.0 6.5"
+            }
+            "dps"
+            {
+                "value"         "50 60 70 80 90" // 25 30 35 40 45 x2
+                "special_bonus_unique_night_stalker_crippling_fear_damage"  "+15" // +10 x1.5
+            }
+        }
+    }
+    "night_stalker_midnight_feast"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCooldown"               "39 36 33 30 27"
+        "AbilityValues"
+        {
+            "attack_heal"
+            {
+                "value"             "12 16 20 24 30"    // 12 16 20 24 x2.5
+            }
+            "hp_restore"            "10 15 20 25 30"
+            "mp_restore"            "10 12 14 16 18"
+        }
+    }
+    "night_stalker_hunter_in_the_night"
+    {
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI"
+        "AbilityValues"
+        {
+            "bonus_status_resist_night"
+            {
+                "special_bonus_unique_night_stalker_hunter_status_resist"   "+30" // +20 x1.5
+            }
+        }
+    }
+    "night_stalker_darkness"
+    {
+        "MaxLevel" "4"
+        "AbilityManaCost"               "125 175 225 275"
+        "AbilityValues"
+        {
+            "bonus_damage"
+            {
+                "value"         "50 100 150 200"
+                "special_bonus_unique_night_stalker_3"  "+50"   // +25 x2
+            }
+            "AbilityCooldown"
+            {
+                "value"                                 "140 135 130 125"
+            }
+        }
+    }
+}

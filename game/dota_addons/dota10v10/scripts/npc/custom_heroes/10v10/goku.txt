@@ -1,0 +1,321 @@
+"DOTAAbilities"
+{   
+    "goku_kamehameha"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_goku/goku_kamehameha"
+        "AbilityTextureName"            "custom/goku/goku_kamehameha"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "5"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+        "AnimationPlaybackRate"         "0.1"
+        "AbilityChannelAnimation"       "ACT_DOTA_CHANNEL_ABILITY_1"
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_NORMAL_WHEN_STOLEN"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "HasShardUpgrade"               "1"
+        "HasScepterUpgrade"             "1"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "1.2"
+        "AbilityChannelTime"            "2.0"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "20"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+
+        "AbilityValues"
+        {
+
+            "channel"
+            {
+                "value"                 "2"
+                "special_bonus_unique_goku_6"   "+1"
+            }
+            "length"
+            {
+                "value"                 "1500"
+                "special_bonus_unique_goku_5"   "+600"
+            }
+            "width"             "200"
+            "speed"         "2400"
+            "manacost_pre_second"   "40 60 80 100 120"
+            "damage_per_second"
+            {
+                "value"                 "120 200 280 360 440"
+                "special_bonus_unique_goku_1"   "+120"
+            }
+            "dmg_tick"                      "0.1"
+            "super_saiyan_damage_multiple"  "1.2"
+            "super_saiyan_mana_percent"     "12"
+            "super_saiyan_length"           "12000"
+            "AbilityCharges"
+            {
+                "value"     "1"
+                "special_bonus_shard"       "=2"
+            }
+            "AbilityCooldown"
+            {
+                "value"                     "20"
+                "special_bonus_shard"       "=0"
+            }
+            "AbilityChargeRestoreTime"
+            {
+                "value"                     "20"
+            }
+        }
+
+        // Precache
+        //-------------------------------------------------------------------------------------------------------------
+        "precache"
+        {
+            "particle"                  "particles/custom/goku/goku_kamehameha_lase_energy_storager.vpcf"
+            "particle"                  "particles/custom/goku/goku_kamehameha_laser.vpcf"
+        }
+    }
+    "goku_tp"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_goku/goku_tp"
+        "AbilityTextureName"            "custom/goku/goku_tp"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "6"
+        "Innate"                        "1"
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "20 19 18 17 16 15"
+        "AbilityManaCost"               "80 100 120 140 160 180"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"                 "3"
+                "special_bonus_unique_goku_2"   "+1"
+            }
+            "bonus_movespeed"               "15 20 25 30 35 40"
+        }
+
+        // Precache
+        //-------------------------------------------------------------------------------------------------------------
+        "precache"
+        {
+            "particle"                  "particles/custom/goku/goku_tp_statue_super_saiyan.vpcf"
+            "particle"                  "particles/custom/goku/goku_tp_statue.vpcf"
+            "particle"                  "particles/custom/goku/goku_tp_statue_color_super_saiyan.vpcf"
+            "particle"                  "particles/custom/goku/goku_tp_statue_color.vpcf"
+        }
+    }
+    "goku_kaioken"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_goku/goku_kaioken"
+        "AbilityTextureName"            "custom/goku/goku_kaioken"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "5"
+
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+
+        "AbilityValues"
+        {
+            "chance"                        "12 15 18 21 24"
+            "stun_duration"
+            {
+                "value"                     "0.2"
+                "special_bonus_unique_goku_3"   "+0.2"
+            }
+            "bonus_attackspeed"             "30 45 60 75 90"
+            "super_saiyan_tick"             "0.2"
+            "super_saiyan_range"            "900"
+            "super_saiyan_radius"           "400"
+            "super_saiyan_cooldown"         "14"
+        }
+
+        // Precache
+        //-------------------------------------------------------------------------------------------------------------
+        "precache"
+        {
+            "particle"                  "particles/custom/goku/goku_kaioken_active_model.vpcf"
+            "particle"                  "particles/custom/goku/goku_kaioken_active_cast_ring.vpcf"
+            "particle"                  "particles/custom/goku/goku_kaioken_active_targetted_marker.vpcf"
+            "particle"                  "particles/custom/goku/goku_kaioken_active_trail.vpcf"
+            "particle"                  "particles/custom/goku/children/goku_kaioken_active_trail.vpcf"
+            "particle"                  "particles/custom/goku/goku_kaioken_trigger_super_saiyan.vpcf"
+            "particle"                  "particles/custom/goku/goku_kaioken_trigger.vpcf"
+            "particle"                  "particles/econ/items/drow/drow_ti6_gold/drow_ti6_silence_gold_arrow_hit.vpcf"
+        }
+    }
+    "goku_super_saiyan"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_goku/goku_super_saiyan"
+        "AbilityTextureName"            "custom/goku/super_saiyan"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "3"
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "90"
+        "AbilityManaCost"               "100 200 300"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_attribute"               "10 20 30"
+            "bonus_status_resistance"       "15 20 25"
+            "regen"
+            {
+                "value"                     "2 2.5 3"
+            }
+            "duration"
+            {
+                "value"                     "30"
+                "special_bonus_unique_goku_7"   "+10"
+            }
+        }
+
+        // Precache
+        //-------------------------------------------------------------------------------------------------------------
+        "precache"
+        {
+            "model"                     "models/heroes/goku/npc_dota_hero_goku_super_saiyan.vmdl"
+        }
+    }
+    "goku_spirit_bomb"
+    {
+        // Ability Technical Aspect
+        // base script folder   : scripts/vscripts
+        // base texture folder  : resource/flash3/images/spellicons
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "heroes/hero_goku/goku_spirit_bomb"
+        "AbilityTextureName"            "custom/goku/goku_spirit_bomb"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityChannelAnimation"       "ACT_DOTA_CHANNEL_ABILITY_2"
+
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "1"
+
+        // Ability General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_NORMAL_WHEN_STOLEN"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "IsGrantedByShard"          "1"
+
+        // Ability Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "1500"
+
+        // Ability Resource
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "60"
+        "AbilityManaCost"               "300"
+
+        // Damage
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "channel"                   "2"
+            "visionRange_max"           "2500"
+            "damage_max"                "1500"
+            "radius_max"                "400"
+            "speed"                     "2500"
+        }
+
+    }
+
+    "special_bonus_unique_goku_1"
+    {
+        "BaseClass"                 "special_bonus_undefined"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"               "ABILITY_TYPE_ATTRIBUTES"
+    }
+    "special_bonus_unique_goku_2"
+    {
+        "BaseClass"                 "special_bonus_undefined"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"               "ABILITY_TYPE_ATTRIBUTES"
+    }
+    "special_bonus_unique_goku_3"
+    {
+        "BaseClass"                 "special_bonus_undefined"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"               "ABILITY_TYPE_ATTRIBUTES"
+    }
+    "special_bonus_unique_goku_4"
+    {
+        "BaseClass"                 "special_bonus_undefined"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"               "ABILITY_TYPE_ATTRIBUTES"
+    }
+    "special_bonus_unique_goku_5"
+    {
+        "BaseClass"                 "special_bonus_undefined"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"               "ABILITY_TYPE_ATTRIBUTES"
+    }
+    "special_bonus_unique_goku_6"
+    {
+        "BaseClass"                 "special_bonus_undefined"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"               "ABILITY_TYPE_ATTRIBUTES"
+    }
+    "special_bonus_unique_goku_7"
+    {
+        "BaseClass"                 "special_bonus_undefined"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"               "ABILITY_TYPE_ATTRIBUTES"
+    }
+}

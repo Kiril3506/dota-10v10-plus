@@ -1,0 +1,37 @@
+	"invoker_shroud_of_flames_lua"
+	{
+	    "BaseClass"              "ability_lua"
+	    "ScriptFile"             "abilities/invoker/invoker_shroud_of_flames_lua/invoker_shroud_of_flames_lua.lua"
+	    "AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+	    "AbilityUnitTargetTeam"  "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+	    "AbilityUnitTargetType"  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+	    "AbilityCastPoint"       "0.3"
+	    "AbilityCastRange"       "500"
+	    "AbilityCooldown"        "30"
+	    "AbilityManaCost"        "250"
+	    "AbilityTextureName"     "invoker_shroud_of_flames"
+
+	    "AbilityValues" 
+	    {
+	        "duration"                "40"
+	        "damage_trigger_radius"   "400"
+	        "damage_start_radius"     "100"
+	        "damage_travel_distance"
+	        {
+	            "value"   "200 230 260 290 320 350 380 410"
+	            "levelkey" "exortlevel"
+	        }
+	        "damage_end_radius"       "125"
+	        "damage"
+	        {
+	            "value"   "8 16 24 32 40 48 56 64"
+	            "levelkey" "exortlevel"
+	        }
+	        "barrier"
+	        {
+	            "value"   "50 100 150 200 250 300 350 400"
+	            "levelkey" "quaslevel"
+	        }
+	        "flame_speed"             "1050"
+	    }
+	}

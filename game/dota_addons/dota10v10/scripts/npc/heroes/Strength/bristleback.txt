@@ -1,0 +1,83 @@
+"DOTAAbilities"
+{	
+	//=================================================================================================================
+    // Ability: Bristleback
+    //=================================================================================================================
+    "bristleback_hairball"
+    {
+        "AbilityCooldown"           "8" 
+        "AbilityValues"
+        {
+                "quill_stacks"      "2" 
+                "goo_stacks"        "4"
+        }
+    }
+    "bristleback_viscous_nasal_goo"
+    {
+        "MaxLevel" 												"5"
+        "AbilityManaCost"               						"12 16 20 24 28"
+        "AbilityValues"
+        {
+            "base_armor"            							"1.5 2 2.5 3 3.5"
+            "armor_per_stack"
+            {
+                "value"     									"1.5 2.0 2.5 3.0 3.5"
+                "special_bonus_facet_bristleback_snot_rocket"   "+1.5" 
+            }
+            "move_slow_per_stack"   							"3 6 9 12 15"
+        }
+    }
+    "bristleback_quill_spray"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+                "quill_base_damage"     "25 45 65 85 105"
+                "max_damage"            "550"
+        }
+    }
+    "bristleback_bristleback"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "side_damage_reduction"
+            {
+                "value"                                                 	"8 12 16 20 24"
+                "special_bonus_unique_bristleback_6"                    	"+4"
+            }
+            "back_damage_reduction"
+            {
+                "value"         											"16 23 30 37 44"
+                "special_bonus_unique_bristleback_6"                        "+8"
+            }
+            "quill_release_threshold"
+            {
+                "value"     "400"
+            }
+            "activation_spray_interval"             "0.15"
+            "activation_cooldown"                   "30"     
+            "activation_manacost"                   "150"       
+            "activation_num_quill_sprays"           "6"
+        }
+    }
+    "bristleback_warpath"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "damage_per_stack"
+            {
+                "value"                 "15 20 25 30"
+                "special_bonus_unique_bristleback_3"    "+20"
+            }
+            "move_speed_per_stack"      "2 3 4 5"
+            "stack_duration"                "16.0 18.0 20.0 22.0"
+            "max_stacks"
+            {
+                "value"                 "8 10 12 14"
+                "special_bonus_unique_bristleback_upgrade"  "=20"  
+            }
+        }
+    }
+}

@@ -1,0 +1,538 @@
+"DOTAHeroes"
+{
+    "frisk_stick"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_stick.lua"
+        "AbilityTextureName"            "frisk_stick"
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_NONE"
+        
+        // Анимация броска дерева Tiny
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_3"
+        "AbilityCastPoint"              "0.3"
+        "AbilityCastRange"              "600"
+
+        "AbilityCooldown"               "18.0 17.0 16.0 14.0"
+        "AbilityManaCost"               "80 90 100 110"
+
+        "precache"
+        {
+            "particle"    "particles/units/heroes/hero_tiny/tiny_tree_proj.vpcf"
+            "particle"    "particles/units/heroes/hero_tiny/tiny_tree_grab_impact.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                             "80 140 200 260"
+                "special_bonus_unique_frisk_3"      "+90"
+            }
+            "root_duration"
+            {
+                "value"                             "1.2 1.4 1.6 1.8"
+                "special_bonus_unique_frisk_1"      "+0.2"
+            }
+        }
+    }
+    "frisk_check"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_check.lua"
+        "AbilityTextureName"            "frisk_check"
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityCastPoint"              "0.2"
+        "AbilityCastRange"              "600"
+
+        "AbilityCooldown"               "30 27 24 20"
+        "AbilityManaCost"               "60 70 80 90"
+
+        "precache"
+        {
+            "particle"    "particles/items_fx/dust_of_appearance.vpcf"
+            "particle"    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_track_shield.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "armor_reduction"           
+            {
+                "value"                             "-3 -5 -7 -9"
+                "special_bonus_unique_frisk_2"      "+2"
+            }
+            "duration"
+            {
+                "value"                             "5.0"
+                "special_bonus_unique_frisk_4"      "+2"
+            }
+        }
+    }
+    "frisk_encourage"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_encourage.lua"
+        "AbilityTextureName"            "frisk_encourage"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        
+        "AbilityCastPoint"              "0.2"
+        "AbilityCastRange"              "600"
+        "AbilityCooldown"               "26.0 24.0 22.0 20.0"
+        "AbilityManaCost"               "70 80 90 100"
+
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"                              "5.0"
+                "special_bonus_unique_frisk_7"       "+3"
+            }
+            "ally_as_bonus"     
+            {
+                "value"                              "30 50 70 90"
+                "special_bonus_unique_frisk_6"       "+40"
+            }
+            "enemy_damage_reduce" 
+            {
+                "value"                              "-12 -17 -24 -30"
+                "special_bonus_unique_frisk_5"       "+10"
+            }
+            "miss_chance"       
+            {
+                "value"                             "25 30 35 40"
+                "special_bonus_unique_frisk_3"      "+15"
+            }
+        }
+
+        "precache"
+        {
+            "particle"    "particles/units/heroes/hero_ogre_magi/ogre_magi_bloodlust_buff.vpcf"
+            "particle"    "particles/units/heroes/hero_keeper_of_the_light/kotl_blinding_light_debuff.vpcf"
+            "soundfile"   "soundevents/game_sounds_heroes/game_sounds_ogre_magi.vsndevts"
+        }
+    }
+    "frisk_load"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_load.lua"
+        "AbilityTextureName"            "frisk_load"
+        "AbilityType"                   "DOTA_ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "LevelsBetweenUpgrades"         "6"
+        "RequiredLevel"                 "6"
+        "MaxLevel"                      "3"
+        
+        "AbilityCastPoint"              "0.0"
+        "AbilityCooldown"               "60.0 50.0 40.0"
+        "AbilityManaCost"               "150 200 250"
+
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"                             "4.0"
+                "special_bonus_unique_frisk_8"      "+3.0"
+            }
+        }
+
+        "precache"
+        {
+            "particle"    "particles/units/heroes/hero_weaver/weaver_timelapse.vpcf"
+            "particle"    "particles/units/heroes/hero_weaver/weaver_timelapse_marker.vpcf"
+            "soundfile"   "soundevents/game_sounds_heroes/game_sounds_weaver.vsndevts"
+        }
+    }
+    "frisk_neutral_marker"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_neutral_marker.lua"
+        "AbilityTextureName"            "frisk_neutral_icon"
+        
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityCastPoint"              "0.0"
+        "AbilityCooldown"               "1.0"
+        "MaxLevel"                      "1"
+
+        "AbilityValues"
+        {
+            "dummy"                     "0"
+        }
+    }
+    "frisk_test_genocide"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_test_genocide.lua"
+        "AbilityTextureName"            "nevermore_requiem" // Иконка ульты СФ-а для теста
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "IsHidden" "1"
+        
+        "AbilityCastPoint"              "0.0"
+    }
+    "little_devil"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/little_devil.lua"
+        "AbilityTextureName"            "little_devil"
+        
+        "AbilityType"                   "DOTA_ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH" // КЛЮЧЕВОЙ ФЛАГ
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        
+        "AbilityCastAnimation"          "ACT_DOTA_ATTACK"
+        "AbilityCastPoint"              "0.2"
+        "AbilityCastRange"              "200"
+        "AbilityCooldown"               "10.0 8.0 6.0 4.0"
+        "AbilityManaCost"               "50 60 70 80"
+
+        "precache"
+        {
+            "particle"    "particles/units/heroes/hero_phantom_assassin/phantom_assassin_crit_impact.vpcf"
+            "soundfile"   "soundevents/game_sounds_heroes/game_sounds_phantom_assassin.vsndevts"
+        }
+
+        "AbilityValues"
+        {
+            "damage"            
+            {
+                "value"                         "150 200 250 300"
+                "special_bonus_unique_frisk_2"  "+50"
+            }
+            "frenzy_speed"      
+            {
+                "value"                         "100 120 140 160"
+                "special_bonus_unique_frisk_3"  "+40"
+            }
+            "frenzy_duration"   
+            {
+                "value"                         "5.0"
+                "special_bonus_unique_frisk_5"  "+5"
+            }
+        }
+    }
+
+    "silent_kill"
+        {
+            "BaseClass"                     "ability_lua"
+            "ScriptFile"                    "abilities/frisk/silent_kill.lua"
+            "AbilityTextureName"            "silent_kill"
+            
+            "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+            "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+            "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+            
+            "AbilityCastPoint"              "0.1"
+            "AbilityCooldown"               "14 12 10 8"
+            "AbilityManaCost"               "90 100 110 120"
+
+            "AbilityValues"
+            {
+                "dash_range"          
+                {
+                    "value"                             "600 700 800 900"
+                    "special_bonus_unique_frisk_4"      "+300"
+                }
+                "dash_speed"        "1800"
+                "radius"            "200"
+                "damage"            
+                {
+                    "value"                                 "100 180 260 340"
+                    "special_bonus_unique_frisk_6"          "+160"
+                }
+            }
+        }
+
+    "rip_and_tear"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/rip_and_tear.lua"
+        "AbilityTextureName"            "rip_and_tear"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        
+        "AbilityValues"
+        {
+            "damage_per_kill"           
+            {
+                "value"                             "4 6 7 10"
+                "special_bonus_unique_frisk_1"      "+2"
+            }
+        }
+    }
+
+    "knife_play"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/knife_play.lua"
+        "AbilityTextureName"            "frisk_genocide_the_end"
+        
+        "AbilityType"                   "DOTA_ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_HIDDEN" 
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+        
+        "AbilityCastRange"              "700"
+        "AbilityCastPoint"              "0.4"
+        "AbilityChannelTime"            "3.0"
+        "AbilityCooldown"               "120 100 80"
+        "AbilityManaCost"               "200 300 400"
+
+        "AbilityValues"
+        {
+            "radius"            "800"
+            "damage_pct"        "10 15 20"
+            "final_damage"      "200 400 600"
+            "mult"              "1.5"
+        }
+    }
+    "chara_ultimate"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/chara_ultimate"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_SELF"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityTextureName"            "chara_ultimate"
+        "AbilityCooldown"               "80 75 70"
+        "AbilityManaCost"               "100 150 200"
+        "AbilityCastPoint"              "1.0"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value" "15"
+                "special_bonus_unique_frisk_8"  "+5"
+            }
+            "lifesteal_pct" "30 35 40"
+            "bat"           
+            {
+                "value"                                 "1.2 1.1 1.0"
+                "special_bonus_unique_frisk_7"          "-0.1"
+            }
+            "mult"          "1.5"
+        }
+    }
+    "chara_d"
+    {
+        "BaseClass"                 "ability_lua"
+        "ScriptFile"                "abilities/frisk/chara_d"
+        "AbilityTextureName"        "chara_d"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityUnitDamageType"     "DAMAGE_TYPE_PHYSICAL"
+        "SpellImmunityType"         "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"      "SPELL_DISPELLABLE_NO"
+        "AbilityType"               "ABILITY_TYPE_ULTIMATE"
+        "AbilityCooldown"           "39"
+        "AbilityManaCost"           "160"
+        "AbilityCastRange"          "999"
+        "AbilityCastPoint"          "0.5"
+        "MaxLevel"                  "1"
+        "AbilityValues"
+        {
+            "damage_base"            "69"
+            "damage"                 "6.99"
+            "exhaust_duration"       "1.9"
+            "knife_distance"         "999"
+            "knife_count"            "29"
+            "knife_width"            "72"
+            "knife_speed"            "1000"
+        }
+    }
+    "chara_death_sight"
+    {
+        "BaseClass"             "ability_lua"
+        "ScriptFile"            "abilities/frisk/chara_death_sight.lua"
+        "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityTextureName"    "chara_death_sight"
+        "IsGrantedByShard"      "1"
+        "HasShardUpgrade"       "1"
+        "MaxLevel"              "1"
+        "RequiredLevel"         "666"
+
+        "AbilityValues"
+        {
+            "low_hp_threshold"  "10"
+            "armor_reduction"   "2"
+        }
+    }
+    "frisk_pacifist_trigger"
+    {
+        "BaseClass"                 "ability_lua"
+        "ScriptFile"                "abilities/frisk/frisk_pacifist_trigger.lua"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityTextureName"        "frisk_pacifist_trigger"
+        "MaxLevel"                  "1"
+        
+        "HasScepterUpgrade"         "1"
+        "IsGrantedByScepter"        "1"
+    }
+    "frisk_mercy"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_mercy.lua"
+        "AbilityTextureName"            "frisk_mercy"
+        
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        
+        "AbilityCastPoint"              "0.3"
+        "AbilityCastRange"              "600"
+        "AbilityCooldown"               "16 14 12 10"
+        "AbilityManaCost"               "80 90 100 110"
+
+        "AbilityValues"
+        {
+            "duration"          
+            {
+                "value"                             "3.0 3.5 4.0 4.5"
+                "special_bonus_unique_frisk_6"      "+1.5"
+            }
+            "heal_per_attack"   
+            {
+                "value"                             "30 50 70 90"
+                "special_bonus_unique_frisk_4"      "+30"
+            }
+        }
+    }
+    "frisk_save"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_save.lua"
+        "AbilityTextureName"            "frisk_save"
+        
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        
+        "AbilityCastPoint"              "0.1"
+        "AbilityCooldown"               "30 25 20 15"
+        "AbilityManaCost"               "100 120 140 160"
+
+        "AbilityValues"
+        {
+            "radius"            
+            {
+                "value"                             "450"
+                "special_bonus_unique_frisk_5"      "+350"
+            }
+            "duration"          
+            {
+                "value"                         "3.0"
+                "special_bonus_unique_frisk_2"  "-1" 
+            }
+            "heal_pct"
+            {
+                "value"         "10 15 20 25"
+                "special_bonus_unique_frisk_3"  "+5"
+            }
+
+        }
+    }
+    "frisk_toriel_pie"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_toriel_pie.lua"
+        "AbilityTextureName"            "frisk_toriel_pie"
+        
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        
+        "AbilityCastPoint"              "0.2"
+        "AbilityCastRange"              "500"
+        "AbilityCooldown"               "20 18 16 14"
+        "AbilityManaCost"               "100 120 140 160"
+
+        "AbilityValues"
+        {
+            "heal_amount"
+            {
+                "value"                             "150 200 350 400"
+                "special_bonus_unique_frisk_1"      "+100"  
+            }
+        }
+    }
+    "frisk_seven_souls"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_seven_souls.lua"
+        "AbilityTextureName"            "frisk_seven_souls"
+        
+        "AbilityType"                   "DOTA_ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "MaxLevel"                      "3"
+        "LevelsBetweenUpgrades"         "6"
+        "RequiredLevel"                 "6"
+        
+        "AbilityCastPoint"              "0.5"
+        "AbilityCooldown"               "140 120 100"
+        "AbilityManaCost"               "250 350 450"
+
+        "AbilityValues"
+        {
+            "radius"            
+            {
+                "value"                         "900"
+                "special_bonus_unique_frisk_7"  "+400"
+            }
+            "duration"          
+            {
+                "value"                         "5 6 7"
+                "special_bonus_unique_frisk_8"  "+2"
+            }
+            "duration_aura"     "0.01"
+            "slow_pct"          "-40 -50 -60"
+        }
+    }
+    "frisk_pacifist_ultimate_upgrade"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk/frisk_pacifist_ultimate_upgrade.lua"
+        "AbilityTextureName"            "frisk_pacifist_ultimate_upgrade"
+        
+        "AbilityType"                   "DOTA_ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "MaxLevel"                      "1"
+        
+        "IsGrantedByScepter"            "1"
+        "HasScepterUpgrade"             "1"
+
+        "AbilityCooldown"               "100"
+        "AbilityManaCost"               "200"
+
+        "AbilityValues"
+        {
+            "radius"            "1200"
+            "duration"          "4.0"
+            "heal_per_sec"      "10"
+        }
+    }
+    "frisk_determination_innate"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/frisk_determination_innate.lua"
+        "AbilityTextureName"            "frisk_determination" // Иконка в бафф-баре
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        
+        // Делаем её скрытой, так как это системная механика
+        "IsHidden"                      "1"
+
+        "AbilityValues"
+        {
+            "kills_required"            "2"
+            "ally_kill_gold"            "200"
+            "ally_kill_xp"              "150"
+        }
+    }
+}

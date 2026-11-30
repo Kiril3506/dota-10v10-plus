@@ -1,0 +1,384 @@
+"DOTAAbilities"
+{
+    "ability_fort_bm"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_fort_bm"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "AbilityTextureName"            "ability_fort_bm"
+        "AbilityCooldown"               "30"
+        "MaxLevel"                      "1"
+    }
+    "ability_fort_telekinesis"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_fort_telekinesis"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "AbilityTextureName"            "ability_fort_telekinesis"
+        "AbilityCooldown"               "50"
+        "MaxLevel"                      "1"
+    }
+    "ability_fort_ray"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_fort_ray"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "AbilityTextureName"            "ability_fort_ray"
+        "AbilityCooldown"               "30"
+        "MaxLevel"                      "1"
+    }
+    "ability_leader_smoke"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_leader_smoke"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_OPTIONAL_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "AbilityTextureName"            "ability_leader_smoke"
+        "AbilityCooldown"               "180 140 100 60"
+        "AbilityValues"
+        {
+            "application_radius"    
+            {
+                "value"         "1200"
+                "affected_by_aoe_increase"  "1"
+            }
+            "visibility_radius"     "1025"
+            "bonus_movement_speed"      "15"
+            "duration"              "30 35 40 45"
+            "second_cast_cooldown"  "2.0"
+            "secondary_application_radius"      "1"
+            "radius" "300"
+        }
+    }
+    "ability_leader_ward_destroy"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_leader_ward_destroy"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "AbilityTextureName"            "ability_leader_ward_destroy"
+        "AbilityCooldown"               "60 50 40 30"
+        "AbilityValues"
+        {
+            "radius"                    "900 1000 1100 1200"
+            "duration"                  "5"
+        }
+    }
+    "ability_leader_ward_plasing"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_leader_ward_plasing"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "AbilityTextureName"            "ability_leader_ward_plasing"
+        "AbilityCastRange"              "7500 10000 12500 -1"
+        "AbilityValues"
+        {
+            "range"                     "7500 10000 12500 99999"
+        }
+    }
+    "ability_leader_grave"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_leader_grave"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityTextureName"            "ability_leader_grave"
+        "AbilityCooldown"               "100 90 80 70"
+        "AbilityValues"
+        {
+            "duration"                  "1 2 3 4"
+        }
+    }
+    "ability_leader_glyph"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_leader_glyph"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_BUILDING"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_INVULNERABLE | DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityTextureName"            "ability_leader_glyph"
+        "AbilityCooldown"               "120 110 100 90"
+        "AbilityValues"
+        {
+            "duration"                  "2 4.5 7 9.5"
+        }
+    }
+    "ability_leader_drag"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_leader_drag"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "AbilityTextureName"            "ability_leader_drag"
+        "AbilityCooldown"               "180 120 60"
+        "MaxLevel"                      "3"
+        "AbilityValues"
+        {
+            "duration"                  "20 24 32"
+        }
+    }
+    "ability_point_select"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "ability_point_select"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED"
+        "IsOnCastbar"                       "0"
+    }
+    "ability_lotus_pool_custom"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_lotus_pool_custom"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "MaxLevel"                      "1"
+        "AbilityTextureName"            "lotus_channel"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "radius"                        "350"
+            "think_interval"                "0.1"
+            "first_lotus_pickup_time"       "1.5"
+            "pickup_time_reduction_pct"     "70"
+            "min_lotus_pickup_time"         "0.3"
+        }
+    }
+    "ability_sawmill"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_sawmill"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_rax_mele_shield"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_rax_mele_shield"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_rax_range_damage"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_rax_range_damage"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_building_healer"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_building_healer"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_building_courriers_upgrade"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_building_courriers_upgrade"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_healer_custom"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_healer_custom"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_building_mango"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_building_mango"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_gold_bag_dropper"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_gold_bag_dropper"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_rune_spawner"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_rune_spawner"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_wisdom_shrine"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_wisdom_shrine"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_tower_basic"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_tower_basic"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_tower_double"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_tower_double"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_tower_splash"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_tower_splash"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_tower_mini"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_tower_mini"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_ward_buff_cd"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_ward_buff_cd"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_ward_buff_building_damage"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_ward_buff_building_damage"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_ward_buff_extra_health"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_ward_buff_extra_health"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_ward_buff_ms"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_ward_buff_ms"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_ward_buff_m_res"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_ward_buff_m_res"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_ward_buff_armor"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_ward_buff_armor"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_ward_buff_respawn"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_ward_buff_respawn"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_npc_dota_ward_buff_cast_aoe"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_npc_dota_ward_buff_cast_aoe"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"            "lone_druid_spirit_bear_demolish"
+        "MaxLevel"                      "3"
+    }
+    "ability_lotus_pool_custom_old"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_lotus_pool_custom_old"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "MaxLevel"                      "1"
+        "AbilityTextureName"            "lotus_channel"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "radius"                        "350"
+            "think_interval"                "0.1"
+            "first_lotus_pickup_time"       "1.5"
+            "pickup_time_reduction_pct"     "70"
+            "min_lotus_pickup_time"         "0.3"
+        }
+    }
+    "ability_lotus_collect"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/ability_lotus_collect"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_DONT_CANCEL_CHANNEL | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+        "IsCastableWhileHidden"         "1"
+        "AbilityTextureName"            "lotus_channel"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_BUILDING"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_INVULNERABLE | DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityCastAnimation"          "ACT_DOTA_GENERIC_CHANNEL_1"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityChannelTime"            "0.5"
+        // "AbilityManaCost"                "75"
+        
+        "MaxLevel"                      "1"
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "250"
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "animation_rate"        "0.8"
+            "stop_distance"         "500"
+        }
+    }
+}

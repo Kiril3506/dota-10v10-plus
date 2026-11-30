@@ -1,0 +1,110 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+    // Ability: Kunkka
+    //=================================================================================================================
+    "kunkka_tidal_wave"
+    {
+        "AbilityValues"
+        {
+                "speed"     "900"
+                "radius"
+                {
+                    "value"     "900"
+                    "affected_by_aoe_increase"  "1"
+                }
+                "duration"      "2.5"
+                "knockback_distance"        "800"
+        }
+    }
+    "kunkka_torrent"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "slow_duration"             "1 1.75 2.5 3.25 4"
+            "torrent_damage"
+            {
+                "value"         "80 160 240 320 400"
+                "special_bonus_unique_kunkka_7"     "+25%"
+            }
+            "AbilityCooldown"
+            {
+                "value"                     "16 15 14 13 12"
+            }
+            "stun_duration"
+            {
+                "value"                             "1.4"
+            }
+        }
+    }
+    "kunkka_torrent_storm"
+    {
+        "AbilityCooldown"               "60"
+        "LevelsBetweenUpgrades"          "30"
+    }
+    "kunkka_tidebringer"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "cleave_ending_width"
+            {
+                "value"     "500 550 600 650 700"
+                "affected_by_aoe_increase"  "1"
+            }
+            "cleave_distance"
+            {
+                "value"         "650 775 900 1025 1150"
+                "affected_by_aoe_increase"  "1"
+            }
+            "damage_bonus"
+            {
+                "value"         "35 70 105 140 175"
+                "special_bonus_unique_kunkka_2"     "+75"
+            }
+            "AbilityCooldown"
+            {
+                "value"                 "12.0 10.0 8.0 6.0 4.0"
+            }
+            "cooldown_reduction_per_hero_hit"
+            {
+                "value"                                             "0.0"
+                "special_bonus_facet_kunkka_high_tide"      "+0.8"
+            }
+        }
+    }
+    "kunkka_x_marks_the_spot"
+    {
+        "MaxLevel" "5"
+        "AbilityCastRange"              "550 700 850 1000 1150"
+        "AbilityCooldown"               "24 20 16 12 8"
+        "AbilityValues"
+        {
+                "rum_allies_radius"
+                {
+                    "value"                     "0"
+                    "special_bonus_facet_kunkka_grog"   "+600"
+                    "affected_by_aoe_increase"  "1"
+                }
+                "buff_duration"
+                {
+                    "value"                     "0"
+                    "special_bonus_facet_kunkka_grog"   "+4.5"
+                }
+        }
+    }
+    "kunkka_ghostship"
+    {
+        "MaxLevel" "4"
+        "AbilityDamage"                 "400 500 600 700"
+        "AbilityManaCost"               "125 175 225 275"
+        "AbilityValues"
+        {
+            "AbilityCooldown"
+            {
+                "value"                 "80 70 60 50"
+            }
+        }
+    }
+}

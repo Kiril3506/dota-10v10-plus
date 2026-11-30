@@ -1,0 +1,611 @@
+local ____lualib = require("lualib_bundle")
+local __TS__ArrayForEach = ____lualib.__TS__ArrayForEach
+local __TS__StringEndsWith = ____lualib.__TS__StringEndsWith
+local __TS__StringReplace = ____lualib.__TS__StringReplace
+local ____exports = {}
+local precacheEveryResourceInKV, precacheResource, precacheResString, precacheUnits, precacheItems, precacheEverythingFromTable, precacheHeroAbilities
+local ____precache_2Ddata = require("utils.precache-data")
+local abilityModelNameList = ____precache_2Ddata.abilityModelNameList
+local heroNameListParticles = ____precache_2Ddata.heroNameListParticles
+local heroNameListSound = ____precache_2Ddata.heroNameListSound
+local luaParticleNameList = ____precache_2Ddata.luaParticleNameList
+local particles = 
+{
+    "particles/econ/events/nexon_hero_compendium_2014/teleport_end_nexon_hero_cp_2014.vpcf",
+    "particles/units/heroes/hero_undying/undying_soul_rip_damage.vpcf",
+    "particles/leader/leader_overhead.vpcf",
+    "particles/last_hit/last_hit.vpcf",
+    "particles/units/heroes/hero_zuus/zeus_taunt_coin.vpcf",
+    "particles/addons_gameplay/player_deferred_light.vpcf",
+    "particles/items_fx/black_king_bar_avatar.vpcf",
+    "particles/treasure_courier_death.vpcf",
+    "particles/econ/wards/f2p/f2p_ward/f2p_ward_true_sight_ambient.vpcf",
+    "particles/econ/items/effigies/status_fx_effigies/gold_effigy_ambient_dire_lvl2.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_model.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghost_ship.vpcf",
+    "particles/memolator3/memolator.vpcf",
+    "particles/generic_gameplay/generic_silenced.vpcf",
+    "particles/memolator2/desolator_projectile.vpcf",
+    "particles/econ/items/gyrocopter/hero_gyrocopter_gyrotechnics/gyro_base_attack.vpcf",
+    "particles/items2_fx/veil_of_discord.vpcf",
+    "particles/econ/events/plus/high_five/high_five_lvl3_overhead.vpcf",
+    "particles/econ/events/plus/high_five/high_five_lvl3_travel.vpcf",
+    "particles/econ/events/ti9/high_five/high_five_lvl3_overhead.vpcf",
+    "particles/econ/events/ti9/high_five/high_five_lvl3_travel.vpcf",
+    "particles/econ/events/spring_2021/high_five_spring_2021_overhead.vpcf",
+    "particles/econ/events/spring_2021/high_five_spring_2021_travel.vpcf",
+    "particles/econ/events/plus/high_five/high_five_lvl2_overhead.vpcf",
+    "particles/econ/events/plus/high_five/high_five_lvl2_travel.vpcf",
+    "particles/hallowen/hw_candy_projectile.vpcf",
+    "particles/econ/events/fall_2022/high_five/high_five_fall_2022_overhead.vpcf",
+    "particles/econ/events/fall_2022/high_five/high_five_fall2022_travel.vpcf",
+    "particles/econ/items/spectre/spectre_arcana/spectre_arcana_loadout_spawn_smoke.vpcf",
+    "particles/bmsmoke_sound.vpcf",
+    "particles/econ/events/diretide_2020/high_five/high_five_lvl1_overhead.vpcf",
+    "particles/econ/events/diretide_2020/high_five/high_five_lvl1_travel.vpcf",
+    "particles/econ/items/drow/drow_arcana/drow_v2_arcana_revenge_kill_effect_caster.vpcf",
+    "particles/units/heroes/hero_invoker/invoker_quas_orb.vpcf",
+    "particles/units/heroes/hero_invoker/invoker_exort_orb.vpcf",
+    "particles/avatar/aang_earth_orb.vpcf",
+    "particles/econ/items/techies/techies_arcana/techies_ambient_arcana.vpcf",
+    "particles/econ/items/lich/forbidden_knowledge/lich_forbidden_knowledge_ambient_book.vpcf",
+    "particles/units/heroes/hero_lich/lich_ambient_frost.vpcf",
+    "particles/units/heroes/hero_lich/lich_ambient_frost_legs.vpcf",
+    "particles/units/heroes/hero_lich/lich_ambient_frost_ground_effect.vpcf",
+    "particles/econ/items/juggernaut/jugg_ti8_sword/jugg_ti8_crimson_sword_ambient.vpcf",
+    "particles/econ/items/queen_of_pain/qop_arcana/qop_arcana_head_ambient.vpcf",
+    "particles/econ/items/riki/riki_immortal_ti6/riki_immortal_ti6_ambient.vpcf",
+    "particles/econ/items/riki/riki_head_ti8/riki_head_ambient_ti8.vpcf",
+    "particles/econ/items/earthshaker/earthshaker_arcana/earthshaker_arcana_head_ambient.vpcf",
+    "particles/econ/items/earthshaker/earthshaker_ti9/earthshaker_ti9_ambient.vpcf",
+    "particles/econ/items/legion/legion_weapon_voth_domosh/legion_arcana_weapon.vpcf",
+    "particles/econ/items/legion/legion_weapon_voth_domosh/legion_arcana_weapon_offhand.vpcf",
+    "particles/econ/items/monkey_king/arcana/monkey_king_arcana_crown_fire.vpcf",
+    "particles/econ/items/monkey_king/ti7_weapon/mk_ti7_golden_immortal_weapon_ambient.vpcf",
+    "particles/econ/items/monkey_king/mk_ti9_immortal/mk_ti9_immortal_armor_ambient.vpcf",
+    "particles/econ/items/monkey_king/arcana/monkey_king_arcana_fire.vpcf",
+    "particles/econ/items/bounty_hunter/bounty_hunter_ti9_immortal/bh_ti9_immortal_weapon.vpcf",
+    "particles/gorin_attack_item.vpcf",
+    "particles/econ/items/sniper/sniper_fall20_immortal/sniper_fall20_immortal_head.vpcf",
+    "particles/econ/items/sniper/sniper_fall20_immortal/sniper_fall20_immortal_weapon_ambient.vpcf",
+    "particles/econ/items/sniper/sniper_fall20_immortal/sniper_fall20_immortal_jetpack.vpcf",
+    "particles/econ/items/sniper/sniper_fall20_immortal/sniper_fall20_immortal_base_attack.vpcf",
+    "particles/econ/items/invoker_kid/invoker_dark_artistry/invoker_kid_dark_artistry_cape_ambient.vpcf",
+    "particles/econ/items/invoker_kid/invoker_dark_artistry/invoker_kid_magus_apex_ambient.vpcf",
+    "particles/econ/items/wraith_king/wraith_king_arcana/wk_arc_weapon.vpcf",
+    "particles/econ/items/wraith_king/wraith_king_arcana/wk_arc_ambient_head.vpcf",
+    "particles/econ/items/wraith_king/wraith_king_arcana/wk_arc_ambient.vpcf",
+    "particles/econ/items/wraith_king/wraith_king_ti6_bracer/wraith_king_ti6_ambient.vpcf",
+    "particles/econ/items/pudge/pudge_arcana/pudge_arcana_red_back_ambient.vpcf",
+    "particles/items2_fx/veil_of_discord.vpcf",
+    "particles/particle_spawn_item_birzha.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade.vpcf",
+    "particles/particle_spawn_item_birzha_winter.vpcf",
+    "particles/econ/items/earthshaker/earthshaker_arcana/earthshaker_arcana_aftershock_v2.vpcf",
+    "particles/econ/items/earthshaker/earthshaker_arcana/earthshaker_arcana_aftershock.vpcf",
+    "particles/spawn_chect_knockback.vpcf",
+    "particles/econ/courier/courier_golden_doomling/courier_golden_doomling_ambient.vpcf",
+    "particles/shrine/capture_point_ring_overthrow.vpcf",
+    "particles/shrine/capture_point_ring_capturing.vpcf",
+    "particles/shrine/capture_point_ring_clock_overthrow.vpcf",
+    "particles/econ/items/queen_of_pain/qop_arcana/qop_arcana_whip_ambient.vpcf",
+    "particles/van/van_effe.vpcf",
+    "particles/econ/items/items_fx/lantern_of_sight_controlled.vpcf",
+    "particles/birzhapass/start_game.vpcf",
+    "particles/items4_fx/nullifier_mute.vpcf",
+    "particles/items4_fx/nullifier_mute_debuff.vpcf",
+    "particles/status_fx/status_effect_nullifier.vpcf",
+    "particles/units/heroes/hero_brewmaster/brewmaster_fire_ambient.vpcf",
+    "particles/dio_arcana/dio_ambient_effect.vpcf",
+    "particles/units/heroes/hero_invoker_kid/invoker_kid_quas_orb.vpcf",
+    "particles/units/heroes/hero_invoker_kid/invoker_kid_exort_orb.vpcf",
+    "particles/units/heroes/hero_invoker_kid/invoker_kid_wex_orb.vpcf",
+    "particles/birzhapass/bp_death_effect.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_ambient_new.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_ambient.vpcf",
+    "particles/never_arcana/death_particle.vpcf",
+    "particles/econ/items/bloodseeker/bloodseeker_eztzhok_weapon/bloodseeker_bloodrage_ground_eztzhok.vpcf",
+    "particles/gob/gob_effect.vpcf",
+    "particles/premium/premium_effect.vpcf",
+    "particles/sponsor/sponsor_effect.vpcf",
+    "particles/sponsor/templar_assassin_refraction.vpcf",
+    "particles/vip/vip_effect.vpcf",
+    "particles/vip_gold.vpcf",
+    "particles/donate_effect/dragon_ball_effect/dragon_ball_effect_1.vpcf",
+    "particles/donate_effect/dragon_ball_effect/dragon_ball_effect_2.vpcf",
+    "particles/donate_effect/dragon_ball_effect/dragon_ball_effect_3.vpcf",
+    "particles/donate_effect/dragon_ball_effect/dragon_ball_effect_4.vpcf",
+    "particles/donate_effect/dragon_ball_effect/dragon_ball_effect_5.vpcf",
+    "particles/donate_effect/refraction_1.vpcf",
+    "particles/donate_effect/refraction_2.vpcf",
+    "particles/donate_effect/refraction_3.vpcf",
+    "particles/donate_effect/refraction_4.vpcf",
+    "particles/donate_effect/refraction_5.vpcf",
+    "particles/birzha_memov_top1_effect.vpcf",
+    "particles/econ/events/fall_2022/player/fall_2022_emblem_effect_player_base.vpcf",
+    "particles/econ/events/ti9/ti9_emblem_effect.vpcf",
+    "particles/econ/courier/courier_roshan_darkmoon/courier_roshan_darkmoon.vpcf",
+    "particles/econ/courier/courier_devourling_gold/courier_devourling_gold_ambient.vpcf",
+    "particles/econ/courier/courier_mechjaw/courier_mechjaw_ambient.vpcf",
+    "particles/econ/courier/courier_huntling_gold/courier_huntling_gold_ambient.vpcf",
+    "particles/econ/courier/courier_devourling/courier_devourling_ambient.vpcf",
+    "particles/econ/courier/courier_seekling_gold/courier_seekling_gold_ambient.vpcf",
+    "particles/econ/courier/courier_venoling/courier_venoling_ambient.vpcf",
+    "particles/econ/courier/courier_amaterasu/courier_amaterasu_ambient.vpcf",
+    "particles/econ/courier/courier_nian/courier_nian_ambient.vpcf",
+    "particles/econ/courier/courier_faceless_rex/cour_rex_flying.vpcf",
+    "particles/econ/courier/courier_minipudge/courier_minipudge_ambient.vpcf",
+    "particles/econ/courier/courier_shagbark/courier_shagbark_ambient.vpcf",
+    "particles/econ/courier/courier_ti10/courier_ti10_lvl6_dire_ambient.vpcf",
+    "particles/econ/courier/courier_axolotl_ambient/courier_axolotl_ambient.vpcf",
+    "particles/econ/courier/courier_lockjaw/courier_lockjaw_ambient.vpcf",
+    "particles/econ/events/plus/high_five/high_five_lvl1_overhead.vpcf",
+    "particles/econ/events/plus/high_five/high_five_lvl1_travel.vpcf",
+    "particles/econ/events/ti10/emblem/ti10_emblem_effect.vpcf",
+    "particles/econ/events/fall_2021/fall_2021_emblem_game_effect.vpcf",
+    "particles/econ/events/diretide_2020/emblem/fall20_emblem_v1_effect.vpcf",
+    "particles/birzha_donate/effect_diretidetgt.vpcf",
+    "particles/econ/items/drow/drow_arcana/drow_v2_arcana_revenge_kill_effect_caster.vpcf",
+    "particles/econ/events/diretide_2020/hero_pumpkin_head/hero_pumpkin_head_ambient_model.vpcf",
+    "particles/econ/items/techies/techies_arcana/techies_ambient_arcana.vpcf",
+    "particles/econ/items/lich/forbidden_knowledge/lich_forbidden_knowledge_ambient_book.vpcf",
+    "particles/units/heroes/hero_lich/lich_ambient_frost.vpcf",
+    "particles/units/heroes/hero_lich/lich_ambient_frost_legs.vpcf",
+    "particles/units/heroes/hero_lich/lich_ambient_frost_ground_effect.vpcf",
+    "particles/old_god/wisp_ambient.vpcf",
+    "particles/econ/items/juggernaut/jugg_ti8_sword/jugg_ti8_crimson_sword_ambient.vpcf",
+    "particles/econ/items/queen_of_pain/qop_arcana/qop_arcana_head_ambient.vpcf",
+    "particles/econ/items/riki/riki_immortal_ti6/riki_immortal_ti6_ambient.vpcf",
+    "particles/speechbubbles/speech_voice.vpcf",
+    "particles/econ/items/riki/riki_head_ti8/riki_head_ambient_ti8.vpcf",
+    "particles/never_arcana/desolationhadow_fiend_desolation_ambient.vpcf",
+    "particles/econ/items/earthshaker/earthshaker_arcana/earthshaker_arcana_head_ambient.vpcf",
+    "particles/econ/items/earthshaker/earthshaker_ti9/earthshaker_ti9_ambient.vpcf",
+    "particles/econ/items/legion/legion_radiant_conqueror/legion_radiant_conqueror_head_ambient.vpcf",
+    "particles/econ/items/legion/legion_radiant_conqueror/legion_radiant_conqueror_back_ambient.vpcf",
+    "particles/econ/items/legion/legion_radiant_conqueror/legion_radiant_conqueror_shoulder_ambient.vpcf",
+    "particles/econ/items/legion/legion_weapon_voth_domosh/legion_arcana_weapon.vpcf",
+    "particles/econ/items/legion/legion_weapon_voth_domosh/legion_arcana_weapon_offhand.vpcf",
+    "particles/econ/items/monkey_king/arcana/monkey_king_arcana_crown_fire.vpcf",
+    "particles/econ/items/monkey_king/ti7_weapon/mk_ti7_golden_immortal_weapon_ambient.vpcf",
+    "particles/econ/items/monkey_king/mk_ti9_immortal/mk_ti9_immortal_armor_ambient.vpcf",
+    "particles/econ/items/monkey_king/arcana/monkey_king_arcana_fire.vpcf",
+    "particles/econ/items/bounty_hunter/bounty_hunter_ti9_immortal/bh_ti9_immortal_weapon.vpcf",
+    "particles/gorin_attack_item.vpcf",
+    "particles/econ/items/sniper/sniper_fall20_immortal/sniper_fall20_immortal_head.vpcf",
+    "particles/econ/items/sniper/sniper_fall20_immortal/sniper_fall20_immortal_weapon_ambient.vpcf",
+    "particles/econ/items/sniper/sniper_fall20_immortal/sniper_fall20_immortal_jetpack.vpcf",
+    "particles/econ/items/sniper/sniper_fall20_immortal/sniper_fall20_immortal_base_attack.vpcf",
+    "particles/econ/items/invoker_kid/invoker_dark_artistry/invoker_kid_dark_artistry_cape_ambient.vpcf",
+    "particles/econ/items/invoker_kid/invoker_dark_artistry/invoker_kid_magus_apex_ambient.vpcf",
+    "particles/econ/items/wraith_king/wraith_king_arcana/wk_arc_weapon.vpcf",
+    "particles/econ/items/wraith_king/wraith_king_arcana/wk_arc_ambient_head.vpcf",
+    "particles/econ/items/wraith_king/wraith_king_arcana/wk_arc_ambient.vpcf",
+    "particles/econ/items/wraith_king/wraith_king_ti6_bracer/wraith_king_ti6_ambient.vpcf",
+    "particles/econ/items/pudge/pudge_arcana/pudge_arcana_red_back_ambient.vpcf",
+    "particles/birzhapass/abibas_boots_new.vpcf",
+    "particles/abibas/phase_abibas_effect.vpcf",
+    "particles/birzhapass/angel_boots_effect.vpcf",
+    "particles/units/heroes/hero_omniknight/omniknight_purification.vpcf",
+    "particles/damned_active.vpcf",
+    "particles/econ/events/fall_2022/shivas/shivas_guard_fall2022_active.vpcf",
+    "particles/aotd_debuff.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_windwalk.vpcf",
+    "particles/birzhapass/baldezh_donate.vpcf",
+    "particles/items_fx/black_king_bar_avatar.vpcf",
+    "particles/birzhapass/baldezh2_donate.vpcf",
+    "particles/cosmo/1.vpcf",
+    "particles/birzhapass/baldezh3_donate.vpcf",
+    "particles/baldezhvape/bkb1.1.vpcf",
+    "particles/econ/items/legion/legion_overwhelming_odds_ti7/legion_commander_odds_ti7.vpcf",
+    "particles/banner_crusader_shield_from_felix_shield.vpcf",
+    "particles/econ/events/ti9/blink_dagger_ti9_lvl2_end.vpcf",
+    "particles/econ/events/ti9/blink_dagger_ti9_start.vpcf",
+    "particles/blink/blink_dagger_start.vpcf",
+    "particles/blink/blink_dagger_end.vpcf",
+    "particles/boss/riki_smokebomb.vpcf",
+    "particles/vape/vape.vpcf",
+    "particles/econ/events/ti9/cyclone_ti9.vpcf",
+    "particles/econ/items/bristleback/bristle_spikey_spray/bristle_spikey_quill_spray.vpcf",
+    "particles/a_item_burner/item_burner.vpcf",
+    "particles/generic_gameplay/generic_manaburn.vpcf",
+    "particles/birzhapass/butter2_donate.vpcf",
+    "particles/status_fx/status_effect_dark_willow_shadow_realm.vpcf",
+    "particles/donate_buttefly_2.vpcf",
+    "particles/generic_gameplay/rune_doubledamage_owner.vpcf",
+    "particles/items_fx/aura_assault.vpcf",
+    "particles/cuirass3/item_cuirass3_effect.vpcf",
+    "particles/items_fx/blademail.vpcf",
+    "particles/status_fx/status_effect_blademail.vpcf",
+    "particles/generic_gameplay/generic_lifesteal.vpcf",
+    "particles/items2_fx/satanic_buff.vpcf",
+    "particles/econ/items/warlock/warlock_staff_glory/warlock_upheaval_hellborn_debuff.vpcf",
+    "particles/generic_gameplay/rune_haste.vpcf",
+    "particles/items_fx/ethereal_blade.vpcf",
+    "particles/status_fx/status_effect_ghost.vpcf",
+    "particles/econ/items/magnataur/shock_of_the_anvil/magnataur_shockanvil.vpcf",
+    "particles/items_fx/battlefury_cleave.vpcf",
+    "particles/econ/items/windrunner/windranger_arcana/windranger_arcana_item_force_staff_v2.vpcf",
+    "particles/econ/items/windrunner/windranger_arcana/windranger_arcana_windrun_v2.vpcf",
+    "particles/econ/items/windrunner/windranger_arcana/windranger_arcana_item_force_staff.vpcf",
+    "particles/ghoul_mask_lifesteal.vpcf",
+    "particles/ghoul_mask_effect_bp.vpcf",
+    "particles/items3_fx/octarine_core_lifesteal.vpcf",
+    "particles/units/heroes/hero_bloodseeker/bloodseeker_bloodrage.vpcf",
+    "particles/ban_hammer_aoe.vpcf",
+    "particles/ban_hammer_cast_spell.vpcf",
+    "particles/ban_hammer_phylactery.vpcf",
+    "particles/ban_hammer_phylactery_damage.vpcf",
+    "particles/ban_hammer_debuff.vpcf",
+    "particles/items2_fx/orchid.vpcf",
+    "particles/items2_fx/orchid_pop.vpcf",
+    "particles/status_fx/status_effect_frost.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_buff.vpcf",
+    "particles/econ/items/lion/lion_demon_drain/lion_spell_mana_drain_demon.vpcf",
+    "particles/items_fx/phylactery_target.vpcf",
+    "particles/items_fx/phylactery.vpcf",
+    "particles/econ/events/ti6/radiance_owner_ti6.vpcf",
+    "particles/radiance_2.vpcf",
+    "particles/items2_fx/refresher.vpcf",
+    "particles/roscommidas/roscom_midas.vpcf",
+    "particles/items2_fx/sange_maim.vpcf",
+    "particles/items2_fx/heavens_halberd.vpcf",
+    "particles/item/swords/yasha_buff.vpcf",
+    "particles/item/swords/yasha_proc.vpcf",
+    "particles/item/swords/azura_debuff.vpcf",
+    "particles/item/swords/azura_proc.vpcf",
+    "particles/items2_fx/manta_phase.vpcf",
+    "particles/econ/events/compendium_2023/compendium_2023_teleport_lvl2.vpcf",
+    "particles/items2_fx/teleport_end.vpcf",
+    "particles/items_fx/glyph.vpcf",
+    "particles/econ/events/ti10/teleport/teleport_start_ti10_lvl1_rewardline.vpcf",
+    "particles/econ/events/ti5/teleport_end_lvl2_ti5.vpcf",
+    "particles/items2_fx/smoke_of_deceit.vpcf",
+    "particles/items_fx/desolator_projectile.vpcf",
+    "particles/mystic_eal_blade.vpcf",
+    "particles/units/heroes/hero_nyx_assassin/nyx_assassin_spiked_carapace.vpcf",
+    "particles/nimbus_effect_bp.vpcf",
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/nuts_effect.vpcf",
+    "particles/items3_fx/fish_bones_active.vpcf",
+    "particles/scp500_effect.vpcf",
+    "particles/econ/items/mega_spinner.vpcf",
+    "particles/custom/items/hammer_of_titans_cleave.vpcf",
+    "particles/stone_mask/stone_mask_lifesteal.vpcf",
+    "particles/econ/items/pugna/pugna_ti10_immortal/pugna_ti10_immortal_life_give.vpcf",
+    "particles/econ/items/pugna/pugna_ti10_immortal/pugna_ti10_immortal_life_drain.vpcf",
+    "particles/econ/events/ti7/maelstorm_ti7.vpcf",
+    "particles/generic_gameplay/rune_regen_owner.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_infest_emerge_bloody.vpcf",
+    "particles/item_uebator_donate.vpcf",
+    "particles/item_uebator.vpcf",
+    "particles/shakal_proj_particle.vpcf",
+    "particles/generic_gameplay/generic_break.vpcf",
+    "particles/econ/items/oracle/oracle_carnival/oracle_carnival_fatesedict_body_glow.vpcf",
+    "particles/ui_mouseactions/range_display.vpcf",
+    "particles/ui_mouseactions/custom_range_finder_cone.vpcf",
+    "particles/ui_mouseactions/custom_range_finder_cone_dual.vpcf",
+}
+
+local sounds = 
+{
+    "soundevents/game_sounds_creeps.vsndevts",
+    "soundevents/voscripts/game_sounds_vo_announcer_dlc_rick_and_morty.vsndevts",
+    "soundevents/soundevents_conquest.vsndevts",
+    "soundevents/voscripts/game_sounds_vo_terrorblade.vsndevts",
+    "soundevents/soundevents_minigames.vsndevts",
+    "soundevents/game_sounds_ui_imported.vsndevts",
+    "soundevents/game_sounds_creeps.vsndevts",
+    "soundevents/game_sounds.vsndevts",
+    "soundevents/birzha/game_sounds_birzha.vsndevts",
+    "soundevents/birzha/game_sounds_birzha_2.vsndevts",
+    "soundevents/birzha/game_sounds_birzha_3.vsndevts",
+    "soundevents/birzha/game_sounds_birzha_4.vsndevts",
+    "soundevents/birzha/game_sounds_birzha_5.vsndevts",
+    "soundevents/birzha/game_sounds_birzha_6.vsndevts",
+    "soundevents/tips_sounds.vsndevts",
+}
+
+local models = 
+{
+    "models/courier/baby_rosh/babyroshan.vmdl",
+    "models/courier/donkey_trio/mesh/donkey_trio.vmdl",
+    "models/courier/mechjaw/mechjaw.vmdl",
+    "models/courier/huntling/huntling.vmdl",
+    "models/items/courier/devourling/devourling.vmdl",
+    "models/courier/seekling/seekling.vmdl",
+    "models/courier/venoling/venoling.vmdl",
+    "models/items/courier/amaterasu/amaterasu.vmdl",
+    "models/items/courier/beaverknight_s2/beaverknight_s2.vmdl",
+    "models/items/courier/nian_courier/nian_courier.vmdl",
+    "models/items/courier/faceless_rex/faceless_rex.vmdl",
+    "models/pets/icewrack_wolf/icewrack_wolf.vmdl",
+    "models/hookah.vmdl",
+    "models/items/crystal_maiden/pw_cm_staff/crystal_maiden_weapon.vmdl",
+    "models/heroes/crystal_maiden/crystal_maiden_arcana_back.vmdl",
+    "models/items/crystal_maiden/immortal_shoulders/cm_immortal_shoulders.vmdl",
+    "models/items/crystal_maiden/winter_solstice_fashion/winter_solstice_fashion.vmdl",
+    "models/items/lina/origins_flamehair/origins_flamehair.vmdl",
+    "models/items/lina/lina_immortal_ii/mesh/lina_immortal_ii.vmdl",
+    "models/items/lina/lina_ti7/lina_ti7.vmdl",
+    "models/items/windrunner/ti6_falcon_bow/ti6_falcon_bow_model.vmdl",
+    "models/items/windrunner/sylvan_cascade/sylvan_cascade.vmdl",
+    "models/items/windrunner/orchid_flowersong_head/orchid_flowersong_head.vmdl",
+    "models/snow_gift.vmdl",
+    "models/events/frostivus/penguin/penguin.vmdl",
+    "models/insane/insane.vmdl",
+    "models/pets/amogus/amogus.vmdl",
+    "models/pets/dingus/dingus.vmdl",
+    "models/pets/pochita/pochitafinal.vmdl",
+    "models/pets/squadgame/squadman.vmdl",
+    "models/pets/megumin/megu.vmdl",
+    "models/banana_cat/catbanana.vmdl",
+    "models/creeps/lane_creeps/creep_radiant_hulk/creep_radiant_diretide_ancient_hulk.vmdl",
+    "models/courier/minipudge/minipudge.vmdl",
+    "models/items/courier/shagbark/shagbark.vmdl",
+    "models/items/courier/courier_ti10_radiant/courier_ti10_radiant_lvl6/courier_ti10_radiant_lvl6.vmdl",
+    "models/items/courier/mango_the_courier/mango_the_courier.vmdl",
+    "models/items/courier/axolotl/axolotl.vmdl",
+    "models/items/courier/teron/teron.vmdl",
+    "models/courier/lockjaw/lockjaw.vmdl",
+    "models/creeps/neutral_creeps/n_creep_troll_skeleton/n_creep_skeleton_melee.vmdl",
+    "models/skelet_head_roflan.vmdl",
+    "models/items/wraith_king/arcana/wk_arcana_skeleton.vmdl",
+    "models/items/wraith_king/wk_ti8_creep/wk_ti8_creep_crimson.vmdl",
+    "models/items/invoker/forge_spirit/infernus/infernus.vmdl",
+    "models/items/courier/mei_nei_rabbit/mei_nei_rabbit.vmdl",
+    "models/items/courier/shroomy/shroomy.vmdl",
+    "models/courier/baby_rosh/babyroshan_winter18.vmdl",
+    "models/items/courier/boooofus_courier/boooofus_courier.vmdl",
+    "models/insane/insane.vmdl",
+    "models/courier/doom_demihero_courier/doom_demihero_courier.vmdl",
+    "models/freddy/dino.vmdl",
+    "models/courier/greevil/gold_greevil.vmdl",
+    "models/items/courier/flightless_dod/flightless_dod.vmdl",
+    "models/props_gameplay/pig_blue.vmdl",
+    "models/sonic_arcana/sonic_ring.vmdl",
+    "models/particle/meteor.vmdl",
+    "models/heroes/hoodwink/hoodwink_tree_model.vmdl",
+    "models/roda/roda.vmdl",
+    "models/freddy/box.vmdl",
+    "models/freddy/box_open.vmdl",
+    "models/polnaref_sword/sword_ground.vmdl",
+    "models/pyramide/pyramide_box.vmdl",
+    "models/update_heroes/scp173/scp173.vmdl",
+    "models/heroes/crystal_maiden/crystal_maiden.vmdl",
+    "models/heroes/lina/lina.vmdl",
+    "models/heroes/windrunner/windrunner.vmdl",
+    "models/heroes/pangolier/pangolier_gyroshell2.vmdl",
+    "models/items/rattletrap/the_seeker_of_the_lost_artifact_cogs/the_seeker_of_the_lost_artifact_cogs.vmdl",
+    "models/heroes/polnaref/chariot_sword.vmdl",
+    "models/items/antimage/god_eater_weapon/god_eater_weapon.vmdl",
+    "models/items/antimage/god_eater_off_hand/god_eater_off_hand.vmdl",
+    "models/items/antimage/god_eater_shoulder/god_eater_shoulder.vmdl",
+    "models/items/antimage/god_eater_head/god_eater_head.vmdl",
+    "models/items/antimage/god_eater_belt/god_eater_belt.vmdl",
+    "models/items/antimage/god_eater_arms/god_eater_arms.vmdl",
+    "models/items/antimage/god_eater_armor/god_eater_armor.vmdl",
+    "models/items/juggernaut/arcana/juggernaut_arcana_mask.vmdl",
+    "models/items/juggernaut/armor_for_the_favorite_legs/armor_for_the_favorite_legs.vmdl",
+    "models/items/juggernaut/jugg_ti8/jugg_ti8_sword.vmdl",
+    "models/items/queenofpain/queenofpain_arcana/queenofpain_arcana_head.vmdl",
+    "models/items/queenofpain/queenofpain_arcana/queenofpain_arcana_armor.vmdl",
+    "models/heroes/grimstroke/grimstroke_head_item.vmdl",
+    "models/items/meepo/ti8_meepo_pitmouse_fraternity_weapon/ti8_meepo_pitmouse_fraternity_weapon.vmdl",
+    "models/items/axe/ricardaxe.vmdl",
+    "models/items/rikimaru/ti6_blink_strike/riki_ti6_blink_strike.vmdl",
+    "models/items/rikimaru/umbrage/umbrage.vmdl",
+    "models/items/rikimaru/umbrage__offhand/umbrage__offhand.vmdl",
+    "models/items/rikimaru/riki_ti8_immortal_head/riki_ti8_immortal_head.vmdl",
+    "models/items/rikimaru/riki_cunning_corsair_ti_2017_tail/riki_cunning_corsair_ti_2017_tail.vmdl",
+    "models/heroes/shadow_fiend/shadow_fiend_head.vmdl",
+    "models/heroes/shadow_fiend/shadow_fiend_arcana.vmdl",
+    "models/heroes/shadow_fiend/arcana_wings.vmdl",
+    "models/items/nevermore/ferrum_chiroptera_shoulder/ferrum_chiroptera_shoulder.vmdl",
+    "models/heroes/shadow_fiend/head_arcana.vmdl",
+    "models/items/shadow_fiend/arms_deso/arms_deso.vmdl",
+    "models/items/earthshaker/earthshaker_arcana/earthshaker_arcana.vmdl",
+    "models/items/earthshaker/earthshaker_arcana/earthshaker_arcana_head.vmdl",
+    "models/items/earthshaker/ti9_immortal/ti9_immortal.vmdl",
+    "models/items/earthshaker/frostivus2018_es_frozen_wastes_arms/frostivus2018_es_frozen_wastes_arms.vmdl",
+    "models/items/legion_commander/radiant_conqueror_head/radiant_conqueror_head.vmdl",
+    "models/items/legion_commander/radiant_conqueror_arms/radiant_conqueror_arms.vmdl",
+    "models/items/legion_commander/radiant_conqueror_back/radiant_conqueror_back.vmdl",
+    "models/items/legion_commander/radiant_conqueror_shoulder/radiant_conqueror_shoulder.vmdl",
+    "models/items/legion_commander/radiant_conqueror_legs/radiant_conqueror_legs.vmdl",
+    "models/items/legion_commander/demon_sword.vmdl",
+    "models/items/monkey_king/monkey_king_arcana_head/mesh/monkey_king_arcana.vmdl",
+    "models/items/monkey_king/monkey_king_immortal_weapon/monkey_king_immortal_weapon.vmdl",
+    "models/items/monkey_king/mk_ti9_immortal_armor/mk_ti9_immortal_armor.vmdl",
+    "models/items/monkey_king/mk_ti9_immortal_shoulder/mk_ti9_immortal_shoulder.vmdl",
+    "models/creeps/knoll_1/werewolf_boss.vmdl",
+    "models/update_heroes/kurumi/kurumi_arcana.vmdl",
+    "models/dio_arcana/dio_arcana.vmdl",
+    "models/korra/korra_model.vmdl",
+    "models/sonic_arcana/sonic_arcana.vmdl",
+    "models/birzhapass/crown_bigrussianboss.vmdl",
+    "models/items/bounty_hunter/bh_ti9_immortal_weapon/bh_ti9_immortal_weapon.vmdl",
+    "models/items/tiny/tiny_prestige/tiny_prestige_lvl_01.vmdl",
+    "models/creeps/ogre_1/boss_ogre.vmdl",
+    "models/omniknight_zelensky_head.vmdl",
+    "models/items/dragon_knight/aurora_warrior_set_weapon/aurora_warrior_set_weapon.vmdl",
+    "models/heroes/dragon_knight_persona/dk_persona_base.vmdl",
+    "models/heroes/dragon_knight_persona/dk_persona_weapon_alt.vmdl",
+    "models/troll_warlord_gorin_stool.vmdl",
+    "models/heroes/troll_warlord/troll_warlord_head.vmdl",
+    "models/heroes/troll_warlord/troll_warlord_shoulders.vmdl",
+    "models/heroes/troll_warlord/mesh/troll_warlord_armor_model_lod0.vmdl",
+    "models/items/sniper/scifi_sniper_test_shoulder/scifi_sniper_test_shoulder.vmdl",
+    "models/items/sniper/scifi_sniper_test_head/scifi_sniper_test_head.vmdl",
+    "models/items/sniper/scifi_sniper_test_gun/scifi_sniper_test_gun.vmdl",
+    "models/items/sniper/scifi_sniper_test_back/scifi_sniper_test_back.vmdl",
+    "models/items/sniper/scifi_sniper_test_arms/scifi_sniper_test_arms.vmdl",
+    "models/heroes/terrorblade/weapon.vmdl",
+    "models/items/terrorblade/corrupted_weapons/corrupted_weapons.vmdl",
+    "models/items/terrorblade/endless_purgatory_weapon/endless_purgatory_weapon.vmdl",
+    "models/items/terrorblade/knight_of_foulfell_terrorblade_weapon/knight_of_foulfell_terrorblade_weapon.vmdl",
+    "models/items/terrorblade/marauders_weapon/marauders_weapon.vmdl",
+    "models/items/terrorblade/tb_ti9_immortal_weapon/tb_ti9_immortal_weapon.vmdl",
+    "models/items/terrorblade/tb_samurai_weapon/tb_samurai_weapon.vmdl",
+    "models/heroes/terrorblade/terrorblade_weapon_planes.vmdl",
+    "models/birzhapass/terrorblade_sobolev_book_left.vmdl",
+    "models/birzhapass/terrorblade_sobolev_book_right.vmdl",
+    "models/items/invoker_kid/dark_artistry_kid/invoker_kid_dark_artistry_armor.vmdl",
+    "models/items/invoker_kid/dark_artistry_kid/invoker_kid_dark_artistry_shoulder.vmdl",
+    "models/items/invoker_kid/dark_artistry_kid/invoker_kid_dark_artistry_arms.vmdl",
+    "models/items/invoker_kid/dark_artistry_kid/invoker_kid_dark_artistry_back.vmdl",
+    "models/items/invoker_kid/dark_artistry_kid/magus_apex_kid.vmdl",
+    "models/heroes/invoker_kid/invoker_kid_cape.vmdl",
+    "models/heroes/invoker_kid/invoker_kid_sleeves.vmdl",
+    "models/items/wraith_king/arcana/wraith_king_arcana.vmdl",
+    "models/items/wraith_king/arcana/wraith_king_arcana_weapon.vmdl",
+    "models/items/wraith_king/arcana/wraith_king_arcana_head.vmdl",
+    "models/items/wraith_king/arcana/wraith_king_arcana_shoulder.vmdl",
+    "models/items/wraith_king/arcana/wraith_king_arcana_arms.vmdl",
+    "models/items/wraith_king/arcana/wraith_king_arcana_back.vmdl",
+    "models/items/wraith_king/arcana/wraith_king_arcana_armor.vmdl",
+    "models/items/wraith_king/blistering_shade/mesh/blistering_shade_alt.vmdl",
+    "models/items/pudge/arcana/pudge_arcana_base.vmdl",
+    "models/items/pudge/arcana/pudge_arcana_back.vmdl",
+    "models/pudge_mask_v2.vmdl",
+    "models/heroes/pudge/leftweapon.vmdl",
+    "models/pudge_gopo_set/gopo_back.vmdl",
+    "models/heroes/pudge/leftarm.vmdl",
+    "models/pudge_gopo_set/gopo_arm.vmdl",
+    "models/pudge_gopo_set/gopo_head.vmdl",
+    "models/pudge_gopo_set/gopo_belt.vmdl",
+    "models/heroes/pangolier/pangolier_gyroshell2.vmdl",
+    "models/pudge_gopo_set/gopo_wepon.vmdl",
+    "models/dio_arcana/dio_the_world_arcana.vmdl",
+    "models/props_gameplay/gold_coin001.vmdl",
+    "models/props_gameplay/dummy/dummy.vmdl",
+    "models/props_gameplay/dummy/dummy_large.vmdl",
+    "models/creeps/lane_creeps/creep_bad_ranged/creep_bad_ranged_crystal.vmdl",
+    "models/creeps/neutral_creeps/n_creep_kobold/kobold_c/n_creep_kobold_c.vmdl",
+    "models/magical_rapier.vmdl",
+}
+
+local function precacheBirzha(context)
+    for _, obj in pairs(particles) do
+        PrecacheResource("particle", obj, context)
+    end
+
+    for _, obj in pairs(sounds) do
+        PrecacheResource("soundfile", obj, context)
+    end
+
+    for _, obj in pairs(models) do
+        PrecacheResource("model", obj, context)
+    end
+
+    PrecacheResource( "particle_folder", "particles/birzhapass/", context)
+    PrecacheResource( "particle_folder", "particles/never_arcana/", context)
+    PrecacheResource( "particle_folder", "particles/econ/items/legion/legion_radiant_conqueror/", context)
+
+    local units_list_custom = LoadKeyValues("scripts/npc/npc_units_custom.txt")
+    if units_list_custom then
+        for unit_name, _ in pairs(units_list_custom) do
+            PrecacheUnitByNameSync(unit_name, context, -1)
+        end
+    end
+
+    PrecacheItemByNameSync( "item_bag_of_gold", context )
+    PrecacheItemByNameSync( "item_bag_of_gold_event", context )
+    PrecacheItemByNameSync( "item_treasure_chest", context )
+    PrecacheItemByNameSync( "npc_dota_hero_target_dummy", context )
+end
+
+function precacheEveryResourceInKV(kvFileList, context)
+    __TS__ArrayForEach(
+        kvFileList,
+        function(____, file)
+            local kvTable = LoadKeyValues(file)
+            if kvTable then
+                precacheEverythingFromTable(kvTable, context)
+            else
+                print("[Precache] Error: Failed to load KV file: " .. file)
+            end
+        end
+    )
+end
+function precacheResource(resourceList, context)
+    __TS__ArrayForEach(
+        resourceList,
+        function(____, resource)
+            precacheResString(resource, context)
+        end
+    )
+end
+function precacheResString(res, context)
+    if __TS__StringEndsWith(res, ".vpcf") then
+        PrecacheResource("particle", res, context)
+    elseif __TS__StringEndsWith(res, ".vsndevts") then
+        PrecacheResource("soundfile", res, context)
+    elseif __TS__StringEndsWith(res, ".vmdl") then
+        PrecacheResource("model", res, context)
+    end
+end
+function precacheUnits(unitNamesList, context)
+    if context ~= nil then
+        __TS__ArrayForEach(
+            unitNamesList,
+            function(____, unitName)
+                PrecacheUnitByNameSync(unitName, context)
+            end
+        )
+    else
+        __TS__ArrayForEach(
+            unitNamesList,
+            function(____, unitName)
+                PrecacheUnitByNameAsync(
+                    unitName,
+                    function()
+                    end
+                )
+            end
+        )
+    end
+end
+function precacheItems(itemList, context)
+    __TS__ArrayForEach(
+        itemList,
+        function(____, itemName)
+            PrecacheItemByNameSync(itemName, context)
+        end
+    )
+end
+function precacheEverythingFromTable(kvTable, context)
+    for k, v in pairs(kvTable) do
+        if type(v) == "table" then
+            precacheEverythingFromTable(v, context)
+        elseif type(v) == "string" then
+            precacheResString(v, context)
+        end
+    end
+end
+function precacheHeroAbilities(context)
+    -- Default Dota 2 heroes automatically load their particle effects and sound events when selected.
+    -- Precaching 80+ hero particle folders exceeds the engine's 32,767 resource limit and crashes remote clients.
+    __TS__ArrayForEach(
+        abilityModelNameList,
+        function(____, modelName)
+            PrecacheResource("model", modelName, context)
+        end
+    )
+end
+function ____exports.default(context)
+    print("[Precache] Start precache...")
+    precacheBirzha(context)
+    if luaParticleNameList then
+        for _, pName in ipairs(luaParticleNameList) do
+            PrecacheResource("particle", pName, context)
+        end
+    end
+    precacheResource({"models/props_gameplay/treasure_chest_gold.vmdl", "models/props_gameplay/dummy/dummy_large.vmdl", "particles/items2_fx/hand_of_midas.vpcf"}, context)
+    precacheEveryResourceInKV({"scripts/npc/npc_items_custom.txt", "scripts/npc/npc_abilities_custom.txt", "scripts/npc/npc_abilities_custom_lottery.txt"}, context)
+    precacheUnits({}, context)
+    precacheItems({}, context)
+    precacheHeroAbilities(context)
+    print("[Precache] Precache finished.")
+end
+return ____exports

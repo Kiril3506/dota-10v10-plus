@@ -1,0 +1,102 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ability: Void Spirit
+    //=================================================================================================================
+    "void_spirit_aether_remnant"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost" "75 80 85 90 95"
+        "AbilityValues"
+        {
+            "impact_damage"
+            {
+                "value" "90 140 190 240 290"
+                "special_bonus_unique_void_spirit_2" "+110"
+            }
+            "pull_duration" "1.0 1.2 1.4 1.6 1.8"
+            "pull_destination" "44 50 56 62 68"
+            "AbilityCooldown"
+            {
+                "value" "17.0 15.0 13.0 11.0 9.0"
+            }
+        }
+    }
+    "void_spirit_dissimilate"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown" "20 17 14 11 9"
+        "AbilityDamage" "100 200 300 400 500"
+        "AbilityManaCost" "100 110 120 130 140"
+    }
+    "void_spirit_resonant_pulse"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost" "115 120 125 130 135"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value" "600 700 800 900 1000"
+                "affected_by_aoe_increase" "1"
+            }
+            "buff_duration"
+            {
+                "value" "10 12 14 16 18"
+            }
+            "damage"
+            {
+                "value" "120 220 320 420 520"
+                "special_bonus_unique_void_spirit_4" "+180"
+            }
+            "base_absorb_amount"
+            {
+                "value" "100 200 300 400 500"
+                "special_bonus_unique_void_spirit_resonant_pulse_barrier" "+50%"
+            }
+            "absorb_per_hero_hit"
+            {
+                "value" "70 100 130 160 190"
+                "special_bonus_facet_void_spirit_sanctuary" "+30 +40 +50 +60 +70"
+                "special_bonus_unique_void_spirit_resonant_pulse_barrier" "+50%"
+            }
+            "max_charges"
+            {
+                "special_bonus_scepter" "2 2 2 2 3"
+            }
+        }
+    }
+    "void_spirit_astral_step"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value" "200"
+                "affected_by_aoe_increase" "1"
+            }
+            "AbilityChargeRestoreTime"
+            {
+                "value" "24 21 18 15"
+            }
+            "max_travel_distance" "1200 1600 2000 2400"
+            "pop_damage"
+            {
+                "value" "250 350 450 550"
+            }
+            "movement_slow_pct" "50 60 70 80"
+            "crit_damage"
+            {
+                "special_bonus_unique_void_spirit_8" "240"
+            }
+        }
+    }
+    "void_spirit_intrinsic_edge"
+    {
+        "AbilityValues"
+        {
+            "secondary_stat_bonus_pct" "50"
+        }
+    }
+}

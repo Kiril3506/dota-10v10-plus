@@ -1,0 +1,102 @@
+"DOTAAbilities"
+{ 
+    "slark_dark_pact"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCooldown"               "9 8 7 6 5"
+        "AbilityValues"
+        {
+                "total_damage"
+                {
+                    "value"         "75 150 225 300 375"
+                    "special_bonus_unique_slark_2" "+75"
+                }
+                "self_damage_pct"           "35" 
+        }
+    }
+    "slark_pounce"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "pounce_distance"
+            {
+                "value"                 "1000"
+            }
+            "pounce_speed"
+            {
+                "value"                 "1400"
+            }
+            "pounce_acceleration"
+            {
+                "value"                 "10000"
+            }
+            "leash_duration"
+            {
+                "value"         "2.5 2.75 3 3.25 3.5"
+                "special_bonus_unique_slark"    "+0.75"
+            }
+            "pounce_distance_scepter"
+            {
+                "special_bonus_scepter"     "1200"
+            }
+            "essence_stacks"
+            {
+                "value"                     "1 2 3 4 5"
+            }
+            "AbilityCooldown"
+            {
+                "value"                         "20 18 16 14 12"
+            }
+        }
+    }
+    "slark_saltwater_shiv"
+    {
+        "MaxLevel"                      "5"
+        "AbilityCooldown"               "10 8 6 4 2"
+
+        "AbilityValues"
+        {
+            "health_rest_steal"             "3 4 5 6 7"
+            "regen_steal"                   "2 3 4 5 6"
+            "ms_steal"                      "2 3 4 5 6"
+        }
+    }
+    "slark_shadow_dance"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "60 50 40 30"
+        "AbilityValues"
+        {
+            "bonus_movement_speed"      "24 36 48 60"
+            "bonus_regen"
+            {
+                "value"                 "60 90 120 150"
+            }
+            "duration"
+            {
+                "value"         "4 4.25 4.5 4.75"
+            }
+        }
+    }
+    "slark_depth_shroud"
+    {
+        "AbilityCooldown"               "45"
+    }
+    "slark_essence_shift"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"                 "20"
+                "hero_levelup"          "+2"
+            }
+            "steal_radius"
+            {
+                "value"     "1500"
+            }
+        }
+    }
+}

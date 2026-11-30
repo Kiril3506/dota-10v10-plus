@@ -1,0 +1,95 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+    // Ability: Centaur Warruner
+    //=================================================================================================================
+    "centaur_hoof_stomp"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "18 16 14 12 10"
+        "AbilityManaCost"               "100 110 120 130 140"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"     				"325"
+                "affected_by_aoe_increase"  "1"
+            }
+            "stomp_damage"
+            {
+                "value"         						"120 180 240 300 360"
+            }
+            "stun_duration"
+            {
+                "value"                     			"1.6 1.8 2.0 2.2 2.4"
+                "special_bonus_unique_centaur_2"        "+0.6"
+            }
+            "windup_time"   							"0.3"               
+        }
+    }
+    "centaur_double_edge"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "edge_damage"
+            {
+                "value"                         "180 240 300 360 420"
+            }
+            "strength_damage"
+            {
+                "value"             			"60 75 90 105 120"
+            }
+            "max_damage_increase_pct"
+            {
+                "value"             								"0"
+                "special_bonus_facet_centaur_counter_strike"        "=300"
+            }
+        }
+    }
+    "centaur_return"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+                "return_damage"
+                {
+                    "value" 							"30 50 70 90 110"
+                    "special_bonus_unique_centaur_3"    "+90"
+                }
+                "return_damage_str"         		"16 24 32 40 48"
+        }
+    }
+    "centaur_stampede"
+    {
+        "MaxLevel" 									"4"
+        "AbilityManaCost"               			"150 200 250 300"
+        "AbilityValues"
+        {
+            "duration"
+            {
+                "value"                     		"3.5 4 4.5 5.0"
+            }
+            "base_damage"       					"200"
+            "strength_damage"
+            {
+                "value"                         	"1.5 2.0 2.5 3.0"
+                "CalculateSpellDamageTooltip"   	"1"
+            }
+            "AbilityCooldown"
+            {
+                "value"                 			"80"
+                "special_bonus_unique_centaur_5"    "-20"
+            }
+        }
+    }
+    "centaur_horsepower"
+    {
+        "AbilityValues"
+        {
+            "strength_to_movement_pct"          "15"
+            "move_speed_limit"                  "1600"
+            "base_move_speed_penalty"           "0"
+        }
+    }
+}

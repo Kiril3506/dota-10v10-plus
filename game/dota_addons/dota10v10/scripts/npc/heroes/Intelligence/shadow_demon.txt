@@ -1,0 +1,117 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ability: Shadow Demon
+    //=================================================================================================================
+    "shadow_demon_disruption"
+    {
+        "AbilityCastRange" "675 775 875 975"
+        "AbilityManaCost" "180"
+        "AbilityValues"
+        {
+            "illusion_duration" "5"
+            "AbilityCooldown"
+            {
+                "value" "26"
+            }
+            "AbilityChargeRestoreTime" "26"
+        }
+    }
+    "shadow_demon_disseminate"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown" "30 26 22 18 14"
+        "AbilityCastRange" "700 800 900 1000 1100"
+        "AbilityValues"
+        {
+            "health_lost"
+            {
+                "value" "0 0 0 0"
+                "special_bonus_facet_shadow_demon_promulgate" "=9 =11 =13 =15 =17"
+            }
+            "damage_reflection_pct"
+            {
+                "value" "20 25 30 35 40"
+            }
+        }
+        "AbilityCastAnimation" "ACT_DOTA_CAST_ABILITY_2"
+    }
+    "shadow_demon_shadow_poison"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost" "35 40 45 50 55"
+        "AbilityValues"
+        {
+            "stack_damage"
+            {
+                "value" "24 36 48 60 72"
+            }
+            "bonus_stack_damage"
+            {
+                "value" "250"
+            }
+            "hit_damage"
+            {
+                "value" "30 40 50 60 70"
+            }
+        }
+    }
+    "shadow_demon_demonic_purge"
+    {
+        "MaxLevel" "4"
+        "AbilityDuration" "10.0"
+        "AbilityCooldown" "40"
+        "AbilityCastRange" "1200"
+        "AbilityManaCost" "150 175 200 225"
+        "AbilityValues"
+        {
+            "purge_damage"
+            {
+                "value" "600 900 1200 1500"
+                "special_bonus_unique_shadow_demon_1" "+300"
+            }
+            "charge_restore_time"
+            {
+                "special_bonus_scepter" "45"
+            }
+            "charge_restore_time_tooltip_scepter"
+            {
+                "special_bonus_scepter" "45"
+            }
+        }
+    }
+    "shadow_demon_demonic_cleanse"
+    {
+        "MaxLevel" "4"
+        "AbilityDuration" "10.0"
+        "AbilityCooldown" "40"
+        "AbilityManaCost" "225"
+        "AbilityValues"
+        {
+            "purge_damage"
+            {
+                "value" "1500"
+            }
+        }
+    }
+    "shadow_demon_shadow_servant"
+    {
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value" "1200"
+            }
+            "illusion_incoming_damage" "200"
+            "illusion_incoming_damage_tooltip" "300"
+        }
+    }
+    "shadow_demon_menace"
+    {
+        "AbilityValues"
+        {
+            "stack" "3"
+            "duration" "12"
+        }
+    }
+}

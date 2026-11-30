@@ -1,0 +1,105 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    // Ability: Ember Spirit 
+    //=================================================================================================================
+    "ember_spirit_searing_chains"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "14 13 12 11 10"
+        "AbilityManaCost"               "95 105 115 125 135" 
+        "AbilityValues"
+        {
+                "duration"
+                {
+                    "value"     "1.5 2.0 2.5 3.0 3.5"
+                }
+                "damage_per_second"
+                {
+                    "value"             "50 80 110 140 170"
+                }
+                "unit_count"
+                {
+                    "value"         "3"
+                    "special_bonus_facet_ember_spirit_chain_gang"       "+3"       
+                }
+        }
+    }
+    "ember_spirit_sleight_of_fist"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "60 65 70 75 80"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"         "250 350 450 550 650"
+            }
+            "bonus_hero_damage"
+            {
+                "value"     "40 80 120 160 200"
+            }
+            "AbilityCooldown"
+            {
+                "value"                                 "11 10 9 8 7"
+            }
+            "AbilityChargeRestoreTime"
+            {
+                "value"                                 "11 10 9 8 7"
+            }
+        }
+    }
+    "ember_spirit_flame_guard"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "65 80 95 110 125"
+        "AbilityValues"
+        {
+                "duration"                      "12 14 16 18 20"
+                "damage_per_second"
+                {
+                    "value"         "15 30 45 60 75"
+                }
+                "absorb_amount"
+                {
+                    "value"                     "120 270 420 570 720" 
+                    "special_bonus_unique_ember_spirit_1"           "+400"
+                }
+        }
+    }
+    "ember_spirit_fire_remnant"
+    {
+        "MaxLevel" "4"
+        "AbilityValues"
+        {
+                "AbilityChargeRestoreTime"
+                {
+                    "value"         "30.0"
+                    "special_bonus_unique_ember_spirit_5"   "-8"
+                }
+                "damage"
+                {
+                    "value"         "100 200 300 400"
+                }
+        }
+    }
+    "ember_spirit_activate_fire_remnant"
+    {
+        "AbilityValues"
+        {
+                "damage"                "100 200 300 400"
+        }
+    }
+    "ember_spirit_immolation"
+    {
+        "AbilityValues"
+        {
+                "damage"
+                {
+                    "value"         "50"    // 10 原版不存在，手动修改
+                    "hero_levelup"              "2" // 1 原版不存在，手动修改
+                    "special_bonus_shard"           "+100"  // +10
+                }
+        }
+    }
+}

@@ -1,0 +1,263 @@
+"DOTAAbilities"
+{   
+    "venom_hunger"
+    {
+        "BaseClass"                 "ability_lua"
+        "ScriptFile"                    "abilities/heroes/venom"
+        "AbilityTextureName"            "venom/hunger"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED"      
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_4"
+        "AbilityCooldown"               "60 49 38"
+        "AbilityManaCost"               "150"       
+        "AbilityCastRange"              "350"
+        "AbilityChannelTime"            "0.5"
+
+        "AbilityValues"
+        {
+            "kill_threshold"                    "10 12.5 15"
+            "damage"                            "200 400 600"
+            "max_stacks"                        "15"
+            "status_resistance_per_stack"       "0.5 0.75 1"
+            "magical_resistance_per_stack"      "1 1.5 2"
+            "physical_resistance_per_stack"     "1"
+        }
+    }
+
+    "venom_sadist"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/venom"
+        "AbilityTextureName"            "venom/sadist"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "HasScepterUpgrade"             "1"
+        "AbilityCooldown"               "15 13 12 12"
+        "AbilityManaCost"               "60 70 80 90"
+
+        "AbilityValues"
+        {
+            "active_buff_duration"      "3"
+            "active_buff_multiple"      "2"
+            "aura_radius"               "300"
+            "aura_damage"               "30 40 50 60" 
+            "aura_damage_interval"      
+            {
+                "value"                 "1" 
+                "LinkedSpecialBonus"    "special_bonus_birzha_venom_3"
+            }
+            "aura_damage_lifesteal"     
+            {
+                "value"                 "50" 
+                "LinkedSpecialBonus"    "special_bonus_birzha_venom_4"
+            }
+            "damage_scepter_bonus"      "50"
+        }
+    }
+
+    "venom_punishment"
+    {
+        "BaseClass"                 "ability_lua"
+        "ScriptFile"                    "abilities/heroes/venom"
+        "AbilityTextureName"            "venom/punishment"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "AbilityCooldown"               "3 2.5 2 1.5"
+        "HasScepterUpgrade"             "1"
+
+        "AbilityValues"
+        {
+            "damage_to_active"          "200 250 300 350"
+            "radius"                    "600" 
+            "steal_str_kill"            "1" 
+            "duration"                  "10" 
+            "max_stacks"                "5"  
+            "damage"        
+            {
+                "value"                 "12.5 15 17.5 20" 
+                "LinkedSpecialBonus"    "special_bonus_birzha_venom_6"
+            }
+        }
+    }
+
+    "venom_tentacle"
+    {
+        "BaseClass"                 "ability_lua"
+        "ScriptFile"                    "abilities/heroes/venom"
+        "AbilityTextureName"            "venom/tentacle"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"   
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES_STRONG"
+        "AbilityCastPoint"              "0.3 0.3 0.3 0.3"
+        "AbilityCastRange"              "700 900 1100 1300"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityManaCost"               "100 110 120 130"
+
+        "AbilityValues"
+        {
+            "AbilityCharges"        
+            {
+                "value"                             "1"
+                "special_bonus_unique_venom_1"      "+1"
+            }
+            "AbilityChargeRestoreTime"      
+            {
+                "value"                         "18 16 14 12"
+                "special_bonus_unique_venom_2"  "-2"
+            }
+            "latch_radius"      "80"
+            "stun_radius"       "80"
+            "duration"          "1.5 1.75 2 2.25"
+            "speed"             "5000"
+            "damage"        
+            {
+                "value"                 "190 240 290 340"
+                "LinkedSpecialBonus"    "special_bonus_birzha_venom_1"
+            }
+            "range"             "700 900 1100 1300"
+        }
+    }
+
+    "venom_reproduction"
+    {
+        "BaseClass"                 "ability_lua"
+        "ScriptFile"                    "abilities/heroes/venom"
+        "AbilityTextureName"            "venom/reproduction"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"        
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityCooldown"               "35"
+        "AbilityManaCost"               "100"       
+        "AbilityCastRange"              "600"
+        "MaxLevel"                      "1"
+        "IsGrantedByShard"              "1"
+        "HasShardUpgrade"               "1"
+
+        "AbilityValues"
+        {
+            "hp_regen_passive"                  "25"
+            "duration"                          "5"
+            "effect_tooltop"                    "50"
+            "bonus_health"                      "200"
+        }
+    }
+
+    "special_bonus_unique_venom_1"
+    {
+        "BaseClass"                     "special_bonus_base"                                                        
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+    }
+    "special_bonus_unique_venom_2"
+    {
+        "BaseClass"                     "special_bonus_base"                                                        
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+    }
+
+    "special_bonus_birzha_venom_1"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "-2"            
+        }
+    }
+
+    "special_bonus_birzha_venom_2"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "0"         
+        }
+    }
+    "special_bonus_birzha_venom_3"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "-0.25"         
+        }
+    }
+    "special_bonus_birzha_venom_4"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "25"            
+        }
+    }
+    "special_bonus_birzha_venom_5"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "0"         
+        }
+    }
+    "special_bonus_birzha_venom_6"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "5"         
+        }
+    }
+    "special_bonus_birzha_venom_7"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "2"         
+        }
+    }
+    "special_bonus_birzha_venom_8"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "0"         
+        }
+    }
+}

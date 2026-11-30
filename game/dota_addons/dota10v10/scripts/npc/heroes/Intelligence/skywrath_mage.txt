@@ -1,0 +1,87 @@
+"DOTAAbilities"
+{  
+    //=================================================================================================================
+    // Ability: Skywrath Mage
+    //=================================================================================================================
+    "skywrath_mage_arcane_bolt"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown" "4.0 3.5 3.0 2.5 2.0"
+        "AbilityValues"
+        {
+            "bolt_speed" "700"
+            "bolt_damage" "60 90 120 150 180"
+        }
+    }
+    "skywrath_mage_concussive_shot"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown" "15 14 13 12 11"
+        "AbilityManaCost" "80 85 90 95 100"
+        "AbilityValues"
+        {
+            "damage" "120 180 240 300 360"
+        }
+    }
+    "skywrath_mage_ancient_seal"
+    {
+        "MaxLevel" "5"
+        "AbilityCastRange" "700 750 800 850 900"
+        "AbilityManaCost" "80 90 100 110 120"
+        "AbilityValues"
+        {
+            "resist_debuff"
+            {
+                "value" "-20 -25 -30 -35 -40"
+            }
+            "seal_duration" "3.0 4.0 5.0 6.0 7.0"
+        }
+    }
+    "skywrath_mage_mystic_flare"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown" "50.0 40.0 30.0 20.0"
+        "AbilityManaCost" "300 550 800 1050"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value" "200"
+                "affected_by_aoe_increase" "1"
+            }
+            "damage"
+            {
+                "value" "800 1200 1600 2000"
+                "special_bonus_unique_skywrath_5" "+600"
+            }
+        }
+    }
+    "skywrath_mage_ruin_and_restoration"
+    {
+        "MaxLevel" "5"
+        "AbilityValues"
+        {
+            "spell_lifesteal"
+            {
+                "value" "25 30 35 40 45"
+                "special_bonus_unique_skywrath_arcane_bolt_lifesteal" "+30"
+            }
+        }
+    }
+    "skywrath_mage_shield_of_the_scion"
+    {
+        "AbilityValues"
+        {
+            "damage_barrier_base" "50"
+            "damage_barrier_per_level" "2"
+            "barrier_duration" "15"
+        }
+    }
+    "skywrath_mage_staff_of_the_scion"
+    {
+        "AbilityValues"
+        {
+            "cooldown_reduction" "0.2"
+        }
+    }
+}

@@ -1,0 +1,300 @@
+"DOTAAbilities"
+{   
+    //=================================================================================================================
+    // Polnaref
+    //=================================================================================================================
+
+    "polnaref_stand_inside"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityTextureName"            "polnaref/stand_inside"
+        "AbilityBehavior"           "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+        "AbilityUnitTargetTeam"     "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"     "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityCooldown"           "45"
+        "AbilityCastRange"              "150"
+        "MaxLevel"                      "1"
+        "IsGrantedByScepter"            "1"
+        "HasScepterUpgrade"             "1"
+    }
+
+    "polnaref_stand"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"            "polnaref/stand"
+        "AbilityCooldown"               "45"
+        "AbilityManaCost"               "75"
+        "DisplayAdditionalHeroes"       "1"
+
+        "AbilityValues"
+        {
+            "stand_hp"                  "700 1000 1300 1600"
+            "stand_damage"              "25 45 65 85"
+            "stand_regen"               "0"
+            "stand_ms"                  "300 320 340 360"
+            "stand_armor"               "3 4 5 6"
+            "bat"                       "1.7 1.7 1.6 1.5"
+            "stand_hp_per_level"        "70"
+            "stand_damage_per_level"    "5"
+            "radius"                    "900"
+        }
+    }
+
+    "polnaref_battle_exp"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityTextureName"            "polnaref/BattleXP"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+
+        "AbilityValues"
+        {   
+            "bonus_armor"               "4 6 8 10"
+            "lifesteal"                 
+            {
+                "value"                                 "15 20 25 30"
+                "LinkedSpecialBonus"                    "special_bonus_birzha_polnaref_4"
+            }
+            "attack_speed"              "15 30 45 60"
+        }
+    }
+
+    "polnaref_ragess"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "polnaref/ragess"
+        "AbilityCooldown"               "27"
+        "AbilityManaCost"               "50"
+
+        "AbilityValues"
+        {
+            "duration"                  "0.9 1.2 1.5 1.8"
+            "attack_speed"              "0.5"
+        }
+    }
+
+    "polnaref_requeim"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "polnaref/requeim"
+        "AbilityCooldown"               "40"
+        "AbilityManaCost"               "200"
+        "HasShardUpgrade"               "1"
+
+        "AbilityValues"
+        {
+            "duration"                  
+            {
+                "value"                 "6 8 10"
+                "special_bonus_shard"   "+2"
+            }
+        }
+    }
+
+    "polnaref_rapier"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityTextureName"            "polnaref/rapier"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityCastPoint"              "0.2"
+        "AbilityCooldown"               "12"
+        "AbilityChannelTime"            "4"
+        "MaxLevel"                      "4"
+
+        "AbilityValues"
+        {
+            "range"                     "900"
+            "radius"                    "300"
+            "attack_count"              "1 2 3 4"
+            "base_damage"               "40 80 120 160"
+        }
+    }
+
+    "polnaref_chariotarmor"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "polnaref/chariotarmor"
+        "MaxLevel"                      "1"
+        "AbilityCooldown"               "20"
+
+        "AbilityValues"
+        {
+            "bonus_attackspeed"         "2.5"
+            "minus_health_regen"        "30"
+            "bonus_health_regen"        "30"
+            "max_effect"                "25"
+            "duration"                  "5"
+        }
+    }
+    "polnaref_shoot"    
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"    
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+        "AbilityTextureName"            "polnaref/shoot"
+        "AbilityCastRange"              "600"
+        "AbilityCastPoint"              "0.3"   
+        "AbilityCooldown"               "15"
+        "AbilityManaCost"               "100 125 150 175"
+        "MaxLevel"                      "4"
+
+        "AbilityValues"
+        {
+            "damage_crit"               "300"
+            "base_damage"               "100 200 300 400"
+        }
+    }
+
+    "polnaref_silver_rage"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "polnaref/ragesssilver"
+        "AbilityCooldown"               "45 40 35 30"
+        "AbilityManaCost"               "50"
+
+        "AbilityValues"
+        {
+            "duration"                  "1.2 1.5 1.8 2.1"
+            "attack_speed"              "0.2"
+        }
+    }
+
+    "polnaref_afterimage"   
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/polnaref.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityTextureName"            "polnaref/afterimage"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityCooldown"               "30 25 20"
+        "AbilityManaCost"               "250"
+        "MaxLevel"                      "3"
+        "AbilityCastPoint"              "0.5"
+
+        "AbilityValues"
+        {
+            "duration"                  "3 4 5"
+            "movespeed"                 "650"
+            "radius"                    "300"
+            "illusion_duration"         "20"
+        }
+    }
+
+    "special_bonus_birzha_polnaref_1"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-15"           
+        }
+    }
+    "special_bonus_birzha_polnaref_2"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-10"           
+        }
+    }
+    "special_bonus_birzha_polnaref_3"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "10"            
+        }
+    }
+    "special_bonus_birzha_polnaref_4"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "20"            
+        }
+    }
+    "special_bonus_birzha_polnaref_5"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "20"                    
+        }
+    }
+    "special_bonus_birzha_polnaref_6"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-0.1"          
+        }
+    }
+    "special_bonus_birzha_polnaref_7"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-6"            
+        }
+    }
+    "special_bonus_birzha_polnaref_8"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                     "-10"           
+        }
+    }
+}

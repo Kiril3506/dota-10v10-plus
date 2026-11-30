@@ -1,0 +1,247 @@
+"DOTAAbilities"
+{   
+    "pyramide_wires"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/pyramide.lua"
+        "AbilityTextureName"            "pyramide/wires"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityCastPoint"              "0.15"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityCooldown"               "15"
+        "AbilityManaCost"               "50 60 70 80"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "HasShardUpgrade"               "1"
+
+        "AbilityValues"
+        {
+            "damage_per_second"         "50 70 90 110"
+            "movement_slow_base"        "20 25 30 35"
+            "vines_duration"            "3"
+            "creation_interval"         "0.05"
+            "initial_latch_delay"       "0.05"
+            "vine_spawn_interval"       "175"
+            "latch_range"               "135"
+            "movement_slow_bonus"       "45 50 55 60"
+            "debuff_duration"           "3"
+            "damage"        
+            {
+                "value"                 "5 10 15 15"
+                "LinkedSpecialBonus"    "special_bonus_birzha_pyramide_3"
+            }
+        }
+    }
+
+    "pyramide_sud"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/pyramide.lua"
+        "AbilityTextureName"            "pyramide/suds"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityCastPoint"              "0.15"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityCooldown"               "30"
+        "AbilityManaCost"               "125"
+
+        "AbilityValues"
+        {
+            "duration_in"               "2 2.5 3 3.5"
+            "duration_out"              "5"
+            "damage"        
+            {
+                "value"                 "5 10 15 15"
+                "LinkedSpecialBonus"    "special_bonus_birzha_pyramide_3"
+            }
+            "movespeed"                 "-40"
+            "radius"                    "800"
+        }
+    }
+
+    "pyramide_fault"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/pyramide.lua"
+        "AbilityTextureName"            "pyramide/fault"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        "AbilityValues"
+        {
+            "charges"                   "15"
+            "damage_reduced"            "1.5 1.75 2 2.25"
+            "duration"                  "10"
+            "radius"        
+            {
+                "value"                 "500"
+                "LinkedSpecialBonus"    "special_bonus_birzha_pyramide_4"
+            }
+        }
+    }
+
+    "pyramide_passive"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/pyramide.lua"
+        "AbilityTextureName"            "pyramide/passive"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "MaxLevel"                      "1"
+        "Level"                         "1"
+        "LevelsBetweenUpgrades"         "0"
+        "HasScepterUpgrade"             "1"
+        "Innate"                        "1"
+
+        "AbilityValues"
+        {
+            "damage_resist"             "-20"
+            "cleave_damage"
+            {
+                "value"                 "75"
+                "special_bonus_scepter"   "+25"
+            }
+            "movespeed"     
+            {
+                "value"                 "260"
+                "special_bonus_unique_birzha_pyramide_5"    "+40"
+                "special_bonus_scepter"   "+80"
+            }
+            "bat_speed"     
+            {
+                "value"                 "1.4"
+                "special_bonus_unique_birzha_pyramide_6"    "-0.4"
+            }
+            "rotate_speed"
+            {
+                "value"                 "-50"
+                "special_bonus_scepter"   "=-25"
+            }
+            "bonus_damage"      
+            {
+                "value"                 "10"
+                "special_bonus_unique_birzha_pyramide_1"    "+10"
+            }
+        }
+    }
+
+    "pyramide_ultimate"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/heroes/pyramide.lua"
+        "AbilityTextureName"            "pyramide/ultimate"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "AbilityCastPoint"              "1"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_6"
+        "AbilityCooldown"               "60"
+
+        "AbilityValues"
+        {
+            "base_damage"               "400 500 600"
+            "streak_damage"     
+            {
+                "value"                 "100 175 250"
+                "LinkedSpecialBonus"    "special_bonus_birzha_pyramide_8"
+            }
+        }
+    }
+
+    "special_bonus_birzha_pyramide_1"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "10"            
+        }
+    }
+
+    "special_bonus_birzha_pyramide_2"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "-5"            
+        }
+    }
+    "special_bonus_birzha_pyramide_3"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "5"         
+        }
+    }
+    "special_bonus_birzha_pyramide_4"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "300"           
+        }
+    }
+    "special_bonus_birzha_pyramide_5"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "40"            
+        }
+    }
+    "special_bonus_birzha_pyramide_6"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "-0.4"          
+        }
+    }
+    "special_bonus_birzha_pyramide_7"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "150"           
+        }
+    }
+    "special_bonus_birzha_pyramide_8"
+    {
+        "BaseClass"                     "special_bonus_undefined"                                                       
+        "AbilityType"                   "ABILITY_TYPE_ATTRIBUTES"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "value"                 "150"           
+        }
+    }
+}

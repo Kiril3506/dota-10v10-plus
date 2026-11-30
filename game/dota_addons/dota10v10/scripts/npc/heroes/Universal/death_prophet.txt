@@ -1,0 +1,89 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Death Prophet
+    //=================================================================================================================
+    "death_prophet_carrion_swarm"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "80 90 100 110 120"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"                                                 "100 175 250 325 400"
+            }
+            "AbilityCooldown"
+            {
+                "value"                                 "10 9 8 7 6"
+            }
+        }
+    }
+    "death_prophet_silence"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "15 14 13 12 11"
+        "AbilityDuration"               "3.5 4.0 4.5 5.0 5.5"
+        "AbilityManaCost"               "80 90 100 110 120"
+        "AbilityValues"
+        {
+            "movement_slow"
+            {
+                "value"                         "0"
+                "special_bonus_facet_death_prophet_suppress"        "15 20 25 30 35"
+            }
+        }
+    }
+    "death_prophet_spirit_siphon"
+    {
+        "MaxLevel" "5"
+        "AbilityCharges"                "1 2 3 4 5"
+        "AbilityManaCost"               "80 90 100 110 120"
+        "AbilityValues"
+        {
+            "damage"
+            {
+                "value"             "25 50 75 100 125"
+                "special_bonus_unique_death_prophet_3"  "+75"
+            }
+        }
+    }
+    "death_prophet_exorcism"
+    {
+        "MaxLevel" "4"
+        "AbilityCooldown"               "150"
+        "AbilityManaCost"               "200 300 400 500"
+        "AbilityValues"
+        {
+            "spirits"
+            {
+                "value"                 "10 17 24 32"
+                "special_bonus_unique_death_prophet"    "+4"
+            }
+            "min_damage"            "55 64 86 100"
+            "max_damage"            "55 64 86 100"
+            "average_damage"        "55 64 86 100"
+            "hero_spirit_min_damage"
+            {
+                "value"                                     "0"
+                "special_bonus_facet_death_prophet_ghosts"  "=70 =85 =100 =120"
+            }
+            "hero_spirit_max_damage"
+            {
+                "value"                                     "0"
+                "special_bonus_facet_death_prophet_ghosts"  "=80 =95 =110 =130"
+            }
+
+            "movement_bonus"                "4 8 12 16"
+        }
+    }
+    "death_prophet_mourning_ritual"
+    {
+        "MaxLevel"                      "5"
+
+        "AbilityValues"
+        {
+            "delay_pct"                 "20 30 40 50 60"
+        }
+    }
+}

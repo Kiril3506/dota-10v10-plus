@@ -1,0 +1,110 @@
+"DOTAAbilities"
+{ 
+    //=================================================================================================================
+    // Ability: Hoodwink
+    //=================================================================================================================
+    "hoodwink_acorn_shot"
+    {
+        "MaxLevel" "5"
+        "AbilityCooldown"               "18 16 14 12 10"
+        "AbilityManaCost"               "70 80 90 100 110"
+        "AbilityValues"
+        {
+            "acorn_shot_damage"
+            {
+                "value"     "50 100 150 200 250"
+            }
+            "base_damage_pct"
+            {
+                "value"     "100"
+            }
+            "bounce_count"
+            {
+                "value"         "3 4 5 6 7"
+                "special_bonus_unique_hoodwink_acorn_shot_bounces" "+2"
+            }
+        }
+    }
+    "hoodwink_bushwhack"
+    {
+        "MaxLevel" "5"
+        "AbilityManaCost"               "90 100 110 120 130"
+        "AbilityValues"
+        {
+            "trap_radius"
+            {
+                "value"     "280"
+            }
+            "debuff_duration"       "1.5 1.7 1.9 2.1 2.3"
+            "projectile_speed"  "1800"
+            "total_damage"
+            {
+                "value"                         "90 180 270 360 450"
+                "special_bonus_unique_hoodwink_bushwhack_damage" "+150"
+            }
+        }
+    }
+    "hoodwink_scurry"
+    {
+        "MaxLevel" "5"
+        "AbilityChargeRestoreTime"      "30 24 18 12 6"
+        "AbilityValues"
+        {
+            "movement_speed_pct"            "20 25 30 35 40"
+            "duration"
+            {
+                "value"                     "3.5 4.0 4.5 5.0 5.5"
+            }
+            "cast_range"
+            {
+                "value"                         "0"
+                "special_bonus_facet_hoodwink_hunter"   "100 150 200 250 300"
+            }
+            "attack_range"
+            {
+                "value"                         "0"
+                "special_bonus_facet_hoodwink_hunter"   "100 150 200 250 300"
+            }
+        }
+    }
+    "hoodwink_sharpshooter"
+    {
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "MaxLevel" "4"
+        "AbilityCastRange"              "3500"
+        "AbilityManaCost"               "100 150 200 250"
+        "AbilityValues"
+        {
+            "arrow_width"
+            {
+                "value" "150"
+            }
+            "arrow_speed"
+            {
+                "value"         "2500"
+                "special_bonus_scepter"     "+50%"
+            }
+            "max_damage"
+            {
+                "value"             "600 1000 1400 1800"
+                "special_bonus_unique_hoodwink_sharpshooter_damage"     "+400"
+            }
+            "slow_move_pct"
+            {
+                "value"                 "30 40 50 60"
+            }
+        }
+    }
+    "hoodwink_mistwoods_wayfarer"
+    {
+        "MaxLevel"                      "5"
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"     "350"
+            }
+            "redirect_chance"   "20 25 30 35 40"
+        }
+    }
+}

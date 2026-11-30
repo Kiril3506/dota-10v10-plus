@@ -1,0 +1,7 @@
+/* Принудительно заменяем картинку для карты героя */
+.DOTAHeroCard.npc_dota_hero_accursed_demon #HeroImage,
+.HeroSelectionHeroCard.npc_dota_hero_accursed_demon #HeroImage,
+.HeroCardImage.npc_dota_hero_accursed_demon {
+    background-image: url("s2r://panorama/images/heroes/selection/npc_dota_hero_accursed_demon.png");
+    background-size: 100% 100%;
+}

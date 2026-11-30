@@ -1,0 +1,580 @@
+// 小兵
+// creep
+"DOTAUnits"
+{
+	//=================================================================================
+	// Creeps: 小兵 普通
+	//=================================================================================
+	// 经验与金币相对原版（行尾注释）的倍率。远程兵、旗手、攻城车：普通 2 倍，强化与超级 3 倍；
+	// 近战兵：普通 1.5 倍，强化与超级 经验 2.4 倍、金币约 2 倍
+	"npc_dota_creep_badguys_ranged"
+	{
+		"BountyXP"					"138"		// 69
+		"BountyGoldMin"				"86"		// 43
+		"BountyGoldMax"				"104"		// 52
+	}
+	"npc_dota_creep_goodguys_ranged"
+	{
+		"BountyXP"					"138"		// 69
+		"BountyGoldMin"				"86"		// 43
+		"BountyGoldMax"				"104"		// 52
+	}
+	"npc_dota_creep_badguys_melee"
+	{
+		"BountyXP"					"86"		// 57
+		"BountyGoldMin"				"51"		// 34
+		"BountyGoldMax"				"59"		// 39
+	}
+	"npc_dota_creep_goodguys_melee"
+	{
+		"BountyXP"					"86"		// 57
+		"BountyGoldMin"				"51"		// 34
+		"BountyGoldMax"				"59"		// 39
+	}
+	"npc_dota_creep_badguys_flagbearer"
+	{
+		"BountyXP"					"114"		// 57
+		"BountyGoldMin"				"68"		// 34
+		"BountyGoldMax"				"78"		// 39
+
+		"StatusHealth"				"800"		// 550
+	}
+	"npc_dota_creep_goodguys_flagbearer"
+	{
+		"BountyXP"					"114"		// 57
+		"BountyGoldMin"				"68"		// 34
+		"BountyGoldMax"				"78"		// 39
+
+		"StatusHealth"				"800"		// 550
+	}
+	"npc_dota_goodguys_siege"
+	{
+		"BaseAttackSpeed"			"130"		// 100
+		"AttackRange"				"800"		// 690
+
+		"BountyXP"					"176"		// 88
+		"BountyGoldMin"				"118"		// 59
+		"BountyGoldMax"				"144"		// 72
+	}
+	"npc_dota_badguys_siege"
+	{
+		"BaseAttackSpeed"			"130"		// 100
+		"AttackRange"				"800"		// 690
+
+		"BountyXP"					"176"		// 88
+		"BountyGoldMin"				"118"		// 59
+		"BountyGoldMax"				"144"		// 72
+	}
+	//=================================================================================
+	// Creeps: 小兵 高级
+	//=================================================================================
+	"npc_dota_creep_badguys_ranged_upgraded"
+	{
+		// General
+		"ModelScale"				"1.2"		// 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"10"		// 1
+		"MagicalResistance"			"5"			// 0
+
+		// Attack
+		"AttackDamageMin"			"120"		// 41
+		"AttackDamageMax"			"140"		// 46
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"160"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"66"		// 22
+		"BountyGoldMin"				"57"		// 19
+		"BountyGoldMax"				"75"		// 25
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"355"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"950"		// 475
+		"StatusHealthRegen"			"4"			// 2
+	}
+
+	"npc_dota_creep_goodguys_ranged_upgraded"
+	{
+		// General
+		"ModelScale"				"1.2"		// 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"10"		// 1
+		"MagicalResistance"			"5"			// 0
+
+		// Attack
+		"AttackDamageMin"			"120"		// 41
+		"AttackDamageMax"			"140"		// 46
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"160"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"66"		// 22
+		"BountyGoldMin"				"57"		// 19
+		"BountyGoldMax"				"75"		// 25
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"355"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"950"		// 475
+		"StatusHealthRegen"			"4"			// 2
+	}
+
+	"npc_dota_creep_badguys_melee_upgraded"
+	{
+		// General
+		"ModelScale"				"1.2"		// 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"20"		// 3
+		"MagicalResistance"			"10"		// 0
+
+		// Attack
+		"AttackDamageMin"			"100"		// 36
+		"AttackDamageMax"			"120"		// 44
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"160"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"60"		// 25
+		"BountyGoldMin"				"45"		// 20
+		"BountyGoldMax"				"50"		// 26
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"355"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// 700
+		"StatusHealthRegen"			"1"			// 0.5
+	}
+	"npc_dota_creep_goodguys_melee_upgraded"
+	{
+		// General
+		"ModelScale"				"1.2"		// 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"20"		// 3
+		"MagicalResistance"			"10"		// 0
+
+		// Attack
+		"AttackDamageMin"			"100"		// 36
+		"AttackDamageMax"			"120"		// 44
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"160"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"60"		// 25
+		"BountyGoldMin"				"45"		// 20
+		"BountyGoldMax"				"50"		// 26
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"355"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// 700
+		"StatusHealthRegen"			"1"			// 0.5
+	}
+
+	// 旗手
+	"npc_dota_creep_badguys_flagbearer_upgraded"
+	{
+		// General
+		"ModelScale"				"1.2"		// 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"20"		// 3
+		"MagicalResistance"			"40"		// 40
+
+		// Attack
+		"AttackDamageMin"			"100"		// 41
+		"AttackDamageMax"			"120"		// 49
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"160"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"75"		// 25
+		"BountyGoldMin"				"60"		// 20
+		"BountyGoldMax"				"78"		// 26
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"355"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// 700
+	}
+	"npc_dota_creep_goodguys_flagbearer_upgraded"
+	{
+		// General
+		"ModelScale"				"1.2"		// 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"20"		// 3
+		"MagicalResistance"			"40"		// 40
+
+		// Attack
+		"AttackDamageMin"			"100"		// 41
+		"AttackDamageMax"			"120"		// 49
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"160"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"75"		// 25
+		"BountyGoldMin"				"60"		// 20
+		"BountyGoldMax"				"78"		// 26
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"355"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// 700
+	}
+
+	// Creeps: 小兵 投石车
+	"npc_dota_goodguys_siege_upgraded"
+	{
+		// General
+		"ModelScale"				"0.85"		// .65
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"20"		// 0
+		"MagicalResistance"			"85"		// 80
+
+		// Attack
+		"AttackDamageMin"			"140"		// 51
+		"AttackDamageMax"			"160"		// 62
+		"AttackRate"				"2.5"		// 3.0
+		"BaseAttackSpeed"			"160"		// 100
+		"AttackRange"				"800"		// 690
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"264"		// 88
+		"BountyGoldMin"				"177"		// 59
+		"BountyGoldMax"				"216"		// 72
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"355"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1870"		// 935
+	}
+	"npc_dota_badguys_siege_upgraded"
+	{
+		// General
+		"ModelScale"				"0.85"		// .65
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"20"		// 0
+		"MagicalResistance"			"85"		// 80
+
+		// Attack
+		"AttackDamageMin"			"140"		// 51
+		"AttackDamageMax"			"160"		// 62
+		"AttackRate"				"2.5"		// 3.0
+		"BaseAttackSpeed"			"160"		// 100
+		"AttackRange"				"800"		// 690
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"264"		// 88
+		"BountyGoldMin"				"177"		// 59
+		"BountyGoldMax"				"216"		// 72
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"355"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1870"		// 935
+	}
+
+	//=================================================================================
+	// Creeps: 小兵 超级兵
+	//=================================================================================
+	"npc_dota_creep_badguys_ranged_upgraded_mega"
+	{
+		// General
+		"ModelScale"				"1.5" // 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"20"		// 1
+		"MagicalResistance"			"10"		// 0
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackDamageMin"			"180"		// 46
+		"AttackDamageMax"			"200"		// 51
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"200"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"66"		// 22
+		"BountyGoldMin"				"57"		// 19
+		"BountyGoldMax"				"75"		// 25
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"375"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"950"		// 475
+		"StatusHealthRegen"			"4"			// 2
+	}
+	"npc_dota_creep_goodguys_ranged_upgraded_mega"
+	{
+		// General
+		"ModelScale"				"1.5" // 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"20"		// 1
+		"MagicalResistance"			"10"		// 0
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackDamageMin"			"180"		// 41
+		"AttackDamageMax"			"200"		// 46
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"200"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"66"		// 22
+		"BountyGoldMin"				"57"		// 19
+		"BountyGoldMax"				"75"		// 25
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"375"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"950"		// 475
+		"StatusHealthRegen"			"4"			// 2
+	}
+
+	"npc_dota_creep_badguys_melee_upgraded_mega"
+	{
+		// General
+		"ModelScale"				"1.5" // 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"40"		// 1
+		"MagicalResistance"			"20"		// 0
+
+		// Attack
+		"AttackDamageMin"			"164"		// 41
+		"AttackDamageMax"			"196"		// 49
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"200"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"60"		// 25
+		"BountyGoldMin"				"45"		// 20
+		"BountyGoldMax"				"50"		// 26
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"375"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// 700
+		"StatusHealthRegen"			"1"			// 0.5
+	}
+	"npc_dota_creep_goodguys_melee_upgraded_mega"
+	{
+		// General
+		"ModelScale"				"1.5" // 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"40"		// 1
+		"MagicalResistance"			"20"		// 0
+
+		// Attack
+		"AttackDamageMin"			"164"		// 41
+		"AttackDamageMax"			"196"		// 49
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"200"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"60"		// 25
+		"BountyGoldMin"				"45"		// 20
+		"BountyGoldMax"				"50"		// 26
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"375"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// 700
+		"StatusHealthRegen"			"1"			// 0.5
+	}
+
+	// 旗手
+	"npc_dota_creep_badguys_flagbearer_upgraded_mega"
+	{
+		// General
+		"ModelScale"				"1.5" // 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"40"		// 3
+		"MagicalResistance"			"40"		// 40
+
+		// Attack
+		"AttackDamageMin"			"164"		// 41
+		"AttackDamageMax"			"196"		// 49
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"200"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"75"		// 25
+		"BountyGoldMin"				"60"		// 20
+		"BountyGoldMax"				"78"		// 26
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"375"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// 700
+	}
+	"npc_dota_creep_goodguys_flagbearer_upgraded_mega"
+	{
+		// General
+		"ModelScale"				"1.5" // 1.12
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"40"		// 3
+		"MagicalResistance"			"40"		// 40
+
+		// Attack
+		"AttackDamageMin"			"164"		// 41
+		"AttackDamageMax"			"196"		// 49
+		"AttackRate"				"1"			// 1
+		"BaseAttackSpeed"			"200"		// 100
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"75"		// 25
+		"BountyGoldMin"				"60"		// 20
+		"BountyGoldMax"				"78"		// 26
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"375"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1400"		// 700
+	}
+
+	// Creeps: 小兵 投石车
+	"npc_dota_goodguys_siege_upgraded_mega"
+	{
+		// General
+		"ModelScale"				"1.1" // .65
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"40"		// 0
+		"MagicalResistance"			"90"		// 80
+
+		// Attack
+		"AttackDamageMin"			"200"		// 51
+		"AttackDamageMax"			"240"		// 62
+		"AttackRate"				"2.5"		// 3.0
+		"BaseAttackSpeed"			"200"		// 100
+		"AttackRange"				"800"
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"264"		// 88
+		"BountyGoldMin"				"177"		// 59
+		"BountyGoldMax"				"216"		// 72
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"375"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1870"		// 935
+	}
+	"npc_dota_badguys_siege_upgraded_mega"
+	{
+		// General
+		"ModelScale"				"1.1" // .65
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"				"40"		// 0
+		"MagicalResistance"			"90"		// 80
+
+		// Attack
+		"AttackDamageMin"			"200"		// 51
+		"AttackDamageMax"			"240"		// 62
+		"AttackRate"				"2.5"		// 3.0
+		"BaseAttackSpeed"			"200"		// 100
+		"AttackRange"				"800"
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"					"264"		// 88
+		"BountyGoldMin"				"177"		// 59
+		"BountyGoldMax"				"216"		// 72
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementSpeed"				"375"		// 325
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1870"		// 935
+	}
+}
